@@ -42,12 +42,12 @@ For each race find the appropiate [army in Warhammer world](https://en.wikipedia
 4. Stables (cavalry army units)
 5. War machines factory (war machine army)
  
-#### Civil Characters
+#### Civil Characters:
 1. Farmers
 2. Miners
 3. Lumberjacks
 
-#### Civil Buildings
+#### Civil Buildings:
 1. Farm
 2. Mine
 3. Sawmill
