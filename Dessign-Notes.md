@@ -24,10 +24,10 @@ By Order of priority:
 #### World:
 1. Old World
 
-#### Characters:
+#### Army Characters:
 For each race find the appropiate [army in Warhammer world](https://en.wikipedia.org/wiki/Armies_of_Warhammer#Warhammer_Fantasy)
 
-1. Hero. 
+1. Hero 
 2. Light army.
 3. Heavy army.
 4. Thrown weapons army.
@@ -35,11 +35,24 @@ For each race find the appropiate [army in Warhammer world](https://en.wikipedia
 6. War machines army
 7. Special units.
 
-#### Buildings:
-1. Stronghold (hero landing building)
+#### Army Buildings:
+1. Stronghold (hero and civilians building)
 2. Barracks (core army units and special units)
 3. Target shooting range (Thrown weapons army)
 4. Stables (cavalry army units)
 5. War machines factory (war machine army)
  
+#### Civil Characters
+1. Farmers
+2. Miners
+3. Lumberjacks
 
+#### Civil Buildings
+1. Farm
+2. Mine
+3. Sawmill
+
+####Resources:
+1. Food 
+2. Metal
+3. Wood
