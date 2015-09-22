@@ -5,3 +5,5 @@
 [Equip C](Team#eTeam#equip-c-logica-del-joc-menús-i-gui-)
 
 [Equip D](Team#equip-d-ia---món-mapa)
+
+[Product Backlog](Product_Backlog)
