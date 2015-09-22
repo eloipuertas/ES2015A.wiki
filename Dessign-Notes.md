@@ -20,5 +20,26 @@ By Order of priority:
 7. Skaven
 8. The Undead
 9. The Ogres
+
 #### World:
 1. Old World
+
+#### Characters:
+For each race find the appropiate [army in Warhammer world](https://en.wikipedia.org/wiki/Armies_of_Warhammer#Warhammer_Fantasy)
+
+1. Hero. 
+2. Light army.
+3. Heavy army.
+4. Thrown weapons army.
+5. Cavalry army
+6. War machines army
+7. Special units.
+
+#### Buildings:
+1. Stronghold (hero landing building)
+2. Barracks (core army units and special units)
+3. Target shooting range (Thrown weapons army)
+4. Stables (cavalry army units)
+5. War machines factory (war machine army)
+ 
+
