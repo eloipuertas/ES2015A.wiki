@@ -55,53 +55,50 @@ Product Backlog
 \#22. As a player, I want to play in a random auto-generated map. [Low priority]
 
 
-GAMEPLAY
+####GAMEPLAY
 
-As a player, I want one mission by game: destroy all the enemies (units and buildings). [High priority]
+\#23. As a player, I want one mission by game: destroy all the enemies (units and buildings). [High priority]
 
-As a player, I want to save the game and load previous games. [Low priority]
+\#24. As a player, I want to save the game and load previous games. [Low priority]
 
-As a new player, I want to have a tutorial to learn the main controls of the game. [Medium priority]
+\#25. As a new player, I want to have a tutorial to learn the main controls of the game. [Medium priority]
 
-As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
+\#26. As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
 
+####MENU
 
-MENU
+\#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
 
-As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
+\#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
 
-As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
+\#29. As a player, I want to select multiple units by selecting the area where they all are. [Medium Priority]
 
-As a player, I want to select multiple units by selecting the area where they all are. [Medium Priority]
+\#30. As a user, I want to watch an introductory video about the game when launching the program. [Low Priority]
 
-As a user, I want to watch an introductory video about the game when launching the program. [Low Priority]
+\#31. As a user, I want to return to the main menu by pressing <esc> key two times. [Medium Priority]
 
-As a user, I want to return to the main menu by pressing <esc> key two times. [Medium Priority]
+####COMPUTER PLAYER
 
+\#32. As a CPU player, I want to have Artificial Intelligence to win the game. [High Priority]
 
-COMPUTER PLAYER
+\#33. As a user, I want to select the degree of difficulty of the CPU player. [Medium Priority]
 
-As a CPU player, I want to have Artificial Intelligence to win the game. [High Priority]
+\#34. As a user, I want to select the degree of aggressiveness of the CPU player. [Low Priority]
 
-As a user, I want to select the degree of difficulty of the CPU player. [Medium Priority]
+####THEME
 
-As a user, I want to select the degree of aggressiveness of the CPU player. [Low Priority]
+\#35. As a designer, I want the story/design of the game. [High priority]
 
+\#36. As a user, I want to select one civilization to play. [High priority]
 
-THEME
+\#37. As a user, I want to select one among several civilizations to play. [Low priority]
 
-As a designer, I want the story/design of the game. [High priority]
+\#38. As a user, I want civilizations have a fantastic looking. [Medium priority]
 
-As a user, I want to select one civilization to play. [High priority]
+\#39. As a player, I want a war-like non-invasive music during the game. [Medium priority]
 
-As a user, I want to select one among several civilizations to play. [Low priority]
+####OTHER
 
-As a designer, I want civilizations have a fantastic looking. [Medium priority]
+\#40. As a developer, I want a howto guide with specific instructions to use Github. [Low priority]
 
-As a designer, I want a war-like non-invasive music during the game. [Medium priority]
-
-OTHER
-
-As a developer, I want a howto guide with specific instructions to use Github. [Low priority]
-
-As a user, I want a website with the information of the game (story/design), authors, and a playable demo. [Medium priority]
+\#41. As a user, I want a website with the information of the game (story/design), authors, and a playable demo. [Medium priority]
