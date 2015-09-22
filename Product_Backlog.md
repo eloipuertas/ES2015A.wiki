@@ -50,14 +50,14 @@ Product Backlog
 
 \#20. As a designer, I want the game is developed in a 3D Isometric. [High priority]
 
-\#21. As a player, I want to select the map of the game among a set of predefined maps. [Medium priority]
+\#21. As a player, I want to select the map of the game among a set of predefined campaigns. [Medium priority]
 
 \#22. As a player, I want to play in a random auto-generated map. [Low priority]
 
 
 ####GAMEPLAY
 
-\#23. As a player, I want one mission by game: destroy all the enemies (units and buildings). [High priority]
+\#23. As a player, I want one mission by game: which can be either destroy all the enemies (units and buildings) or capture a certain number of flags. [High priority]
 
 \#24. As a player, I want to save the game and load previous games. [Low priority]
 
@@ -79,11 +79,11 @@ Product Backlog
 
 ####COMPUTER PLAYER
 
-\#32. As a CPU player, I want to have Artificial Intelligence to win the game. [High Priority]
+\#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
 
-\#33. As a user, I want to select the degree of difficulty of the CPU player. [Medium Priority]
+\#33. As a user, I want to select the degree of difficulty of the Game. [Medium Priority]
 
-\#34. As a user, I want to select the degree of aggressiveness of the CPU player. [Low Priority]
+\#34. As a user, I want to select the degree of skill of the CPU player. [Low Priority]
 
 ####THEME
 
