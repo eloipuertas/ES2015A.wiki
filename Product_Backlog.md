@@ -5,23 +5,23 @@ Product Backlog
 
 ####CHARACTERS
 
-1. As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
-2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
-3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
-4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
-5. As a player, I want specialized military units with the ability of distance attacks. [Low priority]
-6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
-7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
+#1. As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
+#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
+#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
+#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
+#5. As a player, I want specialized military units with the ability of distance attacks. [Low priority]
+#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
+#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
 
 ####BUILDINGS
 
-8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
-9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
-10. As a player, I want to create secondary civil buildings, where I can specialize the production of civil units and their abilities. [Low priority]
-11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
-12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
-13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
-14. As a player, I want to create transports, so that I can move my units faster in the map. [Low priority]
+#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
+#10. As a player, I want to create secondary civil buildings, where I can specialize the production of civil units and their abilities. [Low priority]
+#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
+#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
+#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
+#14. As a player, I want to create transports, so that I can move my units faster in the map. [Low priority]
 
 ####MAP
 
