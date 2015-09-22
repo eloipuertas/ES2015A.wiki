@@ -9,4 +9,4 @@ Welcome to the ES2015A wiki!
 
 * [Product BackLog](Product_Backlog)
 
-* [Sprint Backlog number 1](Sprint_Backlog_1)
+* [Sprint Backlog 1](Sprint_Backlog_1)
