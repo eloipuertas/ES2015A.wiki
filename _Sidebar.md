@@ -6,4 +6,6 @@
 
 [Equip D](Team#equip-d-ia---món-mapa)
 
+[Dessign Notes](Dessign-Notes)
+
 [Product Backlog](Product_Backlog)
