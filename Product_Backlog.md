@@ -5,8 +5,8 @@ Product Backlog
 
 ####CHARACTERS
 
-# 1. As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
-# 2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
+#_1. As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
+#_2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
 # 3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
 # 4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
 # 5. As a player, I want specialized military units with the ability of distance attacks. [Low priority]
