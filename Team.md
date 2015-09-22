@@ -6,7 +6,8 @@ Equip A. Personatges.
 
 ###Condicions de Finalització: 
 
-* Personatges completament integrables en el MAPA.  
+* Personatges completament integrables en el MAPA. 
+* Animacions fluïdes, integrables amb el JOC. 
 
 ###Personal Requerit: 
 6 Dissenyadors.
@@ -20,16 +21,16 @@ Equip A. Personatges.
 
 ---
 
-Equip B. Edificis.
+Equip B. Edificis i d'altres objectes.
 =====================
 
 ###Tasques: 
-* Crear, Modelar, Animar tots els edificis.
+* Crear, Modelar, Animar tots els edificis i d'altres objectes.
 * Col·locar efectes visuals i so. 
 
 ###Condicions de Finalització: 
 
-* Edificis completament integrables en el MAPA.  
+* Edificis i d'altres objectes completament integrables en el MAPA.  
 
 ###Personal Requerit: 
 6 Dissenyadors.
@@ -41,5 +42,37 @@ Equip B. Edificis.
 * Daniel Rivero Martinez (**danielrivero**)	
 * Antonio ZamorA (**???**)
 
+---
 
+Equip C Logica del Joc + Menús i GUI 
+====================================
+
+###Tasques: 
+* Estructurar el codi
+* Instanciar el joc, col·locar atributs inicials, instanciar les classes (camera, món...). 
+* Dissenyar Interfície de l'usuari (HUD). 
+* Dissenyar Menú inicial. Programar Menú inicial.
+* Actualitzar valors objectes i  HUD.
+* Programar Interficie de l'usuari sobre tropes del jugador. 
+* Programar moviment tropes del jugador
+* Programar menús contextuals (minimaps) i opcions del joc. 
+* Incorporar so en pantalles de menús. 
+
+###Condicions de Finalització: 
+* Codi 100% funcional, sense bugs.
+* Interfícies d'usuari àgils, sense bugs.
+* Moviments personatges fluïds, sense bugs.
+
+###Personal Requerit: 
+5 Programadors 
+
+* Dani Estrella Sanahuja (**daniestrella1**)
+* Yue Lin (**Yue93**)	
+* Juan Francisco Marin Vega (**hermetico**)	
+* Raul Perez Delgado (**rperezde11**)	
+* Alexander Regla Rodriguez (**c30zD**)	
+
+2 Dissenyadors
+* Marc Gonzalez Diez (**mgdiez**)
+* Carlos Navas Buzón (**cnavas88**)	
 
