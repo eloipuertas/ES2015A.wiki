@@ -1,7 +1,7 @@
 [Equip A](Team#equip-a-personatges)
 
-[Equip B](Team#equip-a-personatges)
+[Equip B](Team#equip-b-edificis-i-daltres-objectes)
 
-[Equip C](Team#equip-a-personatges)
+[Equip C](Team#eTeam#equip-c-logica-del-joc-menús-i-gui-)
 
-[Equip D](Team#equip-a-personatges)
+[Equip D](Team#equip-d-ia---món-mapa)
