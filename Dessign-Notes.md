@@ -22,7 +22,7 @@ By Order of priority:
 9. The Ogres
 
 #### World:
-1. Old World
+1. [Old World](http://www.gitzmansgallery.com/shdmotwow.html)
 
 #### Army Characters:
 For each race find the appropiate [army in Warhammer world](https://en.wikipedia.org/wiki/Armies_of_Warhammer#Warhammer_Fantasy)
