@@ -27,32 +27,32 @@ Product Backlog
 
 \#10. As a player, I want to create secondary civil buildings, where I can specialize the production of civil units and their abilities. [Low priority]
 
-\# 11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
+\#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
 
-\# 12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
+\#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
 
-\# 13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
+\#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
 
-\# 14. As a player, I want to create transports, so that I can move my units faster in the map. [Low priority]
+\#14. As a player, I want to create transports, so that I can move my units faster in the map. [Low priority]
 
 
 ####MAP
 
-\# 15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
+\#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
-\# 16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+\#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
 
-As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
+\#17. As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
 
-As a player, I want to position the camera wherever in the map. [High priority]
+\#18. As a player, I want to position the camera wherever in the map. [High priority]
 
-As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority] 
+\#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority] 
 
-As a designer, I want the game is developed in a 2,5D. [High priority]
+\#20. As a designer, I want the game is developed in a 3D Isometric. [High priority]
 
-As a player, I want to select the map of the game among a set of predefined maps. [Medium priority]
+\#21. As a player, I want to select the map of the game among a set of predefined maps. [Medium priority]
 
-As a player, I want to play in a random auto-generated map. [Low priority]
+\#22. As a player, I want to play in a random auto-generated map. [Low priority]
 
 
 GAMEPLAY
