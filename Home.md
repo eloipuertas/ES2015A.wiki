@@ -1,7 +1,7 @@
 Welcome to the ES2015A wiki!
 ============================
 
-* Membres del projecte
+* [Membres del projecte](Team)
 
 * Link to project page
 
