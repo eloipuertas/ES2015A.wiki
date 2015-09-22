@@ -1,12 +1,12 @@
 Welcome to the ES2015A wiki!
 ============================
 
-* [Membres del projecte](Team)
+* [Project Team](Team)
 
-* [Link to webpage](http://eloipuertas.github.io/ES2015A)
+* [VideoGame webpage](http://eloipuertas.github.io/ES2015A)
 
-* [Link to project development site](https://github.com/eloipuertas/ES2015A)
+* [Project development site](https://github.com/eloipuertas/ES2015A)
 
-* [Link al Product BackLog](Product Backlog)
+* [Product BackLog](Product_Backlog)
 
-* [Sprint Backlog 1](Sprint Backlog 1)
+* [Sprint Backlog number 1](Sprint_Backlog_1)
