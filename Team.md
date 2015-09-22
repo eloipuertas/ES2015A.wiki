@@ -99,12 +99,13 @@ Equip D. IA +  Món (MAPA)
 
 ###Personal Requerit: 
 5 Programadors 
-Fernando Moral Algaba (**srferran**)	
-Cristian Muriel Ordoñez	(**4nc3str4l**)
-Guillem	Pascual Guinovart (**gpascualg**)	
-Martí Soler Planas (**MSoler**)
-Albert Viaplana Ventura (**aviaplana**)
+
+* Fernando Moral Algaba (**srferran**)	
+* Cristian Muriel Ordoñez (**4nc3str4l**)
+* Guillem Pascual Guinovart (**gpascualg**)	
+* Martí Soler Planas (**MSoler**)
+* Albert Viaplana Ventura (**aviaplana**)
 
 1 Dissenyadors 
-Jacint Moya Arco (**jackure**)
+* Jacint Moya Arco (**jackure**)
 
