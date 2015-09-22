@@ -1,0 +1,1 @@
+[Equip A](Team#equip-a-personatges)
