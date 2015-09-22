@@ -38,9 +38,9 @@ Product Backlog
 
 ####MAP
 
-As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
+\# 15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
-As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+\# 16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
 
 As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
 
