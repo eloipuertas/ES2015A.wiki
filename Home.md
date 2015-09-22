@@ -7,7 +7,7 @@ Welcome to the ES2015A wiki!
 
 * [Project development site](https://github.com/eloipuertas/ES2015A)
 
-* [Dessign Notes](Dessign_Notes)
+* [Dessign Notes](Dessign-Notes)
 
 * [Product BackLog](Product_Backlog)
 
