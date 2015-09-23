@@ -45,7 +45,7 @@ Dentro de la carpeta `Marchdeath/Assets/`están todos los elementos que que vamo
 _Ejemplos_
 
 * Scripts de la escena 1 `Marchdeath/Assets/Scripts/Scene 1`
-* Audio comun a varias escenas `Marchdeath/Assets/Scripts/common`
+* Audio comun a varias escenas `Marchdeath/Assets/Music/common`
 
 
 abierto a modificaciones
