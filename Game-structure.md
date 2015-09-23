@@ -16,7 +16,7 @@ discutir resto de nomenclatura
 
 
 ## assets
-(copy paste del año pasado)
+(copy paste del año pasado con algun retoque)
 
 Propuesta de organización de proyecto para hacer mas sencilla la integración
 ```
