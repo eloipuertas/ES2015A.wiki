@@ -6,7 +6,7 @@ ScrumMaster Team C: Marc
 ScrumMaster Team D: Cristian
 
 * \#1 As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
-    * #5 Unit information storing (8h) @gpascualg
+    * [#5](../../issues/5) Unit information storing (8h) @gpascualg
     * #6 Units base class, interface and API (3h) @gpascualg
     * #7 Hero class, interface and API (2h) @gpascualg
     * #9 Balancing units attributes (health, damage...) (3h) @gpascualg
