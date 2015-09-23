@@ -6,8 +6,10 @@ ScrumMaster Team C: Marc
 ScrumMaster Team D: Cristian
 
 * \#1 As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
-    * \#issue 1 Crear Classe per a Civils ()  2 @Guillem
-    * \#issue 2 Crear Classe per a Hero ()  1 @Guillem
+    * #5 Unit information storing (8h) @gpascualg
+    * #6 Units base class, interface and API (3h) @gpascualg
+    * #7 Hero class, interface and API (2h) @gpascualg
+    * #9 Balancing units attributes (health, damage...) (3h) @gpascualg
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
     * \#issue 3 Modelar Personatge Farmer Humà(16h)   @Fernando
     * \#issue 4 Modelar Personatge Farmer Elf(16h)   @Carlos
