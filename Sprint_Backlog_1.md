@@ -16,7 +16,11 @@ ScrumMaster Team D: Cristian
     * \#issue 5 Crear la Classe que controlarà la càmera respectant el comportament d'un joc isomètric 16 @4nc3str4l
 
 * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
-    * \#issue 6 Create the main screen with the game logo included (6h)  @mgdiez
-    * \#issue 7 Create the three buttons (Play, Load Game, Tutorial) and include them to the main screen(4h)@mgdiez
+    * \#issue 6 Create the main screen with the game logo included (6h) @mgdiez
+    * \#issue 7 Create the three buttons (Play, Load Game, Tutorial) and include them to the main screen(4h) @mgdiez
     * \#issue 8 Create the game logo (2h) @mgdiez
+
+* \##27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
+    * \#issue 9 Create the design where the features of units and buildings will be shown. (4h) @mgdiez
+
     
