@@ -13,7 +13,9 @@ ScrumMaster Team D: Cristian
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
     * \#issue 3 Modelar Personatge Farmer Humà(16h)   @Fernando
     * \#issue 4 Modelar Personatge Farmer Elf(16h)   @Carlos
-    *
+
+* \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+    * [#issue 11](../issues/11) Add fog that hides everything from the player when his units aren't near it. (16h) #MSoler
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
     * [#issue 10](../issues/10) Crear la Classe que controlarà la càmera respectant el comportament d'un joc amb perspectiva isomètrica. 16h @4nc3str4l
 
