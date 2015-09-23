@@ -15,7 +15,7 @@ ScrumMaster Team D: Cristian
     * \#issue 4 Modelar Personatge Farmer Elf(16h)   @Carlos
     *
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
-    * \#issue 5 Crear la Classe que controlarà la càmera respectant el comportament d'un joc isomètric 16 @4nc3str4l
+    * [#issue 10](../issues/10) Crear la Classe que controlarà la càmera respectant el comportament d'un joc amb perspectiva isomètrica. 16h @4nc3str4l
 
 * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
     * \#issue 6 Create the main screen with the game logo included (6h) @mgdiez
