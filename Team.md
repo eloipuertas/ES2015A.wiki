@@ -40,7 +40,6 @@ Equip B. Edificis i d'altres objectes.
 * Josu Pastor Almor (**josuPastorAlmor**)	
 * Carlos Pons Gomila (**lays1989**)	
 * Daniel Rivero Martinez (**danielrivero**)	
-* Antonio Zamora (**???**)
 
 ---
 
