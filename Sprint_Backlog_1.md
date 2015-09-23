@@ -1,6 +1,6 @@
 Sprint Backlog 1
 
-ScrumMaster Team A: Alejandro\n
+ScrumMaster Team A: Alejandro
 ScrumMaster Team B: Josu
 ScrumMaster Team C: Marc
 ScrumMaster Team D: Cristian
