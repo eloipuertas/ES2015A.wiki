@@ -69,7 +69,7 @@ Equip C. Logica del Joc. Menús i GUI
 * Yue Lin (**Yue93**)	
 * Juan Francisco Marin Vega (**hermetico**)	
 * Raul Perez Delgado (**rperezde11**)	
-* Alexander Regla Rodriguez (**c30zD**)	
+* Alexander Reglà Rodríguez (**c30zD**)	
 
 2 Dissenyadors
 * Marc Gonzalez Diez (**mgdiez**)
