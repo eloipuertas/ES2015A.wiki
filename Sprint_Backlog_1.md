@@ -12,3 +12,5 @@ ScrumMaster Team D: Cristian
     * \#issue 3 Modelar Personatge Farmer Humà(16h)   @Fernando
     * \#issue 3 Modelar Personatge Farmer Elf(16h)   @Carlos
     *
+* \#18. As a player, I want to position the camera wherever in the map. [High priority]
+    * \#issue 4 Crear la Classe que controlarà la càmera 16 @4nc3str4l
