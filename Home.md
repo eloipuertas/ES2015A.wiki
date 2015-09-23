@@ -12,3 +12,5 @@ Welcome to the ES2015A wiki!
 * [Product BackLog](Product_Backlog)
 
 * [Sprint Backlog 1](Sprint_Backlog_1)
+
+* [Git best practices](Git-best-practices)
