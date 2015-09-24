@@ -22,7 +22,7 @@ ScrumMaster Team D: Cristian
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. (High priority) (16h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them.
     * [#issue 22](../issues/22) Crear classe per controlar els recursos, quantitat, localitzacio, tipus.
-    @srferran
+    [@srferran]
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
     * [#issue 11](../issues/11) Add fog that hides everything from the player when his units aren't near it. (16h) @MSoler
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
