@@ -29,4 +29,4 @@ Best practices
 
 * [Design decisions](Design-decisions)
 
-* [Game Structure](Game-structure) (proposition)
+* [Game Structure](Game-structure) (proposition) (not closed)
