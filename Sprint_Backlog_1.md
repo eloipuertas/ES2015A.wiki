@@ -15,10 +15,10 @@ ScrumMaster Team D: Cristian
     * [#issue 16](../issues/16) Modelar Personatge Farmer Elf(16h) [@ccortessanchez]
 (../issues/assigned/ccortessanchez)
     * [#issue 17](../issues/17) Model Female Human (16h) [@Kelzace] (../issues/assigned/Kelzace)
-    * [#issue 20](../issues/20) Model Female Elf (16h) [@raulvega26] (../issues/assigned/raulvega26)
+    * [#issue 21](../issues/20) Model Female Elf (16h) [@raulvega26] (../issues/assigned/raulvega26)
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players.
     * [#issue 13](../issues/13) Modelar Personatge Hero Elf(16h) @blascoj2
-    * [#issue 21](../issues/21) Modelar Personatge Hero Humà(16h) @jdalmauc88
+    * [#issue 20](../issues/21) Modelar Personatge Hero Humà(16h) @jdalmauc88
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. (High priority) (16h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
     * [#issue 11](../issues/11) Add fog that hides everything from the player when his units aren't near it. (16h) @MSoler
