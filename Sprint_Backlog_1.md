@@ -14,7 +14,7 @@ ScrumMaster Team D: Cristian
     * \#issue 3 Modelar Personatge Farmer Humà(16h)   @Fernando
     * \#issue 4 Modelar Personatge Farmer Elf(16h)   @Carlos
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players.
-    * [#issue 9](../issues/9) Modelar Personatge Hero Elf(16h) @blascoj2
+    * [#issue 12](../issues/12) Modelar Personatge Hero Elf(16h) @blascoj2
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
     * [#issue 11](../issues/11) Add fog that hides everything from the player when his units aren't near it. (16h) @MSoler
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
