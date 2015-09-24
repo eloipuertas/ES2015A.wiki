@@ -28,13 +28,13 @@ ScrumMaster Team D: Cristian
     * [#issue 10](../issues/10) Crear la Classe que controlarà la càmera respectant el comportament d'un joc amb perspectiva isomètrica. 16h @4nc3str4l
 
 * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
-    * \#issue 6 Create the main screen with the game logo included (6h) @mgdiez
-    * \#issue 7 Create the three buttons (Play, Load Game, Tutorial) and include them to the main screen(4h) @mgdiez
-    * \#issue 8 Create the game logo (2h) @mgdiez
-    * \#issue 10 Make Main Menu logic (5h) @rperezde11
+    * \#issue 6 Create the main screen with the game logo included (7h) [@mgdiez]
+    * \#issue 7 Create the three buttons (Play, Load Game, Tutorial) and include them to the main screen(5h) [@mgdiez]
+    * \#issue 8 Create the game logo (4h) [@mgdiez]
+    * \#issue 10 Make Main Menu logic (5h) [@rperezde11]
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
-    * \#issue 9 Create the design where the features of units and buildings will be shown. (4h) @mgdiez
+    * \#issue 9 Create the basic design of the HUD where features, information, etc. will be shown. (16h) [@cnavas88]
     * [#issue 15] (../issues/15) Create the logic behind selecting an element of the world and showing some feedback (6h) [@hermetico]
     * [#issue 19] (../issues/19) Create a menu object to see the features of units/buildings when element is selected (16h) [@daniestrella1] (../issues/assigned/daniestrella1)
 
