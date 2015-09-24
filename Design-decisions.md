@@ -1,6 +1,6 @@
-1. Each (1) Unity unit is equivalent to 1 meter (real life)
+1. Each (1) Unity3D unit is equivalent to 1 meter (real life)
 
-2. Units have a base height of 1.8 units, approximately
+2. Units (Characters, models...) have a base height of 1.8 units, approximately
 
 3. Buildings are, more or less, double size ~3.6
 
