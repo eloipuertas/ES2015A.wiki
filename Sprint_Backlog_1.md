@@ -12,7 +12,7 @@ ScrumMaster Team D: Cristian
     * [#issue 9](../issues/9) Balancing units attributes (health, damage...) (3h) [@gpascualg](../issues/assigned/gpascualg)
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
     * \#issue 3 Modelar Personatge Farmer Humà(16h)   @Fernando
-    * \#issue 4 Modelar Personatge Farmer Elf(16h)   @Carlos
+    * [#issue 16] Modelar Personatge Farmer Elf(16h)   @ccortessanchez
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players.
     * [#issue 13](../issues/13) Modelar Personatge Hero Elf(16h) @blascoj2
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
