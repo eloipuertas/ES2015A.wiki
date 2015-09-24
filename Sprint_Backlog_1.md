@@ -11,7 +11,7 @@ ScrumMaster Team D: Cristian
     * [#issue 7](../issues/7) Hero class, interface and API (2h) [@gpascualg](../issues/assigned/gpascualg)
     * [#issue 9](../issues/9) Balancing units attributes (health, damage...) (3h) [@gpascualg](../issues/assigned/gpascualg)
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
-    * \#issue 14 Modelar Personatge Farmer Humà(16h) @ fpadillasanchez
+    * \#issue 14 Modelar Personatge Farmer Humà(16h) @fpadillasanchez
     * [#issue 16](../issues/16) Modelar Personatge Farmer Elf(16h) [@ccortessanchez]
 (../issues/assigned/ccortessanchez)
     * [#issue 17](../issues/17) Model Female Human (16h) [@Kelzace] (../issues/assigned/Kelzace)
