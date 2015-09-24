@@ -20,7 +20,7 @@ discutir resto de nomenclatura
 
 Propuesta de organización de proyecto para hacer mas sencilla la integración
 ```
-March Death
+March of Death
   +-Assets
   |  +-Materials
   |  +-Models
@@ -40,12 +40,12 @@ March Death
 * `bin` En esta carpeta van los ejectutables para Windows/Linux/Mac, se actualizará en cada Sprint justo antes de hacer el merge con el master.
 Ramificación de directorios
 
-Dentro de la carpeta `Marchdeath/Assets/`están todos los elementos que que vamos a incluir en el juego. Dentro de cada subcarpeta (Materials/Models/Prefabs/Scripts/Textures) Ramificaremos de forma que cada elemento este en un directorio acorde a su función.
+Dentro de la carpeta `Marchofdeath/Assets/`están todos los elementos que que vamos a incluir en el juego. Dentro de cada subcarpeta (Materials/Models/Prefabs/Scripts/Textures) Ramificaremos de forma que cada elemento este en un directorio acorde a su función.
 
 _Ejemplos_
 
-* Scripts de la escena 1 `Marchdeath/Assets/Scripts/Scene 1`
-* Audio comun a varias escenas `Marchdeath/Assets/Music/common`
+* Scripts de la escena 1 `Marchofdeath/Assets/Scripts/Scene 1`
+* Audio comun a varias escenas `Marchofdeath/Assets/Music/common`
 
 
 abierto a modificaciones
