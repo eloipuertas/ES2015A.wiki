@@ -25,8 +25,6 @@ Best practices
 
 * [C# best practices](C%23-best-practices)
 
-* [Unity best practices](Unity-best-practices)
-
 * [Design decisions](Design-decisions)
 
 * [Game Structure](Game-structure-and-best-practices) (proposition) (not closed)
