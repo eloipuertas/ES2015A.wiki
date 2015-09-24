@@ -13,6 +13,10 @@ Welcome to the ES2015A wiki!
 
 * [Sprint Backlog 1](Sprint_Backlog_1)
 
-* [Git best practices](Git-best-practices)
+Best practices
+=============
 
+* [Git best practices](Git-best-practices)
+* [C# best practices](C%23-best-practices)
+* [Unity best practices](Unity-best-practices)
 * [Design decisions](Design-decisions)
