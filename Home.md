@@ -17,6 +17,9 @@ Best practices
 =============
 
 * [Git best practices](Git-best-practices)
+
 * [C# best practices](C%23-best-practices)
+
 * [Unity best practices](Unity-best-practices)
+
 * [Design decisions](Design-decisions)
