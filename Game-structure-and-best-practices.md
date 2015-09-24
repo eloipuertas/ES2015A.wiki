@@ -31,8 +31,9 @@ March of Death
   |  +-Scripts
   |  +-Textures
   |  +-Resources
+  |  +-Standard Assets
+  |  +-Units
   +-ProjectSettings
-  +-bin
 ```
 * `Resources` Esta carpeta debe tener este nombre ya que dentro meteremos los objetos/imágenes etc que cargaremos en runtime para que una vez echo el build el *.exe sea capaz de acceder a los objetos, sino no los encuentra.
 * `Assets` Hace referencia a todos los elementos del juego.
@@ -47,5 +48,19 @@ _Ejemplos_
 * Scripts de la escena 1 `Marchofdeath/Assets/Scripts/Scene 1`
 * Audio comun a varias escenas `Marchofdeath/Assets/Music/common`
 
+### Scripts
+```
++Assets
+| ...
+|--- Scripts
+     |--- Storage
+     |--- Utils
+| ...
+```
+
+Donde:
+
+* `Storage`: Contiene los Unit loaders y almacena su informacion
+* `Utils`: Clases auxiliares
 
 abierto a modificaciones
