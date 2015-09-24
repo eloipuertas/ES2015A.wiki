@@ -23,3 +23,5 @@ Best practices
 * [Unity best practices](Unity-best-practices)
 
 * [Design decisions](Design-decisions)
+
+* [Game Structure](Game-structure) (proposition)
