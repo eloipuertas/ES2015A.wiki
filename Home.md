@@ -16,7 +16,7 @@ Welcome to the ES2015A wiki!
 Guides
 =======
 
-* [Git - Guia ràpida (Consola/Bash)](Git---Guia-ràpida-(Consola-Bash))
+* [Git - Guia ràpida (Consola/Bash)](Git---Guia-ràpida-(Consola-i-Bash))
 
 Best practices
 =============
@@ -29,4 +29,4 @@ Best practices
 
 * [Design decisions](Design-decisions)
 
-* [Game Structure](Game-structure) (proposition) (not closed)
+* [Game Structure](Game-structure-and-best-practices) (proposition) (not closed)
