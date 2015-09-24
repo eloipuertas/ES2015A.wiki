@@ -17,7 +17,7 @@ ScrumMaster Team D: Cristian
     * [#issue 17](../issues/17) Model Female Human (16h) [@Kelzace] (../issues/assigned/Kelzace)
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players.
     * [#issue 13](../issues/13) Modelar Personatge Hero Elf(16h) @blascoj2
-* \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. (High priority) (16h) [@josuPastorAlmor]
+* \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. (High priority) (16h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
     * [#issue 11](../issues/11) Add fog that hides everything from the player when his units aren't near it. (16h) @MSoler
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
