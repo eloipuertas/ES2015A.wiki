@@ -32,5 +32,6 @@ ScrumMaster Team D: Cristian
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
     * \#issue 9 Create the design where the features of units and buildings will be shown. (4h) @mgdiez
     * [#issue 15] (../issues/15) Create the logic behind selecting an element of the world and showing some feedback (6h) [@hermetico]
+    * [#issue 19] (../issues/19) Create a menu object to see the features of units/buildings when element is selected (16h) [@daniestrella1]
 
     
