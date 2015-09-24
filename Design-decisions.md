@@ -4,4 +4,4 @@
 
 3. Buildings are, more or less, double size ~3.6
 
-4. *Animator Unified*: Every unit should be able to attach to an animatior controller to simplify group actions (ie. move, attack, etc.)
+4. *Animator Unified*: Every unit should be able attachable to an animatior controller to simplify group actions (ie. move, attack, etc.)
