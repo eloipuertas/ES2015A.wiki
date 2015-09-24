@@ -4,7 +4,7 @@
 [???]
 
 ## VideoGame Development Name:
-*March Death*
+*March of Death*
 
 ## Theme:
 Game based on Warhammer fantasy (c) [world](https://en.wikipedia.org/wiki/Races_and_nations_of_Warhammer_Fantasy).
