@@ -52,7 +52,9 @@ git push origin devel_d-unit_api
 
 En endavant ja podrem fer simplement `git push`.
 
-*Nota: Realment no és necessari enviar la branca remotament, sempre es pot treballar en local, fer un merge (com més endavant veurem) i pujar directament la branca sobre la que hem fet el merge.*
+*Nota: Per fer el primer push, que crea la branch remotament, no és necessari afegir nou codi ni editar res. Podem fer el push immediatament després del checkout*
+
+*Nota2: Realment no és necessari enviar la branca remotament, sempre es pot treballar en local, fer un merge (com més endavant veurem) i pujar directament la branca sobre la que hem fet el merge.*
 
 
 Afegir arxius i fer un commit
