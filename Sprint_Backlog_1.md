@@ -41,9 +41,12 @@ ScrumMaster Team D: Cristian
 
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
     * [#issue 23](../issues/23)  Modeling sawmill (16h) [@lays1989](../issues/assigned/lays1989)
+    * [#issue 27](../issues/27) Building information storing (8h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 28](../issues/28) Building base class, interface and API (3h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 29](../issues/29) Main building class, interface and API (2h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 30](../issues/30) Balancing units attributes (building time, time to creation units...) (3h) [@gpascualg](../issues/assigned/aviaplana)
 
 * \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
     * [#issue 26](../issues/26) Create a menu to show the all possible action which the player can select (16h) [@Yue93] (../issues/assigned/Yue93)
-
 
     
