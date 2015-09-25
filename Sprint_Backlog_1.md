@@ -20,6 +20,7 @@ ScrumMaster Team D: Cristian
     * [#issue 13](../issues/13) Modelar Personatge Hero Elf(16h) @blascoj2
     * [#issue 20](../issues/20) Modelar Personatge Hero Humà(16h) @jdalmauc88
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. (High priority) (16h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
+
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them.
     * [#issue 22](../issues/22) Classe per controlar els recursos, quantitat, localitzacio, tipus(8h) [@srferran](../issues/assigned/srferran)
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
@@ -37,5 +38,8 @@ ScrumMaster Team D: Cristian
     * \#issue 9 Create the basic design of the HUD where features, information, etc. will be shown. (16h) [@cnavas88]
     * [#issue 15] (../issues/15) Create the logic behind selecting an element of the world and showing some feedback (6h) [@hermetico]
     * [#issue 19] (../issues/19) Create a menu object to see the features of units/buildings when element is selected (16h) [@daniestrella1] (../issues/assigned/daniestrella1)
+
+* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+    * [#issue 23](../issues/23)  Modeling sawmill (16h) [@lays1989](../issues/assigned/lays1989)
 
     
