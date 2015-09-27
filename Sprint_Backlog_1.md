@@ -49,6 +49,7 @@ ScrumMaster Team D: Cristian
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
     * [#issue 23](../issues/23) Modeling sawmill (16h) [@lays1989](../issues/assigned/lays1989)
     * [#issue 25](../issues/25) Modeling farm (16h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+    * [#issue 28](../issues/28) Modeling the mining building (16h) [@quimmontal](../issues/assigned/quimmontal)
     * [#issue 27](../issues/27) Building information storing (8h) [@aviaplana](../issues/assigned/aviaplana)
     * [#issue 28](../issues/28) Building base class, interface and API (3h) [@aviaplana](../issues/assigned/aviaplana)
     * [#issue 29](../issues/29) Main building class, interface and API (2h) [@aviaplana](../issues/assigned/aviaplana)
