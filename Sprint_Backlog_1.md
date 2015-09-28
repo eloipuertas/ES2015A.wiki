@@ -49,6 +49,7 @@ ScrumMaster Team D: Cristian
     * \#issue 7 Create the three buttons (Play, Load Game, Tutorial) and include them to the main screen(5h) [@mgdiez]
     * \#issue 8 Create the game logo (4h) [@mgdiez]
     * \#issue 10 Make Main Menu logic (5h) [@rperezde11]
+    * \#issue 31 Link the main menu with other scenes. (3h) [@rperezde11]
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
     * \#issue 9 Create the basic design of the HUD where features, information, etc. will be shown. (16h) [@cnavas88]
