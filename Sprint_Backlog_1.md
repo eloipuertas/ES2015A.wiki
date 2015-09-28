@@ -59,6 +59,6 @@ ScrumMaster Team D: Cristian
     * [#issue 26](../issues/26) Create a menu to show the all possible action which the player can select (16h) [@Yue93] (../issues/assigned/Yue93)
 
 * \#36. As a user, I want to select one civilization to play. [High priority]
-    * \#issue29 Create menu to select civilization (8h) (@c30zD)
+    * \#issue29 Create menu to select player's civilization (8h) (@c30zD)
 
     
