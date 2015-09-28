@@ -22,6 +22,15 @@ ScrumMaster Team D: Cristian
     * [#issue 13](../issues/13) Modelar Personatge Hero Elf(16h) @blascoj2
     * [#issue 20](../issues/20) Modelar Personatge Hero Humà(16h) @jdalmauc88
 
+* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+    * [#issue 23](../issues/23) Modeling sawmill (16h) [@lays1989](../issues/assigned/lays1989)
+    * [#issue 25](../issues/25) Modeling farm (16h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+    * [#issue 28](../issues/28) Modeling the mining building (16h) [@quimmontal](../issues/assigned/quimmontal)
+    * [#issue 27](../issues/27) Building information storing (8h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 28](../issues/28) Building base class, interface and API (3h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 29](../issues/29) Main building class, interface and API (2h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 30](../issues/30) Balancing units attributes (building time, time to creation units...) (3h) [@aviaplana](../issues/assigned/aviaplana)
+
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
     * [#issue 18](../issues/18) Modeling Human Main Civil Building (16h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
     * [#issue 27](../issues/27) Modeling Elf Main Civil Building (16h) [@danielrivero] (../issues/assigned/danielrivero)
@@ -46,16 +55,10 @@ ScrumMaster Team D: Cristian
     * [#issue 15] (../issues/15) Create the logic behind selecting an element of the world and showing some feedback (6h) [@hermetico]
     * [#issue 19] (../issues/19) Create a menu object to see the features of units/buildings when element is selected (16h) [@daniestrella1] (../issues/assigned/daniestrella1)
 
-* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
-    * [#issue 23](../issues/23) Modeling sawmill (16h) [@lays1989](../issues/assigned/lays1989)
-    * [#issue 25](../issues/25) Modeling farm (16h) [@pmolinfe8](../issues/assigned/pmolinfe8)
-    * [#issue 28](../issues/28) Modeling the mining building (16h) [@quimmontal](../issues/assigned/quimmontal)
-    * [#issue 27](../issues/27) Building information storing (8h) [@aviaplana](../issues/assigned/aviaplana)
-    * [#issue 28](../issues/28) Building base class, interface and API (3h) [@aviaplana](../issues/assigned/aviaplana)
-    * [#issue 29](../issues/29) Main building class, interface and API (2h) [@aviaplana](../issues/assigned/aviaplana)
-    * [#issue 30](../issues/30) Balancing units attributes (building time, time to creation units...) (3h) [@aviaplana](../issues/assigned/aviaplana)
-
 * \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
     * [#issue 26](../issues/26) Create a menu to show the all possible action which the player can select (16h) [@Yue93] (../issues/assigned/Yue93)
+
+* \#36. As a user, I want to select one civilization to play. [High priority]
+    * \#issue29 Create menu to select civilization (8h) (@c30zD)
 
     
