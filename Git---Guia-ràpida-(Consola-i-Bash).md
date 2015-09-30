@@ -90,6 +90,20 @@ git add . -A
 
 I el següent commit ja tindrà en compte tals arxius borrats i moguts.
 
+He codificat en una branca que no tocava
+==========
+Si encara no has fet `commit`, tranquil, no passa res. Simplement fes un `checkout` a la branca on vulguis fer el commit i ja està. No perdràs cap canvi, així que no et preocupis.
+
+Si ja has fet el commit, tot i que hi ha mètodes per arreglar-ho, són perillosos i poden reescriure l'arbre de referències del repositori, i per tant no les explicarem.
+
+Donat aquest cas, pots si vols modificar el missatge del commit per esclarir que realment no hauria d'anar a la branca aquesta. Pots editar el missatge de l'últim commit (**si no has fet `push` encara**) amb:
+
+```
+git commit --amend
+```
+
+Si ja has fet el `commit`, o `push`, i encara vols treballar a la teva branca, fes un merge cap aquesta.
+
 Integrar canvis entre branques
 ========
 
