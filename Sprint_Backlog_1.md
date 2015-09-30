@@ -56,7 +56,7 @@
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
     * \#issue 9 Create the basic design of the HUD where features, information, etc. will be shown. (16h) [@cnavas88](../issues/assigned/cnavas88)
-    * [#issue 15] (../issues/15) Create the logic behind selecting an element of the world and showing some feedback (6h) [@hermetico](../issues/assigned/hermetico)
+    * [#issue 15] (../issues/15) Create the logic behind selecting an element of the world and showing some feedback (8h) [@hermetico](../issues/assigned/hermetico)
     * [#issue 19] (../issues/19) Create a menu object to see the features of units/buildings when element is selected (16h) [@daniestrella1] (../issues/assigned/daniestrella1)
 
 * \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
@@ -64,5 +64,6 @@
 
 * \#36. As a user, I want to select one civilization to play. [High priority]
     * [#issue 29] (../issues/29) Create menu to select player's civilization (8h) [@c30zD](../issues/assigned/c30zD)
-
+* \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
+    * [#issue 33] (.../issues/33) Create a minimap linked with the map and the main camera (8h) [@hermetico](../issues/assigned/hermetico)
     
