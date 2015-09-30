@@ -9,4 +9,5 @@
 [Dessign Notes](Dessign-Notes)
 
 [Product Backlog](Product_Backlog)
-[Product Backlog](Sprint_Backlog_1)
+
+[Sprint Backlog 1](Sprint_Backlog_1)
