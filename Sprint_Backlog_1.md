@@ -30,8 +30,8 @@
     * [#issue 25](../issues/25) Modeling farm (16h) [@pmolinfe8](../issues/assigned/pmolinfe8)
     * [#issue 28](../issues/28) Modeling the mining building (16h) [@quimmontal](../issues/assigned/quimmontal)
     * [#issue 27](../issues/27) Building information storing (8h) [@aviaplana](../issues/assigned/aviaplana)
-    * [#issue 28](../issues/28) Building base class, interface and API (3h) [@aviaplana](../issues/assigned/aviaplana)
-    * [#issue 29](../issues/29) Main building class, interface and API (2h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 31](../issues/28) Building base class, interface and API (3h) [@aviaplana](../issues/assigned/aviaplana)
+    * [#issue 32](../issues/29) Main building class, interface and API (2h) [@aviaplana](../issues/assigned/aviaplana)
     * [#issue 30](../issues/30) Balancing units attributes (building time, time to creation units...) (3h) [@aviaplana](../issues/assigned/aviaplana)
 
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
