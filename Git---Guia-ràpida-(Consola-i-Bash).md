@@ -178,3 +178,25 @@ Si a més a més vam fer un (o més) `push` d'aquesta branca, caldrà borrar rem
 ```
 git push origin :devel_d-unit_api
 ```
+
+There is no tracking information for the current branch.
+=============
+És possible que en clients git moderns es perdi, sobretot al fer pulls quan hi ha noves branques, la informació d'on s'ha de pujar una branca.
+
+Com està comentat més adalt, una cosa es la branca local `devel_d-unit_api` i l'altre la remota `remotes/origin/devel_d-unit_api`. Normalment ambdues es corresponen en nom, en aquest cas `devel_d-unit_api`, però podrieu triar que no fos així.
+
+En qualsevol cas, si no sabeu el nom de la branca remota, ho podeu consultar amb `git branch -a`.
+
+Com diu el missatge d'error, el problema es que git no sap a quina branca remota associar la branca local. En aquest cas, com que sabem que els noms es corresponen, simplement farem:
+
+```
+git branch --set-upstream-to=origin/devel_d-unit_api devel_d-unit_api
+```
+
+I problema solucionat. *Fixa't que s'ha omés la part de `remotes/`, doncs ja ho té en compte automàticament*
+
+Alternativament, sempre podem fer un `pull` indicant origen i branca:
+
+```
+git pull origin devel_d-unit_api
+```
