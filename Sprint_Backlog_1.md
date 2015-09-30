@@ -1,11 +1,12 @@
 #Sprint Backlog 1
 
-###ScrumMasters
+### ScrumMasters
 + Team A: Alejandro
 + Team B: Josu
 + Team C: Marc
 + Team D: Cristian
 
+### Backlog
 
 * \#1 As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
     * [#issue 5](../issues/5) Unit information storing (8h) [@gpascualg](../issues/assigned/gpascualg)
