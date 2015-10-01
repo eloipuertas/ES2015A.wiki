@@ -6,7 +6,7 @@
 |····2.1 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
 |3. [Sistema d'events - Actor](#sistema-devents---actor)
 |····3.1 [Entenent la classe Actor<T>](#entenent-la-classe-actor)|
-|····3.2 [Crear nous events i llençar-los](#crear-nous-events-i-llenarlos)|
+|····3.2 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
 
 En aquesta documentació ens centrem amb l'ús de la API d'Entity, el que inclou:
 * IGameEntity (classe pare per unitats i edificis)
