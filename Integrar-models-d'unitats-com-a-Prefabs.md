@@ -44,4 +44,4 @@ per
 
 Ara podeu fer clicks al mapa i el vostre model es mourà en aquella direcció. Si ja hi va de cara, perfecte, sinó des de l'`Inspector` haureu de canviar la rotació en l'eix `y` fins que quadri.
 
-Si no hi ha errors i ja caminare recte, hem acabat.
+Si no hi ha errors i ja caminare recte, hem acabat. **Recorder de tornar a deixar la línia de `Unit.cs` com estava al principi!**
