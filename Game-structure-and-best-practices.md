@@ -35,7 +35,6 @@ March of Death
   |  |  +-Data
   |  |  |  +-Units
   |  +-Standard Assets
-  |  +-Units
   +-ProjectSettings
 ```
 * `Resources` Esta carpeta debe tener este nombre ya que dentro meteremos los objetos/imágenes etc que cargaremos en runtime para que una vez echo el build el *.exe sea capaz de acceder a los objetos, sino no los encuentra.
