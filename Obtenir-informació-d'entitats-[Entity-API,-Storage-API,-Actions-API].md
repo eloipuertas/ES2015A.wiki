@@ -179,7 +179,9 @@ class Unit : Actor<Unit.Actions>
 ...
 
 class Building : Actor<Building.Actions>
+{
     public enum Actions { DAMAGED, DESTROYED }
+....
 ```
 
 Fent això hem aconseguit que `Unit` sigui un `Actor` que solament accepti valors de `Unit.Actions` i que `Building` sigui un `Actor` que solament accepti valors de `Building.Actions`.
