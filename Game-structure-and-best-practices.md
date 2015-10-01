@@ -25,12 +25,15 @@ March of Death
   |  +-Materials
   |  +-Models
   |  +-Music
-  |  +-Prefabs
   |  +-Scenarios
   |  +-Scene
   |  +-Scripts
   |  +-Textures
   |  +-Resources
+  |  |  +-Prefabs
+  |  |  |  +-Units
+  |  |  +-Data
+  |  |  |  +-Units
   |  +-Standard Assets
   |  +-Units
   +-ProjectSettings
