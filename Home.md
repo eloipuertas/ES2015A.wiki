@@ -18,6 +18,8 @@ Documentation
 
 * [Obtenir informació d'entitats [Entity API, Storage API, Actions API]](Obtenir-informació-d'entitats-%5BEntity-API,-Storage-API,-Actions-API%5D)
 
+* [Integrar models d'unitats com a Prefabs](Integrar-models-d'unitats-com-a-Prefabs)
+
 Guides
 =======
 
