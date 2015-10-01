@@ -2,10 +2,10 @@
 |Índex|
 |:-----------------|
 |1. [Convencions de nom](#user-content-convencions-de-nom)|
-|2. [Accedir a la informació d'un GameObject](#accedir-a-la-informació-dun-GameObject)|
+|2. [Accedir a la informació d'un GameObject](#accedir-a-la-informació-dun-gameobject)|
 |····2.1 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
 |3. [Sistema d'events - Actor](#sistema-devents---actor)
-|····3.1 [Entenent la classe Actor<T>](#entenent-la-classe-actor)|
+|····3.1 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
 |····3.2 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
 
 En aquesta documentació ens centrem amb l'ús de la API d'Entity, el que inclou:
@@ -20,13 +20,17 @@ No inclou:
 * Crear nous tipus d'unitats (TODO: Link a docu pertinent)
 * Crear nous tipus d'habilitats (TODO: Link a docu pertinent)
 
-Per tant, del següent diagrama farem referència a la part "groga" solament.
+Del següent diagrama tocarem:
+
+* Groc, per interectuar amb `IGameEntity`
+* Blau, per interectuar amb els atributs `EntityInfo`
+* Verd, per llistar les accions
 
 [![entity_diagram](https://cloud.githubusercontent.com/assets/1239061/10204718/b107933e-67bd-11e5-855b-9777d1abc406.png)](https://cloud.githubusercontent.com/assets/1239061/10204718/b107933e-67bd-11e5-855b-9777d1abc406.png)
 
 Convencions de nom
 ========
-Per simplificar, quan vulguem referir-nos indiferentment a una `Unit` o `Building`, direm `Entity`. Realment no existeix cap classe `Entity`, simplement tenir present que pot ser qualsevol dels dos anteriors.
+Per simplificar, quan volguem referir-nos indiferentment a una `Unit` o `Building`, direm `Entity`. Realment no existeix cap classe `Entity`, simplement tenir present que pot ser qualsevol dels dos anteriors.
 
 Accedir a la informació d'un GameObject
 ==========
@@ -72,7 +76,7 @@ else if (entity.info.isBuilding)
 
 Llistar accions i obtenir-les
 --------
-D'igual forma que abans obteníem els diferents atributs, podem obtenir un llistat d'habilitats i l'objecte en qüestió.
+D'igual forma que abans obteníem els diferents atributs, podem obtenir un llistat d'habilitats de l'objecte en qüestió.
 
 ```c#
 // Obtenim entity
@@ -98,12 +102,13 @@ foreach (EntityAction action in entity.info.actions)
 Sistema d'events - Actor
 ===========
 Per controlar el joc podem optar per dues solucions (que no tenen perquè ser mutuament excloents):
+
 1. Utilitzar un sistema de pooling (a cada update preguntar als objectes si tenen dades noves)
-2. Utilitzar un sistema d'events (quan hi ha una dada nova, notifica als interesats).
+2. Utilitzar un sistema d'events (quan hi ha una dada nova, notificar als interesats).
 
 El sistema d'actor-observador implementa una solució per (2). Normalment aquests patrons realitzen el següent:
 
-Un Actor és aquell objecte que genera dades, i un Observador aquell que desitja utilitzar aquestes dades. Tot i que normalment es defineix una classe per cada un dels rols, s'ha volgut simplificar i solament s'implementa l'`Actor`.
+Un `Actor` és aquell objecte que genera dades, i un `Observador` aquell que desitja utilitzar aquestes dades. Tot i que normalment es defineix una classe per cada un dels rols, s'ha volgut simplificar i solament s'implementa l'`Actor`.
 
 Supossem el següent escenari:
 
@@ -126,7 +131,7 @@ unit.register(Unit.DAMAGED, ui.onUnitDamaged);
 
 Per tant, el mètode `register` ens permet, automàticament, ser notificats de l'acció `DAMAGED` mitjançant una crida al mètode `onUnitDamaged`.
 
-És important recalcar que el mètode que se li passa a registre solament pot tenir 1 únic paràmetre, una variable de tipus `GameObject`. Quan es cridi, aquest `gameObject` serà el que ha llençat l'event.
+És important recalcar que el mètode que se li passa a `register`solament pot tenir 1 únic paràmetre, una variable de tipus `GameObject`. Quan es cridi, aquest `gameObject` serà el que ha llençat l'event.
 
 Mentre no fem res més, cada cop que la unitat sigui danyada, es cridarà el mètode. Ara bé, si volguéssim deixar de rebre l'event, solament hauríem de fer:
 
@@ -136,7 +141,7 @@ unit.unregister(Unit.DAMAGED, ui.onUnitDamaged);
 
 I ja no rebríem més aquest event.
 
-Entenent la classe Actor<T>
+Entenent la classe Actor\<T\>
 -----------------
 El primer que crida l'atenció d'aquesta classe es la `T` aquesta.
 
