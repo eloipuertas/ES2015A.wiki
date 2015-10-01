@@ -16,7 +16,7 @@ Welcome to the ES2015A wiki!
 Documentation
 =======
 
-* [[WIP] Entity API](Entity-API)
+* [Obtenir informació d'entitats [Entity API, Storage API, Actions API]](Obtenir-informació-d'entitats-%5BEntity-API,-Storage-API,-Actions-API%5D)
 
 Guides
 =======
