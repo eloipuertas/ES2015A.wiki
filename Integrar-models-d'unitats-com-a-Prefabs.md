@@ -1,4 +1,4 @@
-S'explica a continuació partint del codi disponible en `devel`, així com de l'estructura de carpetes de `devel` (canviada en el commit 1960ee78620fb994724bee60a47f2a128e6eaa3f).
+S'explica a continuació partint del codi disponible en `devel`, així com de l'estructura de carpetes de `devel` (canviada en el commit `1960ee78620fb994724bee60a47f2a128e6eaa3f`).
 
 Els pasos a realitzar seran:
 
@@ -21,10 +21,9 @@ Continuarem adjuntant l'Script `Unit`. Per fer-ho seleccionarem el Prefab i des 
 Ara hauria de sortir un component nou en aquest Prefab (just adalt d'on estavem). Si us ho fixeu us deixa triar tant `race` com `type`. Seleccioneu el valor apropiat pel vostre model.
 
 Per acabar solament heu d'afegir un altre component, un `Rigidbody`. Aquest serveix per aplicar correctament la física i moviment en la unitat. Farem: `Add Component` -> `Physics` -> `Rigidbody`.
-Cal marcar un seguit de coses en `Constraints` de moment, per assegurar que mentre el mapa no està acabat la unitat no actui amb forces externes (que no siguin de l'script `Unit`). En el component recentment afegit de `Rigidbody` obrirem `Constraints` i marcarem: 
+Cal marcar un seguit de coses en `Constraints` de moment, per assegurar que mentre el mapa no està acabat la unitat no actui amb forces externes (que no siguin de l'script `Unit`). En el component recentment afegit de `Rigidbody` obrirem `Constraints` i marcarem en Forces: `x` i `z`, i en Rotaciones: `x`, `y` i `z`.
 
 En principi la integració ja està feta, però cal comprobar que tot segueix funcionant i que el model està ben rotat per caminar.
-
 
 
 Testejar que tot funciona
@@ -44,3 +43,5 @@ per
 ```
 
 Ara podeu fer clicks al mapa i el vostre model es mourà en aquella direcció. Si ja hi va de cara, perfecte, sinó des de l'`Inspector` haureu de canviar la rotació en l'eix `y` fins que quadri.
+
+Si no hi ha errors i ja caminare recte, hem acabat.
