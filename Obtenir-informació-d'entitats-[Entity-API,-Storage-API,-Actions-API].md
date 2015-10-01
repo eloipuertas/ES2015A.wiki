@@ -74,6 +74,18 @@ else if (entity.info.isBuilding)
 }
 ```
 
+Atributs d'una unitat
+---------
+
+Una unitat, com hem vist abans, té un seguit d'atributs disponibles, els quals són i signifiquen:
+
+* weaponAbility: Habilitat en armes, quant més alt més possible és que un atac impacti a un enemic. També, en cas de defensa, quant més alt més fàcil és parar un cop cos a cos d'un enemic  (màxim 10).
+* projectileAbility: Habilitat en projectils (arcs), quan més alt més possible és que impacti a un enemic (màxim 10).
+* strength: Si un cop impacta, la força amb la que ho fa. Quant més fort més possibilitats de causar una ferida (màxim 10).
+* resistance: Si un cop impacta, la possibilitat de parar-l'ho sense rebre ferides (màxim 10).
+* attackRate: Atacs per segon que realitza la unitat
+* movementRate: Unitats de moviment per segon de la unitat. Un valor de 0 significa que no es pot moure.
+
 Llistar accions i obtenir-les
 --------
 D'igual forma que abans obteníem els diferents atributs, podem obtenir un llistat d'habilitats de l'objecte en qüestió.
