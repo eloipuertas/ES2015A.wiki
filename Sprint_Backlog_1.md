@@ -53,6 +53,7 @@
     * \#issue 8 Create the game logo (4h) [@mgdiez](../issues/assigned/mgdiez)
     * [#issue 8] (../issues/8) Make Main Menu logic (5h) [@rperezde11](../issues/assigned/rperezde11)
     * [#issue 31] (../issues/30) Link the main menu with other scenes. (3h) [@rperezde11](../issues/assigned/rperezde11)
+    * [#issue 36] (../issues/36) Make the logic of the Pause Menu and link it with the Main Menu. (8h) [@rperezde11](../issues/assigned/rperezde11)
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
     * \#issue 9 Create the basic design of the HUD where features, information, etc. will be shown. (16h) [@cnavas88](../issues/assigned/cnavas88)
