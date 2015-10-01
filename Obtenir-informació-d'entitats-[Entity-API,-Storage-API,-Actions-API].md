@@ -3,7 +3,8 @@
 |:-----------------|
 |1. [Convencions de nom](#user-content-convencions-de-nom)|
 |2. [Accedir a la informació d'un GameObject](#accedir-a-la-informació-dun-gameobject)|
-|····2.1 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
+|····2.1 [Atributs d'una unitat](#atributs-duna-unitat)|
+|····2.2 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
 |3. [Sistema d'events - Actor](#sistema-devents---actor)
 |····3.1 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
 |····3.2 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
