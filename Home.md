@@ -20,6 +20,8 @@ Documentation
 
 * [Integrar models d'unitats com a Prefabs](Integrar-models-d'unitats-com-a-Prefabs)
 
+* [Crear-noves-unitats-i-habilitats](Crear-noves-unitats-i-habilitats)
+
 Guides
 =======
 
