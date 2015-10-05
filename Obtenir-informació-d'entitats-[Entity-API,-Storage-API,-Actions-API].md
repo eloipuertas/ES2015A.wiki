@@ -95,7 +95,7 @@ Una unitat, com hem vist abans, té un seguit d'atributs disponibles, els quals 
 Atributs d'un recurs i explicació de funcionament
 ---------
 
-En el cas dels recursos es mantenen els mateixos que per a les unitats i s'afegeixen alguns de nous. Hi han atributs que no tenen sentit i s'eliminaran mes endavant ( `attackRate` `movementRate`). 
+En el cas dels recursos es mantenen els mateixos que per a les unitats i s'afegeixen alguns de nous. Hi han atributs que no tenen sentit i s'eliminaran mes endavant ( `attackRate` `movementRate` `...`).
 
 * storeSize: El recurs genera materials en cicles de producció. Si no hi ha cap unitat recol.lectora o es produeix més del que s'està recollint es guarden al recúrs fins a un cert límit anomenat `storeSize`.
 * maxUnits: Màxim nombre d'unitats recol.lectores permès.
