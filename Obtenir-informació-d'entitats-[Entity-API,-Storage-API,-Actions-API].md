@@ -62,7 +62,7 @@ if (entity.info.isUnit)
 }
 ```
 
-Evidentment també podem castejar l'objecte `entity` a `Unit` o `Building`
+Evidentment també podem castejar l'objecte `entity` a `Unit` ,`Building` o `Resource`
 
 ```c#
 // Convé sempre comprobar abans que sigui del tipus que volem
