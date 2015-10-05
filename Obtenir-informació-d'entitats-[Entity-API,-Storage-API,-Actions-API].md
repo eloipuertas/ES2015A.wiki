@@ -97,7 +97,7 @@ Atributs d'un recurs i explicació de funcionament
 
 En el cas dels recursos es mantenen els mateixos que per a les unitats i s'afegeixen alguns de nous. Hi han atributs que no tenen sentit i s'eliminaran mes endavant ( `attackRate` `movementRate`). 
 
-* storeSize: El recurs genera materials en cicles de producció. Si no hi ha cap unitat recol.lectora o es produeix més del que s'està recollin es guarden al recúrs fins a un cert límit anomenat `storeSize`.
+* storeSize: El recurs genera materials en cicles de producció. Si no hi ha cap unitat recol.lectora o es produeix més del que s'està recollint es guarden al recúrs fins a un cert límit anomenat `storeSize`.
 * maxUnits: Màxim nombre d'unitats recol.lectores permès.
 * productionRate: qüantitat de recúrs produït en un cicle.
 * updateInterval: Interval de temps entre cicles de producció.
