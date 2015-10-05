@@ -4,7 +4,8 @@
 |1. [Convencions de nom](#user-content-convencions-de-nom)|
 |2. [Accedir a la informació d'un GameObject](#accedir-a-la-informació-dun-gameobject)|
 |····2.1 [Atributs d'una unitat](#atributs-duna-unitat)|
-|····2.2 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
+|····2.2 [Atributs d'un recúrs](#atributs-dun-recurs)|
+|····2.3 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
 |3. [Sistema d'events - Actor](#sistema-devents---actor)
 |····3.1 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
 |····3.2 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
@@ -92,7 +93,7 @@ Una unitat, com hem vist abans, té un seguit d'atributs disponibles, els quals 
 * attackRate: Atacs per segon que realitza la unitat
 * movementRate: Unitats de moviment per segon de la unitat. Un valor de 0 significa que no es pot moure.
 
-Atributs d'un recurs i explicació de funcionament
+Atributs d'un recurs
 ---------
 
 En el cas dels recursos es mantenen els mateixos que per a les unitats i s'afegeixen alguns de nous. Hi han atributs que no tenen sentit i s'eliminaran mes endavant ( `attackRate` `movementRate` `...`).
