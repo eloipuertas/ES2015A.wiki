@@ -83,4 +83,4 @@ Supossem que l'habilitat ha de realitzar algo en concret, i que com hem vist aba
 
 Tot el que hem de tenir en compte és que la classe s'ha de dir igual que l'acció però sense espais entre mig. En aquest class, la classe es diria `Nomhabilitat`.
 
-Podeu veure un exemple de com implementar tal classe en `GenericHability`.
+Podeu veure un exemple de com implementar tal classe en `GenericAbility`.
