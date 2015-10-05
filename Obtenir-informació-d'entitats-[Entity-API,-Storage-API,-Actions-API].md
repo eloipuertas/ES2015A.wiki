@@ -13,6 +13,7 @@ En aquesta documentació ens centrem amb l'ús de la API d'Entity, el que inclou
 * IGameEntity (classe pare per unitats i edificis)
 * Unit (classe per unitats)
 * Building (classe per edificis)
+* Resource (classe per recursos)
 * Actions (obtenir el llistat i l'objecte IAction)
 * Actor (gestió de gameloop per *events* vs *pooling*)
 
@@ -31,7 +32,7 @@ Del següent diagrama tocarem:
 
 Convencions de nom
 ========
-Per simplificar, quan volguem referir-nos indiferentment a una `Unit` o `Building`, direm `Entity`. Realment no existeix cap classe `Entity`, simplement tenir present que pot ser qualsevol dels dos anteriors.
+Per simplificar, quan volguem referir-nos indiferentment a una `Unit`, `Building` `Resource `, direm `Entity`. Realment no existeix cap classe `Entity`, simplement tenir present que pot ser qualsevol dels dos anteriors.
 
 Accedir a la informació d'un GameObject
 ==========
@@ -72,6 +73,10 @@ if (entity.info.isUnit)
 else if (entity.info.isBuilding)
 {
     Building building = (Building)entity;
+}
+else if (entity.info.isResource)
+{
+    Resource resource = (Resource)entity;
 }
 ```
 
