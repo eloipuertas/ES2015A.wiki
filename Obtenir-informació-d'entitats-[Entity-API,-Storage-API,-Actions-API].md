@@ -92,6 +92,16 @@ Una unitat, com hem vist abans, té un seguit d'atributs disponibles, els quals 
 * attackRate: Atacs per segon que realitza la unitat
 * movementRate: Unitats de moviment per segon de la unitat. Un valor de 0 significa que no es pot moure.
 
+Atributs d'un recurs i explicació de funcionament
+---------
+
+En el cas dels recursos es mantenen els mateixos que per a les unitats i s'afegeixen alguns de nous. Hi han atributs que no tenen sentit i s'eliminaran mes endavant ( `attackRate` `movementRate`). 
+
+* storeSize: El recurs genera materials en cicles de producció. Si no hi ha cap unitat recol.lectora o es produeix més del que s'està recollin es guarden al recúrs fins a un cert límit anomenat `storeSize`.
+* maxUnits: Màxim nombre d'unitats recol.lectores permès.
+* productionRate: qüantitat de recúrs produït en un cicle.
+* updateInterval: Interval de temps entre cicles de producció.
+
 Llistar accions i obtenir-les
 --------
 D'igual forma que abans obteníem els diferents atributs, podem obtenir un llistat d'habilitats de l'objecte en qüestió.
