@@ -30,6 +30,11 @@ Per acabar, per tal de que aquest objecte pugui colisionar amb d'altres (incluit
 
 En principi la integració ja està feta, però cal comprobar que tot segueix funcionant i que el model està ben rotat per caminar.
 
+Diferencies amb entitat recurs
+=========
+
+En general es segueix el mateix procediment que amb les unitats. Només cal vigilar que el recurs no ha de tenir cap rigidbody i que al collider del recurs cal marcar la opció `is triger`.
+Aixó farà que les unitats puguin moures dins l'espai del recurs. Es necessari perque el recurs detecta les unitats que hi ha en contacte físic amb ell. Ja decidirem quina animació posem en futurs sprints.
 
 Testejar que tot funciona
 =========
