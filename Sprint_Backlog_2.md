@@ -14,4 +14,8 @@
 
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
 
-    * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l)
+    * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l
+)
+* \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
+
+    * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@4nc3str4l](../issues/assigned/jackure)
