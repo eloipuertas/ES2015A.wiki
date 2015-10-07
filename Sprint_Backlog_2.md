@@ -18,4 +18,4 @@
 )
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
-    * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@4nc3str4l](../issues/assigned/jackure)
+    * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@jackure](../issues/assigned/jackure)
