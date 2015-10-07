@@ -1,7 +1,7 @@
 #Sprint Backlog 2
 
 ### ScrumMasters
-+ Team A: 
++ Team A: Jonathan Blasco
 + Team B: Carlos Pons
 + Team C: 
 + Team D: 
