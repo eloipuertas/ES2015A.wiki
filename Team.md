@@ -33,7 +33,7 @@ Equip B. Edificis i d'altres objectes.
 * Edificis i d'altres objectes completament integrables en el MAPA.  
 
 ###Personal Requerit: 
-6 Dissenyadors.
+5 Dissenyadors.
 
 * Pablo	Molina Fernandez (**pmolinfe8**)	
 * Joaquim Montal Quiles	(**quimmontal**)	
