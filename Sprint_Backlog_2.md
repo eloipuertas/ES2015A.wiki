@@ -8,6 +8,9 @@
 
 ### Backlog
 
+* \#1 As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
+    * [#issue 55](../issues/55) Make Unit and Building inherit from the same abstract class (1h) [@gpascualg](../issues/assigned/gpascualg)
+
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
 
     * [#issue 42](../issues/42) Revert texture Elf-Sawmill. Apply animation to the sawmill. (10h) [@lays1989](../issues/assigned/lays1989)
