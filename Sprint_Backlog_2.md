@@ -3,7 +3,7 @@
 ### ScrumMasters
 + Team A: Jonathan Blasco
 + Team B: Carlos Pons
-+ Team C: 
++ Team C: Carlos Navas
 + Team D: 
 
 ### Backlog
