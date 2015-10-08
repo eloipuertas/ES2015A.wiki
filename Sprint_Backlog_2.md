@@ -43,4 +43,5 @@
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players.
    
     * [#issue 61](../issues/61) Bug texture  Hero Human [@jdalmauc88](../issues/assigned/@jdalmauc88)
+
  *[#issue 62](../issues/62) Hero human weapon [@jdalmauc88](../issues/assigned/@jdalmauc88)
