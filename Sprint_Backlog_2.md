@@ -45,3 +45,9 @@
     * [#issue 61](../issues/61) Bug texture  Hero Human [@jdalmauc88](../issues/assigned/@jdalmauc88)
 
     * [#issue 62](../issues/62) Hero human weapon [@jdalmauc88](../issues/assigned/@jdalmauc88)
+
+* \#37. As a player, I want civils to have animations and sound effects for their main actions (walk and work).
+
+    * [#issue 49](../issues/50) Human Farmer Tools [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
+
+    * [#issue 5](../issues/51) Human Farmer Animation [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
