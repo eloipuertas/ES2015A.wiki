@@ -22,3 +22,6 @@
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight).
     * [#issue 47](../issues/47) Elf hero walk and fight animation [@blascoj2](../issues/assigned/blascoj2)
+
+* \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
+    * [#issue 45](../issues/45) create the design will have the HUD for the human race. (10h) [@cnavas88](../issues/assigned/cnavas88)
