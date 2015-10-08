@@ -19,3 +19,6 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
     * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@jackure](../issues/assigned/jackure)
+
+* \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight).
+    * [#issue 47](../issues/47) Elf hero walk and fight animation [@blascoj2](../issues/assigned/blascoj2)
