@@ -52,3 +52,4 @@
     * [#issue 49](../issues/50) Human Farmer Tools [@fpadillasanchez](../issues/assigned/@fpadillasanchez) [@Kelzace](../issues/assigned/Kelzace)
 
     * [#issue 50](../issues/51) Human Farmer Animation [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
+    * [#issue 66](../issues/) Female Human Animations [@Kelzace] (../issues/assigned/Kelzace)
