@@ -25,3 +25,6 @@
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
     * [#issue 45](../issues/45) create the design will have the HUD for the human race. (10h) [@cnavas88](../issues/assigned/cnavas88)
+
+* \#36. As a user, I want to select one civilization to play. [High priority]
+    * [#issue 54](../issues/54) create the design of the menu to choose the race. (3h) [@cnavas88](../issues/assigned/cnavas88)
