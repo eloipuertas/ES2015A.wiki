@@ -53,3 +53,5 @@
 
     * [#issue 50](../issues/51) Human Farmer Animation [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
     * [#issue 66](../issues/) Female Human Animations [@Kelzace] (../issues/assigned/Kelzace)
+    * [#issue 58](../issues/58) Bug texture Elf Female [@raulvega26] (../issues/assigned/raulvega26)
+    * [#issue 59](../issues/59) Animate Elf Female [@raulvega26] (../issues/assigned/raulvega26)
