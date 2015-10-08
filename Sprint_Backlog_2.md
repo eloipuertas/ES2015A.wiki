@@ -13,6 +13,7 @@
 
 * \#2 As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
     * [#issue 56](../issues/56) Civil units should be able to perform all 'civil actions' (2h) [@gpascualg](../issues/assigned/gpascualg)
+    * [#issue 17](../issues/17) Improve the model and solve the hair bug on the Female human (3h) [@Kelzace]
 
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
 
