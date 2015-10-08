@@ -10,6 +10,7 @@
 
 * \#1 As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
     * [#issue 55](../issues/55) Make Unit and Building inherit from the same abstract class (1h) [@gpascualg](../issues/assigned/gpascualg)
+    * [#issue 67](../issues/67) Class Player(6h) [@hermetico](../issues/assigned/hermetico)
 
 * \#2 As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
     * [#issue 56](../issues/56) Civil units should be able to perform all 'civil actions' (2h) [@gpascualg](../issues/assigned/gpascualg)
