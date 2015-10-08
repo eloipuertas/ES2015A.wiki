@@ -22,7 +22,7 @@
 
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
 
-    * * [#issue 57](../issues/57) Improve actions system to allow more complex habilities (5h) [@gpascualg](../issues/assigned/gpascualg)
+    * [#issue 57](../issues/57) Improve actions system to allow more complex habilities (5h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
