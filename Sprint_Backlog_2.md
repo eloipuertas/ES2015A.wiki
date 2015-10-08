@@ -11,6 +11,7 @@
 * \#1 As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
     * [#issue 55](../issues/55) Make Unit and Building inherit from the same abstract class (1h) [@gpascualg](../issues/assigned/gpascualg)
     * [#issue 67](../issues/67) Class Player (6h) [@hermetico](../issues/assigned/hermetico)
+    * [#issue 68](../issues/68) Resources controller(4h) [@hermetico](../issues/assigned/hermetico)
 
 * \#2 As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
     * [#issue 56](../issues/56) Civil units should be able to perform all 'civil actions' (2h) [@gpascualg](../issues/assigned/gpascualg)
@@ -21,6 +22,7 @@
     * [#issue 42](../issues/42) Revert texture Elf-Sawmill. Apply animation to the sawmill. (10h) [@lays1989](../issues/assigned/lays1989)
 
     * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l)
+    * [#issue 68](../issues/68) Resources controller(4h) [@hermetico](../issues/assigned/hermetico)
 
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
 
