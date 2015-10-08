@@ -39,3 +39,8 @@
 
 * \#36. As a user, I want to select one civilization to play. [High priority]
     * [#issue 54](../issues/54) create the design of the menu to choose the race. (3h) [@cnavas88](../issues/assigned/cnavas88)
+
+* \#3. As a player, I want to create military units, so that I can attack/defend from other players.
+   
+    * [#issue 61](../issues/61) Bug texture  Hero Human [@jdalmauc88](../issues/assigned/@jdalmauc88)
+ *[#issue 62](../issues/62) Hero human weapon [@jdalmauc88](../issues/assigned/@jdalmauc88)
