@@ -18,10 +18,12 @@
 
     * [#issue 42](../issues/42) Revert texture Elf-Sawmill. Apply animation to the sawmill. (10h) [@lays1989](../issues/assigned/lays1989)
 
-* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+    * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l)
 
-    * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l
-)
+* \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
+
+    * * [#issue 57](../issues/57) Improve actions system to allow more complex habilities (5h) [@gpascualg](../issues/assigned/gpascualg)
+
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
     * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@jackure](../issues/assigned/jackure)
