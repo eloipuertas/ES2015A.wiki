@@ -50,4 +50,4 @@
 
     * [#issue 49](../issues/50) Human Farmer Tools [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
 
-    * [#issue 5](../issues/51) Human Farmer Animation [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
+    * [#issue 50](../issues/51) Human Farmer Animation [@fpadillasanchez](../issues/assigned/@fpadillasanchez)
