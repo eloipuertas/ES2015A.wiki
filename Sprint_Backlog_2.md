@@ -35,6 +35,11 @@
 * \#17. As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
     * [#issue 69](../issues/69) FOW Level. (1h) [@MSoler](../issues/assigned/Msoler)
 
+* \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
+    * [#issue 70](../issues/70) Habilitate clicking on the mini-map to move the camera around quicker (4h) [@rperezde11](../issues/assigned/rperezde11)
+    * [#issue 71](../issues/71) Create a square in the minimap showing where the main camera is focusing. (4h) [@rperezde11](../issues/assigned/rperezde11)
+    * [#issue 72](../issues/72) Show in the mini-map the location of the different characters and buildings. (8h) [@rperezde11](../issues/assigned/rperezde11)
+
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight).
     * [#issue 47](../issues/47) Elf hero walk and fight animation [@blascoj2](../issues/assigned/blascoj2)
 
