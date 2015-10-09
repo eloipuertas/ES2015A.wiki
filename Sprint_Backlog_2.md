@@ -53,6 +53,8 @@
 
     * [#issue 75](../issues/75) Assign names to Unit JSON files. (0h) [@gpascualg](../issues/assigned/gpascualg) 
 
+    * [#issue 76](../issues/76) Improve Actor (events) system. (4h) [@gpascualg](../issues/assigned/gpascualg) 
+
 * \#36. As a user, I want to select one civilization to play. [High priority]
     * [#issue 54](../issues/54) create the design of the menu to choose the race. (3h) [@cnavas88](../issues/assigned/cnavas88)
 
