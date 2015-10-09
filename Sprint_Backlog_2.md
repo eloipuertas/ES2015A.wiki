@@ -67,3 +67,7 @@
     * [#issue 66](../issues/) Female Human Animations [@Kelzace] (../issues/assigned/Kelzace)
     * [#issue 58](../issues/58) Bug texture Elf Female [@raulvega26] (../issues/assigned/raulvega26)
     * [#issue 59](../issues/59) Animate Elf Female [@raulvega26] (../issues/assigned/raulvega26)
+
+* \#29. As a player, I want to select multiple units by selecting the area where they all are. 
+
+    * [#issue 74](../issues/74) Select more than one unit by selectign an area with left mouse click (16h) [@daniestrella1](../issues/assigned/daniestrella1)
