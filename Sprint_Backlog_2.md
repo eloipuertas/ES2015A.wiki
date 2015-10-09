@@ -23,6 +23,7 @@
 
     * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l)
     * [#issue 68](../issues/68) Resources controller(4h) [@hermetico](../issues/assigned/hermetico)
+    * [#issue 73](../issues/73) Create buildings(6h) [@hermetico](../issues/assigned/hermetico)
 
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
 
