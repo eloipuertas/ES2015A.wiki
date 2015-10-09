@@ -32,6 +32,9 @@
 
     * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@jackure](../issues/assigned/jackure)
 
+* \#17. As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
+    * [#issue 69](../issues/69) FOW Level. (1h) [@MSoler](../issues/assigned/Msoler)
+
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight).
     * [#issue 47](../issues/47) Elf hero walk and fight animation [@blascoj2](../issues/assigned/blascoj2)
 
