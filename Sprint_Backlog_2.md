@@ -58,6 +58,7 @@
 
 * \#36. As a user, I want to select one civilization to play. [High priority]
     * [#issue 54](../issues/54) create the design of the menu to choose the race. (3h) [@cnavas88](../issues/assigned/cnavas88)
+    * [#issue 29](../issues/29) Create menu to select player's civilization (8h) [@c30zD](../issues/assigned/c30zD)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players.
    
