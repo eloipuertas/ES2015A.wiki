@@ -131,3 +131,9 @@ fire(Unit.MOVEMENT_START);
 ```
 
 Llestos, ja tenim un event nou funcionant.
+
+Ara bé, com dèiem abans això passarà per defecte el `gameObject` com a paràmetre, si volguéssim enviar quelcom diferent simplement faríem:
+
+```c#
+fire(Unit.MOVEMENT_START, VARIABLE_A_ENVIAR);
+```
