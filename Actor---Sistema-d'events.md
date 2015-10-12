@@ -2,7 +2,7 @@
 |Índex|
 |:-----------------|
 |1. [Sistema d'events - Actor](#sistema-devents---actor)
-|····1.1 [Introducció](#introduccio)
+|····1.1 [Introducció](#introducci%C3%B3)
 |....1.2 [Evitar registrar-nos sempre](#evitar-registrar-nos-sempre)
 |····1.3 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
 |····1.4 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
