@@ -20,6 +20,8 @@ Documentation
 
 * [Obtenir informació d'entitats [Entity API, Storage API, Actions API]](Obtenir-informació-d'entitats-%5BEntity-API,-Storage-API,-Actions-API%5D)
 
+* [Actor - Sistema d'events](Actor---Sistema-d'events)
+
 * [Integrar models d'unitats com a Prefabs](Integrar-models-d'unitats-com-a-Prefabs)
 
 * [Crear nous tipus d'unitats i habilitats](Crear-nous-tipus-d'unitats-i-habilitats)
