@@ -6,9 +6,6 @@
 |····2.1 [Atributs d'una unitat](#atributs-duna-unitat)|
 |····2.2 [Atributs d'un recúrs](#atributs-dun-recurs)|
 |····2.3 [Llistar accions i obtenir-les](#llistar-accions-i-obtenir-les)|
-|3. [Sistema d'events - Actor](#sistema-devents---actor)
-|····3.1 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
-|····3.2 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
 
 En aquesta documentació ens centrem amb l'ús de la API d'Entity, el que inclou:
 * IGameEntity (classe pare per unitats i edificis)
@@ -127,95 +124,3 @@ foreach (EntityAction action in entity.info.actions)
     }
 }
 ```
-
-Sistema d'events - Actor
-===========
-Per controlar el joc podem optar per dues solucions (que no tenen perquè ser mutuament excloents):
-
-1. Utilitzar un sistema de pooling (a cada update preguntar als objectes si tenen dades noves)
-2. Utilitzar un sistema d'events (quan hi ha una dada nova, notificar als interesats).
-
-El sistema d'actor-observador implementa una solució per (2). Normalment aquests patrons realitzen el següent:
-
-Un `Actor` és aquell objecte que genera dades, i un `Observador` aquell que desitja utilitzar aquestes dades. Tot i que normalment es defineix una classe per cada un dels rols, s'ha volgut simplificar i solament s'implementa l'`Actor`.
-
-Supossem el següent escenari:
-
-Jo estic fent la UI del joc i necessito que cada cop que una unitat rebi dany, m'ho notifiqui per poder actualitzar la barra de vida pertinentment. Com tot objecte de tipus Unit és un Actor, podríem fer el següent
-```c#
-
-class ExempleUI
-{
-    void onUnitDamaged(GameObject gameObject)
-    {
-        // Si aixo es crida tenim dades noves
-    }
-}
-
-// "unit" es un objecte de tipus Unit (per tant Actor i GameObject)
-// "ui" es un objecte de tipus "ExempleUI"
-
-unit.register(Unit.DAMAGED, ui.onUnitDamaged);
-```
-
-Per tant, el mètode `register` ens permet, automàticament, ser notificats de l'acció `DAMAGED` mitjançant una crida al mètode `onUnitDamaged`.
-
-És important recalcar que el mètode que se li passa a `register`solament pot tenir 1 únic paràmetre, una variable de tipus `GameObject`. Quan es cridi, aquest `gameObject` serà el que ha llençat l'event.
-
-Mentre no fem res més, cada cop que la unitat sigui danyada, es cridarà el mètode. Ara bé, si volguéssim deixar de rebre l'event, solament hauríem de fer:
-
-```c#
-unit.unregister(Unit.DAMAGED, ui.onUnitDamaged);
-```
-
-I ja no rebríem més aquest event.
-
-Entenent la classe Actor\<T\>
------------------
-El primer que crida l'atenció d'aquesta classe es la `T` aquesta.
-
-> Què significa? Què fa?
-
-El nom estrictament correcte és `template`, però parlant de forma més planera es diu que la `T` (que podria ser qualsevol altre paraula vàlida en C#) serveix per generalitzar la classe.
-
-Imagineu-vos que jo tinc la classe `Unit` que vull que m'accepti les accions `DAMAGED` i `DIED`; però també tinc la classe `Building` que vull que m'accepti les accions `DAMAGED` i `DESTROYED`. Tenim 3 possibles formes d'implementar el patró d'actor:
-
-1. Barrejar les accions i tenir `DAMAGED`, `DIED` i `DESTROYED` tot junt. Però que passarà quan algú es vulgui registrar a `Unit` per `DESTROYED`? Més val no permetre-ho, es complica bastant la lògica d'actor, no és indepentent ni agnòstic a la resta de classes.
-
-2. Crear una classe `ActorUnit` i una classe `ActorBuilding`, cadascuna amb les accions que accepta. Però... Estarem repetint feina, creant classes de més que no aporten res.
-
-3. Generalitzar amb una template. En realitat aquesta `T` que possem, en temps de compilació es canviarà per cadascun dels valors que li possem (el compilador estarà fent (2) per nosaltres).
-
-Vegem un exemple:
-
-```c#
-class Unit : Actor<Unit.Actions>
-{
-    public enum Actions { DAMAGED, DIED }
-...
-
-class Building : Actor<Building.Actions>
-{
-    public enum Actions { DAMAGED, DESTROYED }
-....
-```
-
-Fent això hem aconseguit que `Unit` sigui un `Actor` que solament accepti valors de `Unit.Actions` i que `Building` sigui un `Actor` que solament accepti valors de `Building.Actions`.
-
-El compilador ja s'encarregarà després d'aquesta `T`, a nosaltres no ens ha de preocupar.
-
-*Nota*: Degut que C# no permet múltiple herència, `Actor` hereda de `MonoBehaviour`. Per tant, s'assumeix que tot `Actor` és també un `MonoBehaviour`.
-
-
-Crear nous events i llençar-los
------------------
-
-Si es dóna el cas que volguem crear un nou event, tot el que s'ha de fer és afegir-lo al `enum` pertinent de l'`Actor` en qüestió. Fet això, ja podrà ser usat en el `register` per altres classes.
-
-Ara, quan ens interessi notificar d'aquest event, solament haurem de fer una crida (supossem que l'event nou es `Unit.MOVEMENT_START`)
-
-```c#
-fire(Unit.MOVEMENT_START);
-```
-
-Llestos, ja tenim un event nou funcionant.
