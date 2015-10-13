@@ -3,9 +3,10 @@
 |:-----------------|
 |1. [Sistema d'events - Actor](#sistema-devents---actor)
 |····1.1 [Introducció](#introducci%C3%B3)
-|....1.2 [Evitar registrar-nos sempre](#evitar-registrar-nos-sempre)
-|····1.3 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
-|····1.4 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
+|....1.2 [Evitar registrar-nos sempre](#evitar-registrar-nos-sempre)|
+|....1.3 [Problemes amb `unregister` i `Destroy`](#problemes-amb-unregister-i-destroy)|
+|····1.4 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
+|····1.5 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
 
 
 Sistema d'events - Actor
@@ -73,6 +74,35 @@ Subscriber<Selectable.Actions, Selectable>.get.registerForAll(Selectable.Actions
 Llestos, ja rebren notificacions de tots els objectes `Selectable` que es vagin creant en un futur, sense necessitat de registrar-nos a ells.
 
 Aquest procés implica que abans de la destrucció de l'objecte que s'ha autoregistrar, es faci una crida a `unregisterFromAll`, per evitar problemes de memoria.
+
+Problemes amb unregister i Destroy
+-------------------
+Com ja s'ha comentat, es molt important que abans de que l'objecte es destrueixi faci un `unregister` de totes aquelles accions a las que s'ha registrat.
+
+Això implica un problema, estem obligant a mantenir una llista o una constància explícita de quins `register` hem fet i encara tenim pendents de fer un `unregister`. Per solucionar aquest problema s'introdueix l'`AutoUnregister`.
+
+Un exemple en pseudocodi:
+
+```c#
+AutoUnregister auto = this;
+
+auto += someActor.register(...);
+auto += anotherActor.register(...);
+
+...
+
+auto -= someActor.unregister(...);
+```
+
+El següent codi el que fa es crear un objecte `AutoUnregister` assosiat a nosaltres mateixos (`this`). Notifiquem a aquest objecte, amb `+=` que ens registrem a 2 events.
+
+Més tard, decidim fer un `unregister` manual, cosa que també notifiquem a l'objecte `auto` mitjançant `-=`.
+
+Ara, quan destruim el nostre objecte, l'`AutoUnregister` s'encarregarà de fer automàticament l'`unregister` que encara no em fet de l'actor `anotherActor`.
+
+Ja no hem d'estar pendents de fer els `register`/`unregister` de forma manual quan es fa el `Destroy`.
+
+*Nota*: Per poder fer servir `AutoUnregister`, l'objecte associat ha d'heredar d'`IObserver`, en detall: `Actor` o `Observer`, ambdós són `MonoBehaviour`.
 
 Entenent la classe Actor\<T\>
 -----------------
