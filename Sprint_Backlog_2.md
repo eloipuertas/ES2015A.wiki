@@ -4,7 +4,7 @@
 + Team A: Jonathan Blasco
 + Team B: Carlos Pons
 + Team C: Carlos Navas
-+ Team D: 
++ Team D: Albert Viaplana
 
 ### Backlog
 
