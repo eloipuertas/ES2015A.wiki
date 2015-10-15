@@ -76,8 +76,8 @@
     * [#issue 66](../issues/) Female Human Animations (10 h)[@Kelzace] (../issues/assigned/Kelzace)
     * [#issue 58](../issues/58) Bug texture Elf Female [@raulvega26] (../issues/assigned/raulvega26)
     * [#issue 59](../issues/59) Animate Elf Female [@raulvega26] (../issues/assigned/raulvega26)
-    * [#issue 51](../issues/51) Elf Farmer Animation [@ccortessanchez](../issues/assigned/@ccortessanchez)
-
+    * [#issue 51](../issues/51) Elf Farmer Animation (12h) [@ccortessanchez](../issues/assigned/@ccortessanchez)
+    * [#issue 52](../issues/502) Elf Farmer Tools (4h) [@ccortessanchez](../issues/assigned/@ccortessanchez)
 
 * \#29. As a player, I want to select multiple units by selecting the area where they all are. 
 
