@@ -36,6 +36,7 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
     * [#issue 43](../issues/43) Camera bounded by the edges of the map. Realistic surface texture. (10h) [@jackure](../issues/assigned/jackure)
+    * [#issue 90](../issues/90) Defining the 3 floors according to the requirements of the camera. (6h) [@jackure](../issues/assigned/jackure)
 
 * \#17. As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
     * [#issue 69](../issues/69) FOW Level. (1h) [@MSoler](../issues/assigned/Msoler)
