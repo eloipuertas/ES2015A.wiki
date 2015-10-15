@@ -80,3 +80,6 @@
 * \#29. As a player, I want to select multiple units by selecting the area where they all are. 
 
     * [#issue 74](../issues/74) Select more than one unit by selectign an area with left mouse click (16h) [@daniestrella1](../issues/assigned/daniestrella1)
+
+* \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
+   * [#issue 87](../ussues/87) Navigation Mesh (4h) [@4nc3str4l](../issues/assigned/4nc3str4l)
