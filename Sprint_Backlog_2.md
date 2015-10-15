@@ -60,6 +60,9 @@
 
     * [#issue 76](../issues/76) Improve Actor (events) system. (4h) [@gpascualg](../issues/assigned/gpascualg) 
 
+* \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
+   * [#issue 91](../issues/91) [IA] Create basic structure. (1h)
+
 * \#36. As a user, I want to select one civilization to play. [High priority]
     * [#issue 54](../issues/54) create the design of the menu to choose the race. (3h) [@cnavas88](../issues/assigned/cnavas88)
     * [#issue 29](../issues/29) Create menu to select player's civilization (8h) [@c30zD](../issues/assigned/c30zD)
