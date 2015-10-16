@@ -7,11 +7,14 @@ You might also consider:
 Indentation
 ===========
 
-Using 4 spaces over TAB is prefered, bot for code clearness and visualization on Github page and console like environments.
+Using 4 spaces over TAB is prefered, both for code clearness and visualization on Github page and console like environments.
 
 On VS (Visual Studio) this might be configured (if no defaulted) in: 
 
 > `Tools` -> `Options` -> `Text Editor` (Left dropdown) -> `C#` -> `Tabs` -> Select `Insert Spaces` and set `4` in `Tab size` and `Indent size`.
+
+On MonoDevelop:
+> `Project`-> `Solution Options` -> `Source code` (left pane) -> `Code Formatting` -> `C# source code` -> Uncheck `Use default settings from 'Text file'`, change `Tab width` and `Indent width` to `4`, and check `Convert tabs to spaces`
 
 Documentation
 =============
