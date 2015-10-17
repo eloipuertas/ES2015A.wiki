@@ -39,7 +39,8 @@
     * [#issue 90](../issues/90) Defining the 3 floors according to the requirements of the camera. (6h) [@jackure](../issues/assigned/jackure)
 
 * \#17. As a player, I want to distinguish between unexplored, explored and no visible, and explored and visible areas in the map. [Medium priority]
-    * [#issue 69](../issues/69) FOW Level. (1h) [@MSoler](../issues/assigned/Msoler)
+    * [#issue 69](../issues/69) FOW Level. (1h) [@MSoler](../issues/assigned/MSoler)
+    * [#issue 95](../issues/95) [FOW] Expand shader to allow more textures. (2h) [@MSoler](../issues/assigned/MSoler)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
     * [#issue 70](../issues/70) Habilitate clicking on the mini-map to move the camera around quicker (4h) [@rperezde11](../issues/assigned/rperezde11)
