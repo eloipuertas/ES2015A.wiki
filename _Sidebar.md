@@ -2,7 +2,7 @@
 
 [Equip B](Team#equip-b-edificis-i-daltres-objectes)
 
-[Equip C](Team#eTeam#equip-c-logica-del-joc-menús-i-gui-)
+[Equip C](Team#equip-c-logica-del-joc-menús-i-gui-)
 
 [Equip D](Team#equip-d-ia---món-mapa)
 
