@@ -58,7 +58,11 @@
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
     * [#issue 45](../issues/45) create the design will have the HUD for the human race. (10h) [@cnavas88](../issues/assigned/cnavas88)
 
+    * [#issue 63](../issues/63) create the design will have the HUD for the elf race. (10h) [@mgdiez](../issues/assigned/mgdiez)    
+
     * [#issue 53](../issues/53) Create the design of the menu you will have the HUD for the human race. (3h) [@cnavas88](../issues/assigned/cnavas88)
+
+    * [#issue 64](../issues/64) Create the design of the menu you will have the HUD for the elf race. (4h) [@mgdiez](../issues/assigned/mgdiez)
 
     * [#issue 75](../issues/75) Assign names to Unit JSON files. (0h) [@gpascualg](../issues/assigned/gpascualg) 
 
