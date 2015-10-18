@@ -66,6 +66,7 @@
    * [#issue 91](../issues/91) [AI] Create basic structure. (1h) [@MSoler](../issues/assigned/msoler)
    * [#issue 94](../issues/94) Give FOW to the AI. (3h) [@MSoler](../issues/assigned/msoler)
    * [#issue 99](../issues/99) [AI] Implement Agent system (4h) [@MSoler](../issues/assigned/msoler)
+   * [#issue 102](../issues/102) [AI] Implement ExplorerAgent (3h) [@MSoler](../issues/assigned/msoler)
 
 * \#36. As a user, I want to select one civilization to play. [High priority]
     * [#issue 54](../issues/54) create the design of the menu to choose the race. (3h) [@cnavas88](../issues/assigned/cnavas88)
