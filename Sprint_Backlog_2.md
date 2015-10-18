@@ -33,6 +33,8 @@
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
 
     * [#issue 57](../issues/57) Improve actions system to allow more complex abilities (5h) [@gpascualg](../issues/assigned/gpascualg)
+    * [#issue 80](../issues/80) Add working textures and animation for Human Stronghold. (10h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
+    * [#issue 103](../issues/103) Add working textures and animation for Elf Stronghold (16h) [@danielrivero] (../issues/assigned/danielrivero)
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
 
