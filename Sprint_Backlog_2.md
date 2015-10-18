@@ -29,6 +29,7 @@
     * [#issue 68](../issues/68) Resources controller(4h) [@hermetico](../issues/assigned/hermetico)
     * [#issue 73](../issues/73) Create buildings(6h) [@hermetico](../issues/assigned/hermetico)
     * [#issue 78](../issues/78) Resources inherits from building(6h) [@srferran](../issues/assigned/srferran)
+    * [#issue 65](../issues/65) Design the buttons for actions(2h) [@mgdiez](../issues/assigned/mgdiez)
 
 * \#9. As a player, I want to create the main civil building, where I can create civil units and/or develop their abilities. [High priority]
 
