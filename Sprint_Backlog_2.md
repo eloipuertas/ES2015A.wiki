@@ -23,6 +23,7 @@
     * [#issue 42](../issues/42) Revert texture Elf-Sawmill. Apply animation to the sawmill. (10h) [@lays1989](../issues/assigned/lays1989)
     * [#issue 79](../issues/79) Apply animation construction for Elf and human Sawmill (10h) [@lays1989](../issues/assigned/lays1989)
     * [#issue 82](../issues/82) Animation to indicate that the Sawmill is under construction(for elf and human)(2h) [@lays1989](../issues/assigned/lays1989)
+ * [#issue 92](../issues/92)Texture and Animation to indicate that the Farm(for elf and human)(2h) [@pmolinfe8](../issues/assigned/pmolinfe8)
     * [#issue 89](../issues/89) Use Animator instead Animations components for Sawmill builds (2h) [@lays1989](../issues/assigned/lays1989)
     * [#issue 96](../issues/96) Add a worker on the scaffolding while the building is constructed, animated, simulate that the worker is working. For elf and human scaffolding (4h) [@lays1989](../issues/assigned/lays1989)
     * [#issue 44](../issues/44) Create the construcction grid API. (8h) [@4nc3str4l](../issues/assigned/4nc3str4l)
