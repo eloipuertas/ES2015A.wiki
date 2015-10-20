@@ -88,6 +88,7 @@
     * [#issue 61](../issues/61) Bug texture  Hero Human [@jdalmauc88](../issues/assigned/@jdalmauc88)
 
     * [#issue 62](../issues/62) Hero human weapon [@jdalmauc88](../issues/assigned/@jdalmauc88)
+    * [#issue 105](../issues/105) Hero human weapon [@hermetico](../issues/assigned/@hermetico)
 
 * \#37. As a player, I want civils to have animations and sound effects for their main actions (walk and work).
 
