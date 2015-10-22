@@ -1,7 +1,7 @@
 #Sprint Backlog 3
 
 ### ScrumMasters
-+ Team A: TBA
++ Team A: Raul Vega Nielfa
 + Team B: TBA
 + Team C: TBA
 + Team D: TBA
