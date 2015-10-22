@@ -18,3 +18,4 @@
  * [#issue 111](../issues/111) Design Thrown weapons army (10h) [@blascoj2]
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(6h) [@blascoj2]
+ * [#issue 59](../issues/59) Resolve problems of Elf Female animations(6h) [@raulvega26]
