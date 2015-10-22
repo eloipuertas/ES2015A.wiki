@@ -2,7 +2,7 @@
 
 ### ScrumMasters
 + Team A: Raul Vega Nielfa
-+ Team B: TBA
++ Team B: Daniel Rivero
 + Team C: TBA
 + Team D: Ferran Moral
 
