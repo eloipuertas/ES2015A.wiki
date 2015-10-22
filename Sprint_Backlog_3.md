@@ -23,4 +23,4 @@
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
  * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran](../issues/assigned/srferran)
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
- * [#issue 118](../issues/118) Designing the overall contour of water (3h) [@jackure](../issues/assigned/jackure)
+ * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
