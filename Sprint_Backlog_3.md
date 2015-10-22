@@ -13,3 +13,6 @@
 4. New Unities and buildings: Light Army, Thrown Weapon Army Human and Elf.
 
 ### Backlog
+
+#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
+ * [#issue 111](../issues/111) Design Thrown weapons army (10h) [@blascoj2]
