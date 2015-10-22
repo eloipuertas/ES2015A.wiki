@@ -4,7 +4,7 @@
 + Team A: Raul Vega Nielfa
 + Team B: TBA
 + Team C: TBA
-+ Team D: TBA
++ Team D: Ferran Moral
 
 ### Product Owner Priorities:
 1. Solve Previous BUGs and merge into DEVEL as soon as possible
