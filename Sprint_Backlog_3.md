@@ -21,4 +21,4 @@
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(6h) [@blascoj2]
  * [#issue 59](../issues/59) Resolve problems of Elf Female animations(6h) [@raulvega26]
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
- * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran]
+ * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran](../issues/assigned/srferran)
