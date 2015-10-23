@@ -31,6 +31,9 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
 
+* \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+ * [#issue 134](../issues/134) [FOW] Dynamically create FOWEntity (2h) [@MSoler](../issues/assigned/Msoler)
+
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
  * [#issue 133](../issues/133) Instantiate campaign elements (2h) [@c30zD](../issues/assigned/c30zD)
 
