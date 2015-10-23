@@ -18,7 +18,8 @@
    * [#issue 17](../issues/17) Re-do Female Human Clothes(3h) [@Kelzace] (../issues/assigned/Kelzace)
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
  * [#issue 111](../issues/111) Design Thrown weapons army (10h) [@blascoj2]
- * [#issue 112](../issues/112) Design Heavy Elf army (10h) [@raulvega26]
+ * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88]
+ * [#issue 131](../issues/131) Design Heavy Elf army (10h) [@raulvega26]
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(6h) [@blascoj2]
