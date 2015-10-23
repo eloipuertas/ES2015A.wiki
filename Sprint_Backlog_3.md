@@ -24,3 +24,6 @@
  * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran](../issues/assigned/srferran)
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
+
+* \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
+ * [#issue 54](../issues/54) Resolve the problems to the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
