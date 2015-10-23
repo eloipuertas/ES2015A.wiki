@@ -31,6 +31,9 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
 
+* \#21. As a player, I want to select the map of the game among a set of predefined campaigns
+ * [#issue 133](../issues/133) Instantiate campaign elements (2h) [@c30zD](../issues/assigned/c30zD)
+
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
  * [#issue 54](../issues/54) Resolve the problems to the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 123](../issues/123) Design the cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
