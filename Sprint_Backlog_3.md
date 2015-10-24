@@ -27,7 +27,11 @@
  * [#issue 59](../issues/59) Resolve problems of Elf Female animations(6h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 125](../issues/125) [#issue 126](../issues/126) [#issue 127](../issues/127) Female Human Animations (2h each) [@Kelzace](../issues/assigned/Kelzace)
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+ * [#issue 96](../issues/96) Solve bugs of Sprint2, remove worker when construction is finished (1h) [@lays1989](../issues/assigned/lays1989)
  * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran](../issues/assigned/srferran)
+ * [#issue 138](../issues/138) Ghost build model (6h) [@lays1989](../issues/assigned/lays1989)
+ * [#issue 139](../issues/139) Solve bugs of Sprint2, part design groupB (6h) [@lays1989](../issues/assigned/lays1989)
+
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
 
