@@ -34,6 +34,9 @@
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
  * [#issue 134](../issues/134) [FOW] Dynamically create FOWEntity (2h) [@MSoler](../issues/assigned/Msoler)
 
+* \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
+  * [#issue 135](../issues/135) Remove background from minimap. (2h) [@rperezde11](../issues/assigned/rperezde11)
+
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
  * [#issue 133](../issues/133) Instantiate campaign elements (2h) [@c30zD](../issues/assigned/c30zD)
 
