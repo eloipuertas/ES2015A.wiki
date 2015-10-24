@@ -33,6 +33,7 @@
 
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
  * [#issue 134](../issues/134) [FOW] Dynamically create FOWEntity (2h) [@MSoler](../issues/assigned/Msoler)
+ * [#issue 137](../issues/137) [FOW] Optimize FOWManager (3h) [@MSoler](../issues/assigned/Msoler)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
   * [#issue 135](../issues/135) Remove background from minimap. (2h) [@rperezde11](../issues/assigned/rperezde11)
