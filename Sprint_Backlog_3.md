@@ -21,6 +21,10 @@
  * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88]
  * [#issue 131](../issues/131) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
+ * [#issue 121](../issues/121) Fix attack range problems and load them dynamically (3h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 122](../issues/122) Implement ranged attacks (3h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 119](../issues/119) Fix Actor call order, resulted in null references when creating civilian units from resources buildings (1h) [@gpascualg](../issues/assigned/gpascualg)
+
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(6h) [@blascoj2]
  * [#issue 60](../issues/60) Resolve problems of Human Hero animations(6h) [@jdalmauc88]
@@ -49,3 +53,4 @@
  * [#issue 54](../issues/54) Resolve the problems to the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 123](../issues/123) Design the cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 45](../issues/45) Resolve the problems the Human Hud. (8h) [@cnavas88](../issues/assigned/cnavas88)
+ * [#issue 142](../issues/142) Add the possibility to create descriptions to building creation abilities (2h) [@gpascualg](../issues/assigned/gpascualg)
