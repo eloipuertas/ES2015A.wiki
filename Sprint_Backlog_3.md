@@ -54,3 +54,6 @@
  * [#issue 123](../issues/123) Design the cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 45](../issues/45) Resolve the problems the Human Hud. (8h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 142](../issues/142) Add the possibility to create descriptions to building creation abilities (2h) [@gpascualg](../issues/assigned/gpascualg)
+
+* General, integration easing
+ * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
