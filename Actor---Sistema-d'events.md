@@ -7,6 +7,7 @@
 |....1.3 [Problemes amb `unregister` i `Destroy`](#problemes-amb-unregister-i-destroy)|
 |····1.4 [Entenent la classe Actor\<T\>](#entenent-la-classe-actort)|
 |····1.5 [Crear nous events i llençar-los](#crear-nous-events-i-llen%C3%A7ar-los)|
+|····1.5 [Condicions per `register` i `fire`](#condicions-per-register-i-fire)|
 
 
 Sistema d'events - Actor
