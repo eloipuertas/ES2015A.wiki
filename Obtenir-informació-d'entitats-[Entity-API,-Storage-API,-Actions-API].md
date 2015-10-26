@@ -109,18 +109,18 @@ D'igual forma que abans obteníem els diferents atributs, podem obtenir un llist
 IGameEntity entity = gameObject.GetComponent<IGameEntity>();
 
 // Iterem accions
-foreach (EntityAction action in entity.info.actions)
+foreach (EntityAbility ability in entity.info.abilities)
 {
     // Obtenim nom
-    action.name
+    ability.name
 
     // Obtenim objecte del entity
-    IAction actionObj = entity.getAction(action.name);
+    Ability abilityObj = entity.getAbility(ability.name);
 
-    // Ara podem activar/desactivar i fer consultes conforme la interfície IAction
-    if (actionObj.isUsable && !actionObj.isActive)
+    // Ara podem activar/desactivar i fer consultes conforme la classe abstracte Ability
+    if (abilityObj.isUsable && !abilityObj.isActive)
     {
-        actionObj.enable();
+        abilityObj.enable();
     }
 }
 ```
