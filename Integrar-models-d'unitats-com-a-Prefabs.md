@@ -43,15 +43,4 @@ Per probar si tot està bé afagirem el nostre model a l'escena i executarem (am
 
 Si tot ha anat bé el joc executar i a la pestanya de `Console` no hi tindrem cap error. En cas d'error, el més comú seria que us digués que aquesta combinació raça/tipus ja està sent utilitzada; o tu o algú altre s'ha equivocat i els dos heu definit una unitat de la mateixa raça i tipus, canvie-ho des del component del Prefab.
 
-Ara cal mirar que la rotació per caminar sigui la correcta. Una forma fàcil de probar-ho es obrir el fitxer `Unit.cs` (Assets/Scripts/Entities/Unit.cs) i, a la línia `282` canviar:
-```c#
-#if TEST_INPUT
-```
-per
-```c#
-#if !TEST_INPUT
-```
-
-Ara podeu fer clicks al mapa i el vostre model es mourà en aquella direcció. Si ja hi va de cara, perfecte, sinó des de l'`Inspector` haureu de canviar la rotació en l'eix `y` fins que quadri.
-
-Si no hi ha errors i ja caminare recte, hem acabat. **Recorda de tornar a deixar la línia de `Unit.cs` com estava al principi!**
+Ara cal mirar que la rotació per caminar sigui la correcta. Si no hi ha errors i ja caminare recte, hem acabat.
