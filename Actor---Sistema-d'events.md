@@ -167,3 +167,24 @@ Ara bé, com dèiem abans això passarà per defecte el `gameObject` com a parà
 ```c#
 fire(Unit.MOVEMENT_START, VARIABLE_A_ENVIAR);
 ```
+
+Condicions per `register` i `fire`
+-----------------
+Quan treballem amb `Subscriber` i amb `SubscribableActor`(s) podem seleccionar quins elements volem que ens notifiquin, quins no i, dels qui sí, sota quines condicions.
+
+Això es pot especificar utiltizant el tercer paràmetre de `Subscriber`, que demana un objecte de tipus `ActorSelector`.
+
+Aquest permet especificar 2 funcions (lambdes o no), en els següents camps:
+* `registerCondition`: Funció `bool` que acepta un paràmetre `GameObject` i retorna true si vol registrar-se'n, false sino
+* `fireCondition`: D'igual forma que l'anterior, però s'aplica solament als objectes dels quals estem registrats i, ha de retornar true quan volguem rebre la notificació.
+
+El selector per defecte té la següent forma:
+```c#
+new ActorSelector()
+{
+  registerCondition = x => true;
+  fireCondition = x => true;
+}
+```
+
+Així doncs, veiem que per defecte sempre retorna true, fent que l'actor sigui retrocompatible amb anteriors versions.
