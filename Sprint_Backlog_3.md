@@ -16,6 +16,7 @@
 
 * \#2. As a player, I want to create civil units, so I can collect the resources of the map. [High priority]
    * [#issue 17](../issues/17) Re-do Female Human Clothes(3h) [@Kelzace] (../issues/assigned/Kelzace)
+
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
  * [#issue 111](../issues/111) Design Thrown weapons army (10h) [@blascoj2]
  * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88]
@@ -24,6 +25,7 @@
  * [#issue 121](../issues/121) Fix attack range problems and load them dynamically (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 122](../issues/122) Implement ranged attacks (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 119](../issues/119) Fix Actor call order, resulted in null references when creating civilian units from resources buildings (1h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 144](../issues/144) Implement NavMeshAgents to solve collitions between entities and implement correct movements (3h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(6h) [@blascoj2]
