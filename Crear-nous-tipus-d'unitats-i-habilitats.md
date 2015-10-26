@@ -2,7 +2,7 @@
 |Índex|
 |:-----------------|
 |1. [Creació de noves unitats](#creaci%C3%B3-de-noves-unitats)|
-|2. [Creació de noves accions](#creaci%C3%B3-de-noves-accions)|
+|2. [Creació de noves habilitats](#creaci%C3%B3-de-noves-habilitats)|
 |····2.1 [Part general](#part-general)|
 |····2.2 [Part opcional](#part-opcional)|
 
@@ -45,10 +45,10 @@ Un example seria:
 
 I això és tot, aquesta unitat ja podrà ser creada i utilitzada.
 
-Creació de noves accions
+Creació de noves habilitats
 =========================
 
-El procés es composa de dues parts, una primera general i una altre opcional, segons el tipus d'acció que estem creant.
+El procés es composa de dues parts, una primera general i una altre opcional, segons el tipus d'habilitats que estem creant.
 
 Part general
 ------------
@@ -57,11 +57,11 @@ Per començar tot el que farem serà afegir una nova clau al `JSON` (si no exist
 {
     [...]
     },
-    "actions": []
+    "abilities": []
 }
 ```
 
-Ara, cada acció será un objecte tipus `UnitAbility` dins d'aquest array:
+Ara, cada habilitat serà un objecte tipus `UnitAbility` dins d'aquest array:
 
 ```json
     actions: [
@@ -79,7 +79,7 @@ Si l'habilitat no ha de fer res en concret, és a dir, si solament ha d'aplicar 
 Part opcional
 -------------
 
-Supossem que l'habilitat ha de realitzar algo en concret, i que com hem vist abans, es diu `Nom habilitat`. Podem crear una classe que heredi d'`IAction` i implementi tots els seus mètodes.
+Supossem que l'habilitat ha de realitzar algo en concret, i que com hem vist abans, es diu `Nom habilitat`. Podem crear una classe que heredi d'`Ability` i implementi tots els seus mètodes.
 
 Tot el que hem de tenir en compte és que la classe s'ha de dir igual que l'acció però sense espais entre mig. En aquest class, la classe es diria `Nomhabilitat`.
 
