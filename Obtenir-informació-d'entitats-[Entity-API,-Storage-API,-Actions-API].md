@@ -10,7 +10,8 @@
 En aquesta documentació ens centrem amb l'ús de la API d'Entity, el que inclou:
 * IGameEntity (classe pare per unitats i edificis)
 * Unit (classe per unitats)
-* Building (classe per edificis)
+* Building (classe abstracta base per edificis)
+* Barrack (classe per barraques/army buildings)
 * Resource (classe per recursos)
 * Actions (obtenir el llistat i l'objecte IAction)
 * Actor (gestió de gameloop per *events* vs *pooling*)
@@ -30,7 +31,7 @@ Del següent diagrama tocarem:
 
 Convencions de nom
 ========
-Per simplificar, quan volguem referir-nos indiferentment a una `Unit`, `Building` `Resource `, direm `Entity`. Realment no existeix cap classe `Entity`, simplement tenir present que pot ser qualsevol dels dos anteriors.
+Per simplificar, quan volguem referir-nos indiferentment a una `Unit`, `Barrack` `Resource `, direm `Entity`. Realment no existeix cap classe `Entity`, simplement tenir present que pot ser qualsevol dels dos anteriors.
 
 Accedir a la informació d'un GameObject
 ==========
@@ -51,16 +52,15 @@ entity.info.name
 primer hauriem de comprobar si és o no una unitat, i després fer-ho */
 if (entity.info.isUnit)
 {
-    /* ATENCIO: Si la unitat no fos una Unit, la propietat toUnitInfo següent 
+    /* ATENCIO: Si la unitat no fos una Unit, la propietat unitAttributes següent 
        retornaria "null", i per tant petaria. Assegureu-vos de comprobar-ho abans 
        amb "isUnit" o després amb un "!= null" */
-    UnitInfo info = entity.info.toUnitInfo; // Ara tenim un objecte UnitInfo
-    info.attributes.weaponAbility
-    info.attributes.wounds
+    info.unitAttributes.weaponAbility
+    info.unitAttributes.wounds
 }
 ```
 
-Evidentment també podem castejar l'objecte `entity` a `Unit` ,`Building` o `Resource`
+Evidentment també podem castejar l'objecte `entity` a `Unit` ,`Barrack` o `Resource`
 
 ```c#
 // Convé sempre comprobar abans que sigui del tipus que volem
@@ -68,13 +68,13 @@ if (entity.info.isUnit)
 {
     Unit unit = (Unit)entity;
 }
-else if (entity.info.isBuilding)
+else if (entity.info.isBarrack)
 {
-    Building building = (Building)entity;
+    Barrack building = (Barrack)entity;
 }
 else if (entity.info.isResource)
 {
-    Resource resource = (Resource)entity;
+    Resourcebuilding = (Resource)entity;
 }
 ```
 
