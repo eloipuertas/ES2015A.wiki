@@ -28,6 +28,15 @@ Cal marcar un seguit de coses en `Constraints` de moment, per assegurar que ment
 
 Per acabar, per tal de que aquest objecte pugui colisionar amb d'altres (incluit el terreny) cal afegir un `Collider`. Evidentment aquest collider hauria d'ajustar-se al model per tal de que les colisions fossin realistes, pero ara per simplificar aquesta explicació farem servir un `Box Collider`: `Add Component` -> `Physics` -> `Box Collider`, i el deixem tal i com està.
 
+Des de les últimes integracions, també cal afegir els següents scripts:
+
+* EntityMarker
+* NavMeshAgent en les unitats
+* NavMeshBlock en els edificis
+* Selectable
+
+I en un futur en podrien ser mes.
+
 En principi la integració ja està feta, però cal comprobar que tot segueix funcionant i que el model està ben rotat per caminar.
 
 Diferencies amb entitat recurs
