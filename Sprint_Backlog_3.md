@@ -22,6 +22,7 @@
  * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88]
  * [#issue 131](../issues/131) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
+ * [#issue 146](../issues/146) Creation of Elf Barracks Building (12h) [@danielrivero] (../issues/assigned/danielrivero)
  * [#issue 121](../issues/121) Fix attack range problems and load them dynamically (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 122](../issues/122) Implement ranged attacks (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 119](../issues/119) Fix Actor call order, resulted in null references when creating civilian units from resources buildings (1h) [@gpascualg](../issues/assigned/gpascualg)
@@ -32,6 +33,7 @@
  * [#issue 60](../issues/60) Resolve problems of Human Hero animations(6h) [@jdalmauc88]
  * [#issue 59](../issues/59) Resolve problems of Elf Female animations(6h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 125](../issues/125) [#issue 126](../issues/126) [#issue 127](../issues/127) Female Human Animations (2h each) [@Kelzace](../issues/assigned/Kelzace)
+
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
  * [#issue 96](../issues/96) Solve bugs of Sprint2, remove worker when construction is finished (1h) [@lays1989](../issues/assigned/lays1989)
  * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran](../issues/assigned/srferran)
