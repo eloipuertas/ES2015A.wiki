@@ -29,6 +29,7 @@ Documentation
 
 * [Crear nous tipus d'unitats i habilitats](Crear-nous-tipus-d'unitats-i-habilitats)
 
+
 Guides
 =======
 
@@ -44,3 +45,9 @@ Best practices
 * [Design decisions](Design-decisions)
 
 * [Game Structure](Game-structure-and-best-practices) (proposition) (not closed)
+
+
+Resources
+=============
+
+* [Sounds](https://mega.nz/#F!rBAG2Cgb!MwglZewMhHfto7Ugo_L3vg)
