@@ -3,7 +3,7 @@
 ### ScrumMasters
 + Team A: Raul Vega Nielfa
 + Team B: Daniel Rivero
-+ Team C: TBA
++ Team C: Raul Perez
 + Team D: Ferran Moral
 
 ### Product Owner Priorities:
