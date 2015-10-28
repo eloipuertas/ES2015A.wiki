@@ -26,8 +26,8 @@
 (../issues/assigned/danielrivero)
  * [#issue 149](../issues/149) Creation of Elf Archery Building (8h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
-* [#issue 150](../issues/150) Texturing and animating the Elf archery building (8h) [@pmolinfe8] 
-(../issues/assigned/pmolinfe8)
+ * [#issue 150](../issues/150) Texturing and animating the Elf archery building (8h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+
  * [#issue 121](../issues/121) Fix attack range problems and load them dynamically (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 122](../issues/122) Implement ranged attacks (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 119](../issues/119) Fix Actor call order, resulted in null references when creating civilian units from resources buildings (1h) [@gpascualg](../issues/assigned/gpascualg)
