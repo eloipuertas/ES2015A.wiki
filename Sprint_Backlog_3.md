@@ -68,6 +68,7 @@
 
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
  * [#issue 133](../issues/133) Instantiate campaign elements (2h) [@c30zD](../issues/assigned/c30zD)
+
 * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
  * [#issue 129](../issues/129) Introduce the sound of the main menu (4h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 130](../issues/130) Introduce the sound to the buttons on the main menu (6h) [@mgdiez](../issues/assigned/mgdiez)
