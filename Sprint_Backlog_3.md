@@ -70,5 +70,7 @@
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
  * [#issue 110](../issues/110) AI Retreat Agent and AI tune with other agents (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
 
+ * [#issue 108](../issues/108) A.I Debugging Tool (10h) [@4nc3stral](../issues/assigned/4nc3str4l)
+
 * General, integration easing
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
