@@ -46,6 +46,7 @@
  * [#issue 139](../issues/139) Solve bugs of Sprint2, part design groupB (6h) [@lays1989](../issues/assigned/lays1989)
  * [#issue 151](../issues/151) Create civilian & default unit must wait until build process is finished. (2h) [@srferran](../issues/assigned/srferran)
  * [#issue 77](../issues/77) Solve create building bugs (4h) [@hermetico](../issues/assigned/hermetico)
+ * [#issue 154](../issues/154) BaseCursorManager(3h) [@hermetico](../issues/assigned/hermetico)
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
  * [#issue 147](../issues/147) Defined sounds on the map (4h) [@jackure](../issues/assigned/jackure)
