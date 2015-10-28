@@ -66,11 +66,10 @@
  * [#issue 123](../issues/123) Design the HUD human cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 45](../issues/45) Resolve the problems the Human Hud. (8h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 142](../issues/142) Add the possibility to create descriptions to building creation abilities (2h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 63](../issues/63) Resolve the problems the elf Hud. (2h) [@mgdiez](../issues/assigned/mgdiez)
 
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
  * [#issue 110](../issues/110) AI Retreat Agent and AI tune with other agents (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
-
- * [#issue 108](../issues/108) A.I Debugging Tool (10h) [@4nc3stral](../issues/assigned/4nc3str4l)
 
 * General, integration easing
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
