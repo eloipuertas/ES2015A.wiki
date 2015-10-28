@@ -85,4 +85,4 @@
 
 * General, integration easing
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
-* [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
+  * [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
