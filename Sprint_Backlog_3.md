@@ -63,7 +63,7 @@
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
  * [#issue 54](../issues/54) Resolve the problems to the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
- * [#issue 123](../issues/123) Design the cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
+ * [#issue 123](../issues/123) Design the HUD human cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 45](../issues/45) Resolve the problems the Human Hud. (8h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 142](../issues/142) Add the possibility to create descriptions to building creation abilities (2h) [@gpascualg](../issues/assigned/gpascualg)
 
