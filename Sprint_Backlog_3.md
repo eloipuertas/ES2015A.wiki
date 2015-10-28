@@ -27,6 +27,11 @@
  * [#issue 149](../issues/149) Creation of Elf Archery Building (8h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
  * [#issue 150](../issues/150) Texturing and animating the Elf archery building (8h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+ * [#issue 141](../issues/146) Creation, texturing and animating of Human Barracks Building (16h)[@josuPastorAlmor] 
+(../issues/assigned/josuPastorAlmor)
+ * [#issue 145](../issues/146) Creation, texturing and animating of Elf Archery Building (16h)[@quimmontal] 
+(../issues/assigned/quimmontal)
+
 
  * [#issue 121](../issues/121) Fix attack range problems and load them dynamically (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 122](../issues/122) Implement ranged attacks (3h) [@gpascualg](../issues/assigned/gpascualg)
