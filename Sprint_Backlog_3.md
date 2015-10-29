@@ -81,6 +81,7 @@
  * [#issue 45](../issues/45) Resolve the problems the Human Hud. (8h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 142](../issues/142) Add the possibility to create descriptions to building creation abilities (2h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 63](../issues/63) Resolve the problems the elf Hud. (2h) [@mgdiez](../issues/assigned/mgdiez)
+ * [#issue 162](../issues/162) Fix issues with selection textures. (3h) [@rperezde11](../issues/assigned/rperezde11)
 
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
  * [#issue 110](../issues/110) AI Retreat Agent and AI tune with other agents (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
