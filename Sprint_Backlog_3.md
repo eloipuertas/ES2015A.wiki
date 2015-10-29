@@ -18,7 +18,7 @@
    * [#issue 17](../issues/17) Re-do Female Human Clothes(3h) [@Kelzace] (../issues/assigned/Kelzace)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
- * [#issue 111](../issues/111) Design Thrown weapons army (10h) [@blascoj2]
+ * [#issue 111](../issues/111) Design Thrown weapons army (7h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88]
  * [#issue 131](../issues/131) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
@@ -39,10 +39,12 @@
  * [#issue 144](../issues/144) Implement NavMeshAgents to solve collitions between entities and implement correct movements (3h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
- * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(6h) [@blascoj2]
+ * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(4h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 60](../issues/60) Resolve problems of Human Hero animations(6h) [@jdalmauc88]
  * [#issue 59](../issues/59) Resolve problems of Elf Female animations(6h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 125](../issues/125) [#issue 126](../issues/126) [#issue 127](../issues/127) Female Human Animations (2h each) [@Kelzace](../issues/assigned/Kelzace)
+* [#issue 165](../issues/165) Elf hero death animation(1h) [@blascoj2](../issues/assigned/blascoj2)
+* [#issue 166](../issues/166) Animate thrown weapons army(4h) [@blascoj2](../issues/assigned/blascoj2)
 
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
  * [#issue 96](../issues/96) Solve bugs of Sprint2, remove worker when construction is finished (1h) [@lays1989](../issues/assigned/lays1989)
