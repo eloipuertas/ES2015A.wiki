@@ -56,7 +56,7 @@
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
  * [#issue 147](../issues/147) Defined sounds on the map (4h) [@jackure](../issues/assigned/jackure)
  * [#issue 148](../issues/148) Defined trees and grass (6h) [@jackure](../issues/assigned/jackure)
-
+ * [#issue 163](../issues/163) Place the player resources on the HUD. (6h) [@rperezde11](../issues/assigned/rperezde11)
 
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
  * [#issue 134](../issues/134) [FOW] Dynamically create FOWEntity (2h) [@MSoler](../issues/assigned/Msoler)
