@@ -29,12 +29,12 @@ March of Death
   |  +-Scene
   |  +-Scripts
   |  +-Textures
-  |  |  |  +-Terrain
-  |  |  |  |  +-Forest
-  |  |  |  |  +-Ground
-  |  |  |  |  +-Mine
-  |  |  |  |  +-Mountain
-  |  |  |  |  +-Volcan
+  |  |  +-Terrain
+  |  |  |  +-Forest
+  |  |  |  +-Ground
+  |  |  |  +-Mine
+  |  |  |  +-Mountain
+  |  |  |  +-Volcan
   |  +-Resources
   |  |  +-Prefabs
   |  |  |  +-Units
