@@ -75,9 +75,10 @@
  * [#issue 129](../issues/129) Introduce the sound of the main menu (4h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 130](../issues/130) Introduce the sound to the buttons on the main menu (6h) [@mgdiez](../issues/assigned/mgdiez)
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
- * [#issue 54](../issues/54) Resolve the problems to the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
+ * [#issue 54](../issues/54) Resolve the problems the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
+* [#issue 166](../issues/166) Correct Human menu prefab (1h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 128](../issues/54) Modify the font used on the selection civilization screen to be the same as the other screens (1h) [@mgdiez](../issues/assigned/mgdiez)
- * [#issue 123](../issues/123) Design the HUD human cursor (3h) [@cnavas88](../issues/assigned/cnavas88)
+ * [#issue 123](../issues/123) General design cursors game (3h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 45](../issues/45) Resolve the problems the Human Hud. (8h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 142](../issues/142) Add the possibility to create descriptions to building creation abilities (2h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 63](../issues/63) Resolve the problems the elf Hud. (2h) [@mgdiez](../issues/assigned/mgdiez)
