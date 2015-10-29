@@ -24,6 +24,8 @@
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
  * [#issue 146](../issues/146) Creation of Elf Barracks Building (12h) [@danielrivero] 
 (../issues/assigned/danielrivero)
+ * [#issue 167](../issues/167) Animation and integration of Elf Barracks Building (4h) [@danielrivero] 
+(../issues/assigned/danielrivero)
  * [#issue 149](../issues/149) Creation of Elf Archery Building (8h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
  * [#issue 150](../issues/150) Texturing and animating the Elf archery building (8h) [@pmolinfe8](../issues/assigned/pmolinfe8)
