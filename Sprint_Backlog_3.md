@@ -41,7 +41,9 @@
  * [#issue 122](../issues/122) Implement ranged attacks (3h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 119](../issues/119) Fix Actor call order, resulted in null references when creating civilian units from resources buildings (1h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 144](../issues/144) Implement NavMeshAgents to solve collitions between entities and implement correct movements (3h) [@gpascualg](../issues/assigned/gpascualg)
-* [#issue 144](../issues/169) Improve selected entities control (3h) [@hermetico](../issues/assigned/hermetico)
+ * [#issue 144](../issues/169) Improve selected entities control (3h) [@hermetico](../issues/assigned/hermetico)
+
+
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(4h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 60](../issues/60) Resolve problems of Human Hero animations(8h) [@jdalmauc88](../issues/assigned/jdalmauc88)
