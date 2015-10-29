@@ -19,8 +19,8 @@
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
  * [#issue 111](../issues/111) Design Thrown weapons army (7h) [@blascoj2](../issues/assigned/blascoj2)
- * [#issue 136](../issues/136 Design Thrown weapons army (7h) [@fpadillasanchez]    (../issues/assigned/fpadillasanchez)
- * [#issue 117](../issues/117) Design Thrown weapons army (7h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ * [#issue 136](../issues/136 New Clothing Male Human Farmer  (3h) [@fpadillasanchez]    (../issues/assigned/fpadillasanchez)
+ * [#issue 117](../issues/117) Design Thrown weapons army (12h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 131](../issues/131) Design Heavy Elf army (8h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
