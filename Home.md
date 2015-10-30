@@ -50,5 +50,5 @@ Best practices
 Resources
 =============
 
-* [Sounds](https://mega.nz/#F!rBAG2Cgb!MwglZewMhHfto7Ugo_L3vg)
-* [Cursors](https://mega.nz/#F!Sd5h0Ayb!z-VldTmt3bE_FoBSWMWoIg)
+* [Sounds](https://mega.nz/#F!rBAG2Cgb!MwglZewMhHfto7Ugo_L3vg) (external link)
+* [Cursors](https://mega.nz/#F!Sd5h0Ayb!z-VldTmt3bE_FoBSWMWoIg) (external link)
