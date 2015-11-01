@@ -71,6 +71,7 @@
  * [#issue 134](../issues/134) [FOW] Dynamically create FOWEntity (2h) [@MSoler](../issues/assigned/Msoler)
  * [#issue 137](../issues/137) [FOW] Optimize FOWManager (3h) [@MSoler](../issues/assigned/Msoler)
  * [#issue 160](../issues/160) [FOW] Use precalculated tables (3h) [@MSoler](../issues/assigned/Msoler)
+ * [#issue 177](../issues/177) [FOW] Offset precalculated tables (5h) [@MSoler](../issues/assigned/Msoler)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
   * [#issue 135](../issues/135) Remove background from minimap. (2h) [@rperezde11](../issues/assigned/rperezde11)
