@@ -94,6 +94,12 @@
  * [#issue 63](../issues/63) Resolve the problems the elf Hud. (2h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 162](../issues/162) Fix issues with selection textures. (3h) [@rperezde11](../issues/assigned/rperezde11)
 
+
+* \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
+ * [#issue 107](../issues/107) Improve the method to create action buttons (1h) [@Yue93](../issues/assigned/Yue93)
+ * [#issue 158](../issues/158) Show ability information when associated button is hovered. (2h) [@Yue93](../issues/assigned/Yue93)
+ * [#issue 159](../issues/159) Improve the feedback when the mouse is hovering on a button. (2h) [@Yue93](../issues/assigned/Yue93)
+
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
  * [#issue 110](../issues/110) AI Retreat Agent and AI tune with other agents (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
  * [#issue 108](../issues/108) A.I Debugging Tool  (10h) [@4nc3stral](../issues/assigned/4nc3str4l)
@@ -102,4 +108,3 @@
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
 
-* \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
