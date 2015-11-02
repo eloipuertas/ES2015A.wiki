@@ -87,7 +87,7 @@
 
  * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
  * [#issue 129](../issues/129) Introduce the sound of the main menu (4h) [@mgdiez](../issues/assigned/mgdiez)
- * [#issue 130](../issues/130) Introduce the sound to the buttons on the main menu (6h) [@mgdiez](../issues/assigned/mgdiez)
+ * [#issue 130](../issues/130) Introduce the sound to the buttons on the main menu (3h) [@mgdiez](../issues/assigned/mgdiez)
 
  * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
  * [#issue 54](../issues/54) Resolve the problems the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
