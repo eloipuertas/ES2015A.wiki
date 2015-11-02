@@ -89,6 +89,7 @@
  * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
  * [#issue 129](../issues/129) Introduce the sound of the main menu (4h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 130](../issues/130) Introduce the sound to the buttons on the main menu (3h) [@mgdiez](../issues/assigned/mgdiez)
+ * [#issue 65](../issues/65) Design the buttons for actions (2h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 175](../issues/175) Apply the music of the main menu to civilization scene (3h) [@mgdiez](../issues/assigned/mgdiez)
 
  * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
