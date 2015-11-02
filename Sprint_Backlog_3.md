@@ -92,6 +92,7 @@
 
  * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
  * [#issue 54](../issues/54) Resolve the problems the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
+ * [#issue 176](../issues/176) Introduce the sound to the buttons on the civilization scene (1h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 166](../issues/166) Correct Human menu prefab (1h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 128](../issues/54) Modify the font used on the selection civilization screen to be the same as the other screens (1h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 123](../issues/123) General design cursors game (3h) [@cnavas88](../issues/assigned/cnavas88)
@@ -113,4 +114,3 @@
  * General, integration easing
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
-
