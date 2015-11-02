@@ -16,6 +16,7 @@
 
  * \#2. As a player, I want to create civil units, so I can collect the resources of the map. [High priority]
    * [#issue 17](../issues/17) Re-do Female Human Clothes(3h) [@Kelzace] (../issues/assigned/Kelzace)
+   * [#issue 180](../issues/180) Introduce icons to the resources bar for human and elf hud (1h) [@mgdiez] (../issues/assigned/mgdiez)
 
  * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
  * [#issue 111](../issues/111) Design Thrown weapons army (7h) [@blascoj2](../issues/assigned/blascoj2)
