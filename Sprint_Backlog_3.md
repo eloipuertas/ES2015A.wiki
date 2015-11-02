@@ -14,10 +14,10 @@
 
 ### Backlog
 
-* \#2. As a player, I want to create civil units, so I can collect the resources of the map. [High priority]
+ * \#2. As a player, I want to create civil units, so I can collect the resources of the map. [High priority]
    * [#issue 17](../issues/17) Re-do Female Human Clothes(3h) [@Kelzace] (../issues/assigned/Kelzace)
 
-* \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
+ * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
  * [#issue 111](../issues/111) Design Thrown weapons army (7h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 136](../issues/136) New Clothing Male Human Farmer (3h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 117](../issues/117) Design Thrown weapons army (12h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
@@ -31,11 +31,11 @@
  * [#issue 149](../issues/149) Creation of Elf Archery Building (8h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
  * [#issue 150](../issues/150) Texturing and animating the Elf archery building (8h) [@pmolinfe8](../issues/assigned/pmolinfe8)
- * [#issue 174](../issues/174) Animation Under contruction elf archery 4h) [@pmolinfe8] 
+ * [#issue 174](../issues/174) Animation Under contruction elf archery (4h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
  * [#issue 141](../issues/146) Creation, texturing and animating of Human Barracks Building (16h) [@josuPastorAlmor] 
 (../issues/assigned/josuPastorAlmor)
-* [#issue 173](../issues/173) Construction animation for Human Barracks (3h) [@josuPastorAlmor] 
+ * [#issue 173](../issues/173) Construction animation for Human Barracks (3h) [@josuPastorAlmor] 
 (../issues/assigned/josuPastorAlmor)
  * [#issue 145](../issues/146) Creation, texturing and animating of Elf Archery Building (16h) [@quimmontal] 
 (../issues/assigned/quimmontal)
@@ -48,7 +48,7 @@
  * [#issue 144](../issues/169) Improve selected entities control (3h) [@hermetico](../issues/assigned/hermetico)
 
 
-* \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
+ * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(4h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 60](../issues/60) Resolve problems of Human Hero animations(8h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 59](../issues/59) Resolve problems of Elf Female animations(8h) [@raulvega26](../issues/assigned/raulvega26)
@@ -56,7 +56,7 @@
  * [#issue 165](../issues/165) Elf hero death animation(1h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 166](../issues/166) Animate thrown weapons army(4h) [@blascoj2](../issues/assigned/blascoj2)
 
-* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+ * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
  * [#issue 96](../issues/96) Solve bugs of Sprint2, remove worker when construction is finished (1h) [@lays1989](../issues/assigned/lays1989)
  * [#issue 113](../issues/113) Fix bugs and minor errors at Resource building base class (3h) [@srferran](../issues/assigned/srferran)
  * [#issue 138](../issues/138) Ghost build model (6h) [@lays1989](../issues/assigned/lays1989)
@@ -65,31 +65,31 @@
  * [#issue 77](../issues/77) Solve create building bugs (4h) [@hermetico](../issues/assigned/hermetico)
  * [#issue 154](../issues/154) BaseCursorManager(3h) [@hermetico](../issues/assigned/hermetico)
  * [#issue 170](../issues/170) Create civilian. check of materials required in unit construcción is wrong.(6h) [@sr.ferran](../issues/assigned/srferran)
-* \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
+ * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
  * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
  * [#issue 147](../issues/147) Defined sounds on the map (4h) [@jackure](../issues/assigned/jackure)
  * [#issue 148](../issues/148) Defined trees and grass (6h) [@jackure](../issues/assigned/jackure)
  * [#issue 163](../issues/163) Place the player resources on the HUD. (6h) [@rperezde11](../issues/assigned/rperezde11)
 
-* \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+ * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
  * [#issue 134](../issues/134) [FOW] Dynamically create FOWEntity (2h) [@MSoler](../issues/assigned/Msoler)
  * [#issue 137](../issues/137) [FOW] Optimize FOWManager (3h) [@MSoler](../issues/assigned/Msoler)
  * [#issue 160](../issues/160) [FOW] Use precalculated tables (3h) [@MSoler](../issues/assigned/Msoler)
  * [#issue 177](../issues/177) [FOW] Offset precalculated tables (5h) [@MSoler](../issues/assigned/Msoler)
 
-* \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
-  * [#issue 135](../issues/135) Remove background from minimap. (2h) [@rperezde11](../issues/assigned/rperezde11)
-  * [#issue 143](../issues/143) Resolve problems with fixed  minimap coordinates. (4h) [@rperezde11](../issues/assigned/rperezde11)
-  * [#issue 161](../issues/161) Drag camera along the minimap. (1h) [@rperezde11]
+ * \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium priority]
+ * [#issue 135](../issues/135) Remove background from minimap. (2h) [@rperezde11](../issues/assigned/rperezde11)
+ * [#issue 143](../issues/143) Resolve problems with fixed  minimap coordinates. (4h) [@rperezde11](../issues/assigned/rperezde11)
+ * [#issue 161](../issues/161) Drag camera along the minimap. (1h) [@rperezde11]
 
-* \#21. As a player, I want to select the map of the game among a set of predefined campaigns
+ * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
  * [#issue 133](../issues/133) Instantiate campaign elements (2h) [@c30zD](../issues/assigned/c30zD)
 
-* \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
+ * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
  * [#issue 129](../issues/129) Introduce the sound of the main menu (4h) [@mgdiez](../issues/assigned/mgdiez)
  * [#issue 130](../issues/130) Introduce the sound to the buttons on the main menu (6h) [@mgdiez](../issues/assigned/mgdiez)
 
-* \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
+ * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
  * [#issue 54](../issues/54) Resolve the problems the menu to choose race (5h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 166](../issues/166) Correct Human menu prefab (1h) [@cnavas88](../issues/assigned/cnavas88)
  * [#issue 128](../issues/54) Modify the font used on the selection civilization screen to be the same as the other screens (1h) [@mgdiez](../issues/assigned/mgdiez)
@@ -100,16 +100,16 @@
  * [#issue 162](../issues/162) Fix issues with selection textures. (3h) [@rperezde11](../issues/assigned/rperezde11)
 
 
-* \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
+ * \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
  * [#issue 107](../issues/107) Improve the method to create action buttons (1h) [@Yue93](../issues/assigned/Yue93)
  * [#issue 158](../issues/158) Show ability information when associated button is hovered. (2h) [@Yue93](../issues/assigned/Yue93)
  * [#issue 159](../issues/159) Improve the feedback when the mouse is hovering on a button. (2h) [@Yue93](../issues/assigned/Yue93)
 
-* \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
+ * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
  * [#issue 110](../issues/110) AI Retreat Agent and AI tune with other agents (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
  * [#issue 108](../issues/108) A.I Debugging Tool  (10h) [@4nc3stral](../issues/assigned/4nc3str4l)
 
-* General, integration easing
+ * General, integration easing
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
-  * [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
+ * [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
 
