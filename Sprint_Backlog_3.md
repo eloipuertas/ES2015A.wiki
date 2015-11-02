@@ -36,11 +36,11 @@
  * [#issue 150](../issues/150) Texturing and animating the Elf archery building (8h) [@pmolinfe8](../issues/assigned/pmolinfe8)
  * [#issue 174](../issues/174) Animation Under contruction elf archery (4h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
- * [#issue 141](../issues/146) Creation, texturing and animating of Human Barracks Building (16h) [@josuPastorAlmor] 
+ * [#issue 141](../issues/141) Creation, texturing and animating of Human Barracks Building (16h) [@josuPastorAlmor] 
 (../issues/assigned/josuPastorAlmor)
  * [#issue 173](../issues/173) Construction animation for Human Barracks (3h) [@josuPastorAlmor] 
 (../issues/assigned/josuPastorAlmor)
- * [#issue 145](../issues/146) Creation, texturing and animating of Elf Archery Building (16h) [@quimmontal] 
+ * [#issue 145](../issues/145) Creation, texturing and animating of Elf Archery Building (16h) [@quimmontal] 
 (../issues/assigned/quimmontal)
 
 
