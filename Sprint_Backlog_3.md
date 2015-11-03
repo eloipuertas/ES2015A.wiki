@@ -122,3 +122,6 @@
  * General, integration easing
  * [#issue 109](../issues/109) Use Travis CI to build each commit and branch (4h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 156](../issues/156) Load default values in scene ES2015A (4h) [@hermetico](../issues/assigned/hermetico)
+ * [#issue 140](../issues/140) Fix mouse logic (10h) [@daniestrella1](../issues/assigned/daniestrella1)
+ * [#issue 168](../issues/168) Select one unit on click button in multiselection panel information (3h) [@daniestrella1](../issues/assigned/daniestrella1)
+ * [#issue 172](../issues/172) Create buttons for army squadron (3h) [@daniestrella1](../issues/assigned/daniestrella1)
