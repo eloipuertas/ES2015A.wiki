@@ -25,6 +25,7 @@
  * [#issue 112](../issues/112) Design Heavy Human army (10h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 131](../issues/131) Design Heavy Elf army (8h) [@raulvega26](../issues/assigned/raulvega26)
  * [#issue 124](../issues/124) Design Human Light Army (7h) [@Kelzace](../issues/assigned/Kelzace)
+ * [#issue 114](../issues/114) Design Elf Light Army (10h) [@ccortessanchez](../issues/assigned/ccortessanchez)
  * [#issue 146](../issues/146) Creation of Elf Barracks Building (12h) [@danielrivero] 
 (../issues/assigned/danielrivero)
  * [#issue 167](../issues/167) Idle animation and integration of Elf Barracks Building (4h) [@danielrivero] 
