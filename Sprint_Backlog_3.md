@@ -56,6 +56,7 @@
  * [#issue 47](../issues/47) Resolve problems of Elf Hero animations(4h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 60](../issues/60) Resolve problems of Human Hero animations(8h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 59](../issues/59) Resolve problems of Elf Female animations(8h) [@raulvega26](../issues/assigned/raulvega26)
+ * [#issue 51](../issues/51) Resolve problems of Elf Civil animations(4h) [@ccortessanchez](../issues/assigned/ccortessanchez)
  * [#issue 125](../issues/125) [#issue 126](../issues/126) [#issue 127](../issues/127) Female Human Animations (2h each) [@Kelzace](../issues/assigned/Kelzace)
  * [#issue 165](../issues/165) Elf hero death animation(1h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 166](../issues/166) Animate thrown weapons army(4h) [@blascoj2](../issues/assigned/blascoj2)
