@@ -68,6 +68,8 @@
   * [#issue 77](../issues/77) Solve create building bugs (4h) [@hermetico](../issues/assigned/hermetico)
   * [#issue 154](../issues/154) BaseCursorManager(3h) [@hermetico](../issues/assigned/hermetico)
   * [#issue 170](../issues/170) Create civilian. check of materials required in unit construcción is wrong.(6h) [@sr.ferran](../issues/assigned/srferran)
+  * [#issue 155](../issues/155) Solve destroy bugs (1h) [@aviaplana](../issues/assigned/aviaplana)
+  * [#issue 115](../issues/115) Solve building animation bugs (2h) [@aviaplana](../issues/assigned/aviaplana)
 
  * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 118](../issues/118) Designing the overall contour of water (6h) [@jackure](../issues/assigned/jackure)
