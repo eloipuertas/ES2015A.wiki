@@ -66,3 +66,6 @@ A més a més, es poden consultar els valors amb les funcions:
 
 ## Com es defineixen les missions
 Una campanya, en teoria, pot tenir més d'una missió. En aquest moment, però, només tenim una missió. Les missions es basen en dos variables, una pels objectius (`enum MissionType`) i una altra per definir els detalls de l'objectiu (`struct MissionDefinition`)
+
+El concepte darrera de les missions és: [Destruir / Crear / Conquerir / Acumular / Conservar] X quantitat de [unitats / edificis / recursos] del tipus [civil, fusta, stronghold...].
+**QÜESTIÓ OBERTA:** Els objectius s'han de debatre entre tots, particularment, la possibilitat de conquerir.
