@@ -126,3 +126,4 @@
  * [#issue 140](../issues/140) Fix mouse logic (10h) [@daniestrella1](../issues/assigned/daniestrella1)
  * [#issue 168](../issues/168) Select one unit on click button in multiselection panel information (3h) [@daniestrella1](../issues/assigned/daniestrella1)
  * [#issue 172](../issues/172) Create buttons for army squadron (3h) [@daniestrella1](../issues/assigned/daniestrella1)
+ * [#issue 132](../issues/132) Delete duplicate GameInformation class (3h) [@c30zD](../issues/assigned/c30zD)
