@@ -14,8 +14,7 @@ La classe Battle té les funcions següents:
 * `SetWorldResources(uint wood, uint food, uint metal)`: Afegeix la informació dels recursos del món
 * `AddMission(MissionType action, uint quantity, Storage.EntityType what, MissionDefinition.TargetType type, uint priority, bool isMain, string information)`: Afegeix la informació d'una missió.
 * `AddMission(MissionDefinition definition)`: Igual que l'anterior, però té com a argument una definició de missió
-
--------
+* Els _getters_ `GetPlayerInformationList()`, `GetWorldResources()` i `GetMissions()`
 
 ## Definició dels recursos
 La definició dels recursos estan codificats amb un _struct_, `ResourceAmount`, que conté quatre propietats de tipus _unsigned int_ per definir la quantitat de fusta (`uint Wood`), menjar (`uint Food`), metall (`uint Metal`) i or (`uint Gold`).
@@ -69,5 +68,7 @@ A més a més, es poden consultar els valors amb les funcions:
 ## Com es defineixen les missions
 Una campanya, en teoria, pot tenir més d'una missió. En aquest moment, però, només tenim una missió. Les missions es basen en dos variables, una pels objectius (`enum MissionType`) i una altra per definir els detalls de l'objectiu (`struct MissionDefinition`)
 
-El concepte darrera de les missions és: [Destruir / Crear / Conquerir / Acumular / Conservar] X quantitat de [unitats / edificis / recursos] del tipus [civil, fusta, stronghold...].
+El concepte darrera de les missions és: [Destruir / Crear / Conquerir / Acumular / Conservar] X quantitat de [unitats / edificis / recursos] del tipus [civil, fusta, stronghold, etc.].
 **QÜESTIÓ OBERTA:** Els objectius s'han de debatre entre tots, particularment, la possibilitat de conquerir.
+
+Així, doncs, necessitem definir l'objectiu, el nombre d'entitats (de tipus _unsigned int_) i el tipus d'entitat. Addicionalment, hem de definir la prioritat (de tipus _unsigned int_), un booleà per indicar si és una missió principal (poden haver-hi missions principals i secundàries) i un _string_ per tenir informació addicional que serà mostrada a l'usuari (un exemple seria la descripció de la missió).
