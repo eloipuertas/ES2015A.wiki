@@ -13,3 +13,6 @@
 4. New Unities and buildings: Cavalry and Walls
 
 ### Backlog
+
+* \#21. As a player, I want to select the map of the game among a set of predefined campaigns
+  * [#issue 133] (../issues/133) (Instantiate campaign elements) Reopened: **Bug:** AI Controller is not properly set during instantiation. (5h) [@c30zD] (../issues/assigned/c30zD)
