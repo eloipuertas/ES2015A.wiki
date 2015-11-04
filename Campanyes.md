@@ -31,20 +31,21 @@ S'utilitza el `struct EntityPosition`, que conté dues propietats de tipus `floa
 
 * Definir el tipus d'unitat o d'edifici:
 En C\# no existeix el concepte de _union_ que hi ha a altres llenguatges de C/C++. Per tant, es fa servir un _struct_ amb atributs per simular aquest comportament:
-```[StructLayout(LayoutKind.Explicit)]
-        public struct EntityTypeUnion
-        {
-            [FieldOffset(0)]
-            public Storage.BuildingTypes building;
-            [FieldOffset(0)]
-            public Storage.UnitTypes unit;
-        }
+```
+    [StructLayout(LayoutKind.Explicit)]
+    public struct EntityTypeUnion
+    {
+        [FieldOffset(0)]
+        public Storage.BuildingTypes building;
+        [FieldOffset(0)]
+        public Storage.UnitTypes unit;
+    }
 ```
 
 En línies generals, si tenim una variable `EntityTypeUnion type`, per poder definir un _stronghold_, fem:
-    type.building = Storage.BuildingTypes.STRONGHOLD;
+```type.building = Storage.BuildingTypes.STRONGHOLD;```
 i si volem que sigui una unitat, com ara un heroi, fem:
-    type.unit = Storage.UnitTypes.HERO;
+```type.unit = Storage.UnitTypes.HERO;```
 
 **Donat que no hi ha el concepte de _union_, el programador ha de tenir cura d'utilitzar la variable correcta.** Tot i així, quan es defineix un jugador, hi ha funcions específiques per definir edificis o unitats, segons calgui.
 
