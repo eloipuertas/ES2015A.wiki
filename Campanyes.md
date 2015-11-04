@@ -14,7 +14,9 @@ La classe Battle té les funcions següents:
 * `SetWorldResources(uint wood, uint food, uint metal)`: Afegeix la informació dels recursos del món
 * `AddMission(MissionType action, uint quantity, Storage.EntityType what, MissionDefinition.TargetType type, uint priority, bool isMain, string information)`: Afegeix la informació d'una missió.
 * `AddMission(MissionDefinition definition)`: Igual que l'anterior, però té com a argument una definició de missió
+
 -------
+
 ## Definició dels recursos
 La definició dels recursos estan codificats amb un _struct_, `ResourceAmount`, que conté quatre propietats de tipus _unsigned int_ per definir la quantitat de fusta (`uint Wood`), menjar (`uint Food`), metall (`uint Metal`) i or (`uint Gold`).
 
@@ -43,9 +45,9 @@ En C\# no existeix el concepte de _union_ que hi ha a altres llenguatges de C/C+
 Així, totes les variables que són a dins de l'_struct_ ocupen el mateix lloc a la memòria.
 
 En línies generals, si tenim una variable `EntityTypeUnion type`, per poder definir un _stronghold_, fem:
-```type.building = Storage.BuildingTypes.STRONGHOLD;```
+`type.building = Storage.BuildingTypes.STRONGHOLD;`
 i si volem que sigui una unitat, com ara un heroi, fem:
-```type.unit = Storage.UnitTypes.HERO;```
+`type.unit = Storage.UnitTypes.HERO;`
 
 **Donat que no hi ha el concepte de _union_, el programador ha de tenir cura d'utilitzar la variable correcta.** Tot i així, quan es defineix un jugador, hi ha funcions específiques per definir edificis o unitats, segons calgui.
 
