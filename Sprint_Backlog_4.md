@@ -20,7 +20,7 @@
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 112] (../issues/112) Design Heavy Elf army 10h [@raulvega26](../issues/assigned/raulvega26)
 
-#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
+* \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 203] (../issues/203) Change idle animation of Female Elf 1h [@raulvega26](../issues/assigned/raulvega26)
 
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
