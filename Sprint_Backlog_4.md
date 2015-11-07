@@ -4,7 +4,7 @@
 + Team A: TBA
 + Team B: TBA
 + Team C: Yue Lin
-+ Team D: TBA
++ Team D: Jacint Moya Arco
 
 ### Product Owner Priorities:
 1. Solve Previous BUGs and merge into DEVEL as SOON as possible
