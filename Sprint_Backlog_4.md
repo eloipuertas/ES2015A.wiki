@@ -20,9 +20,15 @@
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 112] (../issues/112) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
+  * [#issue 195] (../issues/195) When attacking, units tend to push themselves (2h) [@gpascualg](../issues/assigned/gpascualg)
+  * [#issue 197] (../issues/197) Pathfinding with Recast and Detour [Map Navmesh] (4h) [@gpascualg](../issues/assigned/gpascualg)
+
+* \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
+  * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
+  * [#issue 194] (../issues/194) Units death animation (1h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
   * [#issue 133] (../issues/133) (Instantiate campaign elements) Reopened: **Bug:** AI Controller is not properly set during instantiation. (5h) [@c30zD] (../issues/assigned/c30zD)
