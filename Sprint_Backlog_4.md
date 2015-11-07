@@ -3,7 +3,7 @@
 ### ScrumMasters
 + Team A: TBA
 + Team B: TBA
-+ Team C: Yue Lin([@Yue93])
++ Team C: Yue Lin
 + Team D: TBA
 
 ### Product Owner Priorities:
