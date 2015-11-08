@@ -37,6 +37,10 @@
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 194] (../issues/194) Units death animation (1h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 198] (../issues/198) Animation human heavy (6h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+
+* \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
+  * [#issue 207] (../issues/207) Modify Area marker from minimap (3h) [@rperezde11](../issues/assigned/rperezde11)
+
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
   * [#issue 133] (../issues/133) (Instantiate campaign elements) Reopened: **Bug:** AI Controller is not properly set during instantiation. (5h) [@c30zD] (../issues/assigned/c30zD)
 
