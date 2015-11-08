@@ -1,7 +1,7 @@
 #Sprint Backlog 4
 
 ### ScrumMasters
-+ Team A: TBA
++ Team A: Joan Dalmau Carmona
 + Team B: TBA
 + Team C: Yue Lin
 + Team D: Jacint Moya Arco
@@ -20,16 +20,23 @@
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 112] (../issues/112) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
-  * [#issue 195] (../issues/195) When attacking, units tend to push themselves (2h) [@gpascualg](../issues/assigned/gpascualg)
+  * [#issue 195] (../issues/195) When attacking, units tend to push themselves (2h) [@gpascualg]
+(../issues/assigned/gpascualg)
   * [#issue 197] (../issues/197) Pathfinding with Recast and Detour [Map Navmesh] (4h) [@gpascualg](../issues/assigned/gpascualg)
+  * [#issue 199] (../issues/199) Edit Model human heavy (3h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+ * [#issue 202] (../issues/202) War machine elf (4h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
 
+* \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
+ * [#issue 200] (../issues/200) Edit Animation human hero (2h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 194] (../issues/194) Units death animation (1h) [@gpascualg](../issues/assigned/gpascualg)
-
+  * [#issue 198] (../issues/198) Animation human heavy (6h) [@jdalmauc88](../issues/assigned/jdalmauc88)
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
   * [#issue 133] (../issues/133) (Instantiate campaign elements) Reopened: **Bug:** AI Controller is not properly set during instantiation. (5h) [@c30zD] (../issues/assigned/c30zD)
 
