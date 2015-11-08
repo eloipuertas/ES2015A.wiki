@@ -38,7 +38,7 @@
   * [#issue 194] (../issues/194) Units death animation (1h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 198] (../issues/198) Animation human heavy (6h) [@jdalmauc88](../issues/assigned/jdalmauc88)
 
-\ #15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
+* \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 208] (../issues/208) Control limit of player resources. (4h) [@rperezde11](../issues/assigned/rperezde11)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
