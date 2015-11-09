@@ -53,3 +53,4 @@
   * [#issue 217](../issues/217) Implement new confidence function of Explorer Agent  (2h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 218](../issues/218) Assist Agent  (3h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 219](../issues/219) Implement new confidence function of Assist Agent  (3h) [@4nc3stral](../issues/assigned/4nc3str4l)
+  * [#issue 239](../issues/239) [AI] Improve controlUnits for multiple agents (6h) [@MSoler](../issues/assigned/Msoler)
