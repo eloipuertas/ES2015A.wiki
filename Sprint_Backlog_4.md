@@ -25,6 +25,9 @@
   * [#issue 197] (../issues/197) Pathfinding with Recast and Detour [Map Navmesh] (4h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 199] (../issues/199) Edit Model human heavy (3h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 202] (../issues/202) War machine elf (4h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+* [#issue 242] (../issues/242) Creation of Elf stable Building (12h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+ * [#issue 243] (../issues/243) Animations stable building (4h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+
 
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
