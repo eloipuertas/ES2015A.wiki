@@ -29,8 +29,6 @@
   * [#issue 202] (../issues/202) War machine elf (4h) [@jdalmauc88](../issues/assigned/jdalmauc88)
 
 
-
-
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
 
@@ -41,9 +39,11 @@
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 194] (../issues/194) Units death animation (1h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 198] (../issues/198) Animation human heavy (6h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+  * [#issue 246] (../issues/246) Dead entities and destroyed buildings can't be attacked (2h) [@hermetico](../issues/assigned/hermetico)
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 208] (../issues/208) Control limit of player resources. (4h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 247] (../issues/247) Buildings can't attack (1h) [@hermetico](../issues/assigned/hermetico)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
   * [#issue 207] (../issues/207) Modify Area marker from minimap (3h) [@rperezde11](../issues/assigned/rperezde11)
