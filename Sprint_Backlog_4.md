@@ -17,6 +17,7 @@
 * \#2. As a player, I want to create civil units, so I can collect the resources of the map. [High priority]
   * [#issue 205] (../issues/205) Reshape size of Female Elf (3h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 232] (../issues/232) Associate and dissociate troops (4h) [@hermetico](../issues/assigned/hermetico)
+  * [#issue 256] (../issues/256) Design of the image for the select units (2h) [@cnavas88](../issues/assigned/cnavas88)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 112] (../issues/112) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
