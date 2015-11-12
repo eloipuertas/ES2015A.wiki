@@ -24,8 +24,6 @@
 (../issues/assigned/gpascualg)
   * [#issue 197] (../issues/197) Pathfinding with Recast and Detour [Map Navmesh] (4h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 199] (../issues/199) Edit Model human heavy (3h) [@jdalmauc88](../issues/assigned/jdalmauc88)
-  * [#issue 242](../issues/242) Creation of Elf stable Building (12h) [@pmolinfe8](../issues/assigned/pmolinfe8)
-  * [#issue 243] (../issues/243) Animations stable building (4h) [@pmolinfe8](../issues/assigned/pmolinfe8)
   * [#issue 202] (../issues/202) War machine elf (4h) [@jdalmauc88](../issues/assigned/jdalmauc88)
 
 
@@ -48,6 +46,10 @@
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 248](../issues/248) Organize, unify and improve materials/textures of barracks and archery buildings (2h) [@danielrivero] 
 (../issues/assigned/danielrivero)
+
+* \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
+  * [#issue 242](../issues/242) Creation of Elf stable Building (12h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+  * [#issue 243](../issues/243) Animations stable building (4h) [@pmolinfe8](../issues/assigned/pmolinfe8)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
   * [#issue 250](../issues/250) Creation of Elf Watchtower (8h) [@danielrivero] 
