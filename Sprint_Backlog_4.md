@@ -70,7 +70,7 @@
   * [#issue 133] (../issues/133) (Instantiate campaign elements) Reopened: **Bug:** AI Controller is not properly set during instantiation. (5h) [@c30zD] (../issues/assigned/c30zD)
 
 * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
-  * [#issue 206] (../issues/206) Design the end of the game "Human raze". (5h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 206] (../issues/206) Design the end of the game "Human raze". (8h) [@cnavas88] (../issues/assigned/cnavas88)
 
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
   * [#issue 215](../issues/215) Implement new confidence function of Retreat Agent (4h) [@4nc3stral](../issues/assigned/4nc3str4l)
