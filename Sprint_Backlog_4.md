@@ -41,6 +41,20 @@
   * [#issue 198] (../issues/198) Animation human heavy (6h) [@jdalmauc88](../issues/assigned/jdalmauc88)
   * [#issue 246] (../issues/246) Dead entities and destroyed buildings can't be attacked (2h) [@hermetico](../issues/assigned/hermetico)
 
+* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+  * [#issue 249](../issues/249) IDLE and WORKING animation phases for Elf Farm/Mine/Sawmill (2h) [@danielrivero] 
+(../issues/assigned/danielrivero)
+
+* \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
+  * [#issue 248](../issues/248) Organize, unify and improve materials/textures of barracks and archery buildings (2h) [@danielrivero] 
+(../issues/assigned/danielrivero)
+
+* \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
+  * [#issue 250](../issues/250) Creation of Elf Watchtower (8h) [@danielrivero] 
+(../issues/assigned/danielrivero)
+  * [#issue 251](../issues/251) Creation of Elf Wall (6h) [@danielrivero] 
+(../issues/assigned/danielrivero)
+
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 208] (../issues/208) Control limit of player resources. (4h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 247] (../issues/247) Buildings can't attack (1h) [@hermetico](../issues/assigned/hermetico)
