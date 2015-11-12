@@ -2,7 +2,7 @@
 
 ### ScrumMasters
 + Team A: Joan Dalmau Carmona
-+ Team B: TBA
++ Team B: Pablo Molina Fernandez
 + Team C: Yue Lin
 + Team D: Jacint Moya Arco
 
