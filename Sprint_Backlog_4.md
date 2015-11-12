@@ -32,6 +32,7 @@
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 200] (../issues/200) Edit Animation human hero (2h) [@jdalmauc88](../issues/assigned/jdalmauc88)
+ * [#issue 255] (../issues/255) Sounds Manager : Enable sound fx for basic entity interaction (5h) [@hermetico](../issues/assigned/hermetico)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
