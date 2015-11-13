@@ -63,6 +63,7 @@
   * [#issue 208] (../issues/208) Control limit of player resources. (4h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 247] (../issues/247) Buildings can't attack (1h) [@hermetico](../issues/assigned/hermetico)
   * [#issue 257] (../issues/257) Display growth statistics on resources bar. (5h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 265] (../issues/265) Make the player resources change with resources buildings. (3h) [@rperezde11] (../issues/assigned/rperezde11)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
   * [#issue 207] (../issues/207) Modify Area marker from minimap (3h) [@rperezde11](../issues/assigned/rperezde11)
