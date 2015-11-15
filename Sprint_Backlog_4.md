@@ -28,7 +28,7 @@
   * [#issue 202] (../issues/202) War machine elf (4h) [@jdalmauc88](../issues/assigned/jdalmauc88)
   * [#issue 264] (../issues/264) New Archery building control script (5h) [@srferran](../issues/assigned/srferran)
   * [#issue 276] (../issues/276) New Stable building control script (5h) [@srferran](../issues/assigned/srferran)
-
+  * [#issue 277] (../issues/277) Stronghold is using barracks script. Isolate Stronghold and barracks  (6h) [@srferran](../issues/assigned/srferran)
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
 
@@ -49,7 +49,7 @@
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 248](../issues/248) Organize, unify and improve materials/textures of barracks and archery buildings (2h) [@danielrivero] 
 (../issues/assigned/danielrivero)
-
+  * [#issue 277] (../issues/277) Stronghold is using barracks script. Isolate Stronghold and barracks  (6h) [@srferran](../issues/assigned/srferran)
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
   * [#issue 242](../issues/242) Creation of Elf stable Building (12h) [@pmolinfe8](../issues/assigned/pmolinfe8)
   * [#issue 243](../issues/243) Animations stable building (4h) [@pmolinfe8](../issues/assigned/pmolinfe8)
