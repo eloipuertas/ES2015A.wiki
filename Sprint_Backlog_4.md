@@ -70,6 +70,7 @@
   * [#issue 147](../issues/147) Defined sounds on the map (SOLVE BUG)(2h) [@jackure](../issues/assigned/jackure)
   * [#issue 148](../issues/148) Defined trees and grass (SOLVE BUG)(8h) [@jackure](../issues/assigned/jackure)
   * [#issue 282](../issues/282) Changing strategy with trees (4h) [@jackure](../issues/assigned/jackure)
+  * [#issue 283](../issues/283) Placing trees (Part 1)(2h) [@jackure](../issues/assigned/jackure)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
   * [#issue 207] (../issues/207) Modify Area marker from minimap (3h) [@rperezde11](../issues/assigned/rperezde11)
