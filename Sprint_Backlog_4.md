@@ -35,12 +35,12 @@
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
- * [#issue 210] (../issues/210) [#issue 211] (../issues/211) Human Light Army Fight and walk animations(2h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
+ * [#issue 210] (../issues/210) [#issue 211] (../issues/211) Human Light Army Fight and walk animations (2h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
  * [#issue 200] (../issues/200) Edit Animation human hero (2h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 255] (../issues/255) Sounds Manager : Enable sound fx for basic entity interaction (5h) [@hermetico](../issues/assigned/hermetico)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
-  * [#issue 209] (../issues/209) [#issue 212] (../issues/212) Human Light Army Idle and Death animations(2h + 2h)[@Kelzace] (../issues/assigned/Kelzace)
+  * [#issue 209] (../issues/209) [#issue 212] (../issues/212) Human Light Army Idle and Death animations (2h + 2h)[@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 194] (../issues/194) Units death animation (1h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 198] (../issues/198) Animation human heavy (6h) [@jdalmauc88](../issues/assigned/jdalmauc88)
