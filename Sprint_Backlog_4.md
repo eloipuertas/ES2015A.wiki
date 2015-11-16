@@ -44,11 +44,11 @@
   * [#issue 246] (../issues/246) Dead entities and destroyed buildings can't be attacked (2h) [@hermetico](../issues/assigned/hermetico)
 
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
-  * [#issue 249](../issues/249) IDLE and WORKING animation phases for Elf Farm/Mine/Sawmill (2h) [@danielrivero] 
+  * [#issue 249](../issues/249) IDLE and PRODUCTION animation phases for Elf Farm/Mine/Sawmill (2h) [@danielrivero] 
 (../issues/assigned/danielrivero)
 
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
-  * [#issue 248](../issues/248) Organize, unify and improve materials/textures of barracks and archery buildings (2h) [@danielrivero] 
+  * [#issue 248](../issues/248) Organize, unify and improve materials/textures of barracks and archery buildings (1h) [@danielrivero] 
 (../issues/assigned/danielrivero)
   * [#issue 277] (../issues/277) Stronghold is using barracks script. Isolate Stronghold and barracks. CANCELLED (6h) [@srferran](../issues/assigned/srferran)
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
@@ -56,9 +56,9 @@
   * [#issue 243](../issues/243) Animations stable building (4h) [@pmolinfe8](../issues/assigned/pmolinfe8)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
-  * [#issue 250](../issues/250) Creation of Elf Watchtower (8h) [@danielrivero] 
+  * [#issue 250](../issues/250) Creation of Elf Watchtower (7h) [@danielrivero] 
 (../issues/assigned/danielrivero)
-  * [#issue 251](../issues/251) Creation of Elf Wall (6h) [@danielrivero] 
+  * [#issue 251](../issues/251) Creation of Elf Wall (8h) [@danielrivero] 
 (../issues/assigned/danielrivero)
   * [#issue 278](../issues/278) Wall construction (4h) [@hermetico] 
 (../issues/assigned/hermetico)
