@@ -20,7 +20,7 @@
   * [#issue 256] (../issues/256) Design of the image for the select units (2h) [@cnavas88](../issues/assigned/cnavas88)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
-  * [#issue 124] (../issues/124) [#issue 213] (../issues/213) Design Human Light Army (4h + 2h)[@Kelzace] (../issues/assigned/Kelzace)
+  * [#issue 124] (../issues/124) [#issue 213] (../issues/213) Design Human Light Army (4h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 112] (../issues/112) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 195] (../issues/195) When attacking, units tend to push themselves (2h) [@gpascualg]
 (../issues/assigned/gpascualg)
@@ -35,6 +35,7 @@
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
+ * [#issue 210] (../issues/210) [#issue 211] (../issues/211) Design Human Light Army (2h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
  * [#issue 200] (../issues/200) Edit Animation human hero (2h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 255] (../issues/255) Sounds Manager : Enable sound fx for basic entity interaction (5h) [@hermetico](../issues/assigned/hermetico)
 
