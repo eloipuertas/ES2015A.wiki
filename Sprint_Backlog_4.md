@@ -36,9 +36,9 @@
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
  * [#issue 210] (../issues/210) [#issue 211] (../issues/211) Human Light Army Fight and walk animations (2h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
-* [#issue 221] (../issues/221) [#issue 222] (../issues/222) Elf Light Army walk and fight animations  (2h + 2h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
-* [#issue 223] (../issues/223) [#issue 224] (../issues/224) Elf Light Army idle and death animations  (2h + 2h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
-* [#issue 225] (../issues/225) [#issue 226] (../issues/226) Fix Elf Civil walk and idle animations  (2h + 2h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+ * [#issue 221] (../issues/221) [#issue 222] (../issues/222) Elf Light Army walk and fight animations  (2h + 2h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+ * [#issue 223] (../issues/223) [#issue 224] (../issues/224) Elf Light Army idle and death animations  (2h + 2h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+ * [#issue 225] (../issues/225) [#issue 226] (../issues/226) Fix Elf Civil walk and idle animations  (2h + 2h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
  * [#issue 200] (../issues/200) Edit Animation human hero (2h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 255] (../issues/255) Sounds Manager : Enable sound fx for basic entity interaction (5h) [@hermetico](../issues/assigned/hermetico)
 
