@@ -20,6 +20,7 @@
   * [#issue 256] (../issues/256) Design of the image for the select units (2h) [@cnavas88](../issues/assigned/cnavas88)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
+  * [#issue 124] (../issues/124) [#issue 213] (../issues/213) Design Human Light Army [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 112] (../issues/112) Design Heavy Elf army (10h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 195] (../issues/195) When attacking, units tend to push themselves (2h) [@gpascualg]
 (../issues/assigned/gpascualg)
