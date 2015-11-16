@@ -62,7 +62,7 @@
 (../issues/assigned/danielrivero)
   * [#issue 278](../issues/278) Wall construction (4h) [@hermetico] 
 (../issues/assigned/hermetico)
-* [#issue 253](../issues/253) Creation of Human Watchtower (8h) [@quimmontal] 
+  * [#issue 253](../issues/253) Creation of Human Watchtower (8h) [@quimmontal] 
 (../issues/assigned/quimmontal)
   * [#issue 252](../issues/252) Creation of Human Wall (8h) [@quimmontal] 
 (../issues/assigned/quimmontal)
