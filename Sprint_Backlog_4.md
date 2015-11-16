@@ -62,6 +62,10 @@
 (../issues/assigned/danielrivero)
   * [#issue 278](../issues/278) Wall construction (4h) [@hermetico] 
 (../issues/assigned/hermetico)
+* [#issue 253](../issues/253) Creation of Human Watchtower (8h) [@quimmontal] 
+(../issues/assigned/quimmontal)
+  * [#issue 252](../issues/252) Creation of Human Wall (8h) [@quimmontal] 
+(../issues/assigned/quimmontal)
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 208] (../issues/208) Control limit of player resources. (4h) [@rperezde11](../issues/assigned/rperezde11)
