@@ -83,6 +83,9 @@
   * [#issue 282](../issues/282) Changing strategy with trees (4h) [@jackure](../issues/assigned/jackure)
   * [#issue 283](../issues/283) Placing trees (Part 1)(2h) [@jackure](../issues/assigned/jackure)
 
+* \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+  * [#issue 289](../Issues/289) [FOW] Hide individual animating parts. (5h) [@Msoler](../issues/assigned/msoler)
+
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
   * [#issue 207] (../issues/207) Modify Area marker from minimap (3h) [@rperezde11](../issues/assigned/rperezde11)
 
