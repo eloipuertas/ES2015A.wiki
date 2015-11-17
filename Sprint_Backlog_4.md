@@ -17,10 +17,12 @@
 * \#2. As a player, I want to create civil units, so I can collect the resources of the map. [High priority]
   * [#issue 205] (../issues/205) Reshape size of Female Elf (3h) [@raulvega26](../issues/assigned/raulvega26)
   * [#issue 232] (../issues/232) Associate and dissociate troops (4h) [@hermetico](../issues/assigned/hermetico)
-  * [#issue 256] (../issues/256) Design of the image for the select units (2h) [@cnavas88](../issues/assigned/cnavas88)
-  * [#issue 236] (../issues/236) Integrate Male Human Civil  (30min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
-
-  * [#issue 188] (../issues/188) New boots for Male Human Civil  (30min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+  * [#issue 256] (../issues/256) Design of the image for the select units (2h) [@cnavas88]        
+  (../issues/assigned/cnavas88)
+  * [#issue 236] (../issues/236) Integrate Male Human Civil  (30min) [@fpadillasanchez]
+  (../issues/assigned/fpadillasanchez)
+  * [#issue 188] (../issues/188) New boots for Male Human Civil  (30min) [@fpadillasanchez]
+  (../issues/assigned/fpadillasanchez)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 124] (../issues/124) [#issue 213] (../issues/213) Design Human Light Army (4h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
