@@ -20,7 +20,7 @@
   * [#issue 256] (../issues/256) Design of the image for the select units (2h) [@cnavas88](../issues/assigned/cnavas88)
   * [#issue 236] (../issues/236) Integrate Male Human Civil  (30min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
-* [#issue 188] (../issues/188) New boots for Male Human Civil  (30min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+  * [#issue 188] (../issues/188) New boots for Male Human Civil  (30min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 124] (../issues/124) [#issue 213] (../issues/213) Design Human Light Army (4h + 2h) [@Kelzace] (../issues/assigned/Kelzace)
@@ -36,7 +36,6 @@
   * [#issue 284] (../issues/284) Set Abilities for Archery, Stable, Barracks. (4h) [@srferran](../issues/assigned/srferran)
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
- * [#issue 234] (../issues/234) Animate Cavalry Human Army  (2h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 234] (../issues/233) Design Cavalry Human Army  (12h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
@@ -47,6 +46,7 @@
  * [#issue 200] (../issues/200) Edit Animation human hero (2h) [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 255] (../issues/255) Sounds Manager : Enable sound fx for basic entity interaction (5h) [@hermetico](../issues/assigned/hermetico)
  * [#issue 189] (../issues/189) Fix Male Human Civil Animation  (20min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ * [#issue 234] (../issues/234) Animate Cavalry Human Army  (2h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 209] (../issues/209) [#issue 212] (../issues/212) Human Light Army Idle and Death animations (2h + 2h)[@Kelzace] (../issues/assigned/Kelzace)
