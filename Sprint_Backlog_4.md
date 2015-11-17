@@ -38,6 +38,7 @@
   * [#issue 284] (../issues/284) Set Abilities for Archery, Stable, Barracks. (4h) [@srferran](../issues/assigned/srferran)
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
+  * [#issue 233] (../issues/233) Design Cavalry Human Army (12h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
