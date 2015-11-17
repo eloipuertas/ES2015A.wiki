@@ -92,6 +92,11 @@
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns
   * [#issue 133] (../issues/133) (Instantiate campaign elements) Reopened: **Bug:** AI Controller is not properly set during instantiation. (5h) [@c30zD] (../issues/assigned/c30zD)
 
+* \#23. As a player, I want one mission by game: which can be either destroy all the enemies (units and buildings) or capture a certain number of flags.
+  * [#issue 187] (../issues/187) Create object to detect the end of the game. (2h) [@c30zD] (../issues/assigned/c30zD)
+  * [#issue 280] (../issues/280) Show "Game Over" Dialog. (1h) [@c30zD] (../issues/assigned/c30zD)
+  * [#issue 281] (../issues/281) Add functionality to the "game over" screen buttons. (1h) [@c30zD] (../issues/assigned/c30zD)
+
 * \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game)
   * [#issue 206] (../issues/206) Design the end of the game "Human raze". (8h) [@cnavas88] (../issues/assigned/cnavas88)
   * [#issue 258] (../issues/258) Modify the Human Hud for the more options. (3h) [@cnavas88] (../issues/assigned/cnavas88)
