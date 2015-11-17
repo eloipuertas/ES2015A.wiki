@@ -114,6 +114,9 @@
   * [#issue 259] (../issues/259) Design the panel for options of the menu. (5h) [@cnavas88] (../issues/assigned/cnavas88)
 
 
+* \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
+  * [#issue 273](../issues/273) Show rival health bar when user attack it. (8h) [@daniestrella1](../issues/assigned/daniestrella1)
+
 * \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
   * [#issue 267](../issues/267) Add Sell ability to buidings except Stronghold. (2h) [@Yue93](../issues/assigned/Yue93)
    * [#issue 269](../issues/269) Add new ability 'Create Archery' to human stronghold. (1h) [@Yue93](../issues/assigned/Yue93)
