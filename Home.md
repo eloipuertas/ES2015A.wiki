@@ -56,3 +56,4 @@ Resources
 
 * [Sounds](https://mega.nz/#F!rBAG2Cgb!MwglZewMhHfto7Ugo_L3vg) (external link)
 * [Cursors](https://mega.nz/#F!Sd5h0Ayb!z-VldTmt3bE_FoBSWMWoIg) (external link)
+* [Texture templates](https://mega.nz/#F!6MQADS4S!_Ukfgi3Gf3iN83kSLlpJXw) (external link)
