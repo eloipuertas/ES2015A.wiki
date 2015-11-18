@@ -39,7 +39,7 @@
   * [#issue 233] (../issues/233) Design Cavalry Human Army (12h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 235] (../issues/233) Integrate Cavalry Human Army (1h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 231] (../issues/231) Modeling elf cavalry (4h) [@blascoj2](../issues/assigned/blascoj2)
-* [#issue 191] (../issues/191) Fix scale and size of elf Hero and archer(4h) [@blascoj2](../issues/assigned/blascoj2)
+ * [#issue 191] (../issues/191) Fix scale and size of elf Hero and archer(4h) [@blascoj2](../issues/assigned/blascoj2)
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
