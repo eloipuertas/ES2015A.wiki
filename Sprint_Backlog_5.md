@@ -3,7 +3,7 @@
 ### ScrumMasters
 + Team A: TBA
 + Team B: Quim Montal
-+ Team C: TBA
++ Team C: Dani Estrella
 + Team D: TBA
 
 ### Product Owner Priorities:
