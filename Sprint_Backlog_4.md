@@ -30,6 +30,8 @@
   * [#issue 195] (../issues/195) When attacking, units tend to push themselves (2h) [@gpascualg]
 (../issues/assigned/gpascualg)
   * [#issue 197] (../issues/197) Pathfinding with Recast and Detour [Map Navmesh] (4h) [@gpascualg](../issues/assigned/gpascualg)
+  * [#issue 237] (../issues/237) Pathfinding with Recast and Detour [Agents and movement] (4h) [@gpascualg](../issues/assigned/gpascualg)
+  * [#issue 238] (../issues/238) Pathfinding with Recast and Detour [Crowd/Groups] (4h) [@gpascualg](../issues/assigned/gpascualg)
   * [#issue 199] (../issues/199) Edit Model human heavy (3h) [@jdalmauc88](../issues/assigned/jdalmauc88)
   * [#issue 202] (../issues/202) War machine elf (4h) [@jdalmauc88](../issues/assigned/jdalmauc88)
   * [#issue 264] (../issues/264) New Archery building control script (5h) CANCELLED  [@srferran](../issues/assigned/srferran)
