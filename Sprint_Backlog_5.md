@@ -26,7 +26,7 @@
 (../issues/assigned/quimmontal)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
-  * [#issue 299](../issues/299) Creation of Human Wall Gate (4h) [@quimmontal] 
+  * [#issue 299](../issues/299) Creation of Human Wall Gate (8h) [@quimmontal] 
 (../issues/assigned/quimmontal)
   * [#issue 301](../issues/301) Creation of Elf Wall Gate (8h) [@danielrivero] 
 (../issues/assigned/danielrivero)
