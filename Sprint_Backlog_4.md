@@ -70,6 +70,9 @@
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
   * [#issue 249](../issues/249) IDLE and PRODUCTION animation phases for Elf Farm/Mine/Sawmill (2h) [@danielrivero] 
 (../issues/assigned/danielrivero)
+  * [#issue 254](../issues/254) Human Resources buildings animation phases (idle and working) (2h) [@quimmontal] 
+(../issues/assigned/quimmontal)
+
   * [#issue 266](../issues/266) Cell-Shading at buildings and improve memory consumption by the textures (14h) [@lays1989] 
 (../issues/assigned/lays1989)
   * [#issue 266](../issues/266) Cell-Shading at buildings and improve memory consumption by the textures (14h) [@lays1989] 
