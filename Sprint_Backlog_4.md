@@ -63,6 +63,16 @@
 * \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
   * [#issue 249](../issues/249) IDLE and PRODUCTION animation phases for Elf Farm/Mine/Sawmill (2h) [@danielrivero] 
 (../issues/assigned/danielrivero)
+  * [#issue 266](../issues/266) Cell-Shading at buildings and improve memory consumption by the textures (14h) [@lays1989] 
+(../issues/assigned/lays1989)
+  * [#issue 266](../issues/266) Cell-Shading at buildings and improve memory consumption by the textures (14h) [@lays1989] 
+(../issues/assigned/lays1989)
+  * [#issue 275](../issues/275) Ghosts models buildings Archery/BArrack/Defense(12 buildings in total) (4h) [@lays1989] 
+(../issues/assigned/lays1989)
+  * [#issue 285](../issues/285) Some details generals of buildings and animations(Scaffold) (21h) [@lays1989] 
+(../issues/assigned/lays1989)
+  * [#issue 287](../issues/287) Animations Under Attack for all buildings created until now  (6h) [@lays1989] 
+(../issues/assigned/lays1989)
 
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 248](../issues/248) Organize, unify and improve materials/textures of barracks and archery buildings (1h) [@danielrivero] 
