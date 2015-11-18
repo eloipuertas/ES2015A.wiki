@@ -38,6 +38,9 @@
   * [#issue 284] (../issues/284) Set Abilities for Archery, Stable, Barracks. (4h) [@srferran](../issues/assigned/srferran)
   * [#issue 233] (../issues/233) Design Cavalry Human Army (12h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 235] (../issues/233) Integrate Cavalry Human Army (1h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ * [#issue 231] (../issues/231) Modeling elf cavalry (4h) [@blascoj2](../issues/assigned/blascoj2)
+* [#issue 191] (../issues/191) Fix scale and size of elf Hero and archer(4h) [@blascoj2](../issues/assigned/blascoj2)
+
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 196] (../issues/196) Adapt units attributes (speed, attack rate, wounds, ranged attack values) (1h) [@gpascualg](../issues/assigned/gpascualg)
  
@@ -52,7 +55,11 @@
  * [#issue 255] (../issues/255) Sounds Manager : Enable sound fx for basic entity interaction (5h) [@hermetico](../issues/assigned/hermetico)
  * [#issue 189] (../issues/189) Fix Male Human Civil Animation  (20min) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 234] (../issues/234) Animate Cavalry Human Army  (2h) [@fpadillasanchez](../issues/assigned/fpadillasanchez)
-
+ * [#issue 230] (../issues/230) Improve elf archer death animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
+ * [#issue 229] (../issues/229) Improve elf archer idle animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
+ * [#issue 228] (../issues/228) Improve elf archer attack animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
+ * [#issue 227] (../issues/227) Improve elf archer walk animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
+* [#issue 190] (../issues/190) Create light above heroes(2h) [@blascoj2](../issues/assigned/blascoj2)
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 209] (../issues/209) [#issue 212] (../issues/212) Human Light Army Idle and Death animations (2h + 2h)[@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
