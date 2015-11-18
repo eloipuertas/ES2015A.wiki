@@ -22,7 +22,7 @@
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
   * [#issue 302](../issues/302) Creation of Elf Special Units Building (16h) [@danielrivero] 
 (../issues/assigned/danielrivero)
-  * [#issue 302](../issues/308) Creation of Human Special Units Building (16h) [@quimmontal] 
+  * [#issue 308](../issues/308) Creation of Human Special Units Building (16h) [@quimmontal] 
 (../issues/assigned/quimmontal)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
