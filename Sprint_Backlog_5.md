@@ -15,4 +15,4 @@
 6. Visual FX, More Visual Feedback.
 7. IA for Medium and easy game
 8. Goal Screen, ICONIC approach.
-9. New Unities and buildings: Special Unities and War Machines (Ent, Griphon, SteamWarMachineCannon, Throw
+9. New Unities and buildings: Special Unities and War Machines (Ent, Griphon, Steam Cannon War Machine, Throw Arrows War Machine
