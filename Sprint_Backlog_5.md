@@ -21,3 +21,5 @@
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
+  * [#issue 299](../issues/299) Creation of Human Wall Gate (4h) [@quimmontal] 
+(../issues/assigned/quimmontal)
