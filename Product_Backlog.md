@@ -65,6 +65,12 @@ Product Backlog
 
 \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
 
+\#42. As a designer, I want to standardize the prefabs textures. [Medium priority]
+
+\#43. As a designer, I want to standardize the prefabs vertices. [Medium priority]
+
+
+
 ####MENU
 
 \#27. As a player, I want to see the features of my units/buildings selecting them with clicks. [High Priority]
