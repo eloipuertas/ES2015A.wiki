@@ -158,3 +158,6 @@
   * [#issue 219](../issues/219) Implement new confidence function of Assist Agent  (3h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 239](../issues/239) [AI] Improve controlUnits for multiple agents (6h) [@MSoler](../issues/assigned/Msoler)
   * [#issue 260](../issues/260) [AI] Implement squadAI class. (5h) [@MSoler](../issues/assigned/Msoler)
+
+* Other
+  * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
