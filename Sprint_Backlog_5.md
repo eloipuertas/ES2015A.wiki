@@ -18,8 +18,14 @@
 9. New Unities and buildings: Special Unities and War Machines (Ent, Griphon, Steam Cannon War Machine, Throw Arrows War Machine
 
 ### Backlog:
+
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
+  * [#issue 302](../issues/302) Creation of Elf Special Units Building (16h) [@danielrivero] 
+(../issues/assigned/danielrivero)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
   * [#issue 299](../issues/299) Creation of Human Wall Gate (4h) [@quimmontal] 
 (../issues/assigned/quimmontal)
+  * [#issue 301](../issues/301) Creation of Elf Wall Gate (8h) [@danielrivero] 
+(../issues/assigned/danielrivero)
+
