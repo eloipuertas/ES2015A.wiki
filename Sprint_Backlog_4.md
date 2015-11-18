@@ -72,6 +72,7 @@
 (../issues/assigned/danielrivero)
   * [#issue 254](../issues/254) Human Resources buildings animation phases (idle and working) (2h) [@quimmontal] 
 (../issues/assigned/quimmontal)
+  * [#issue 286](../issues/286) Sound Effects (2h) [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
 
   * [#issue 266](../issues/266) Cell-Shading at buildings and improve memory consumption by the textures (14h) [@lays1989] 
 (../issues/assigned/lays1989)
@@ -91,6 +92,8 @@
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
   * [#issue 242](../issues/242) Creation of Elf stable Building (12h) [@pmolinfe8](../issues/assigned/pmolinfe8)
   * [#issue 243](../issues/243) Animations stable building (4h) [@pmolinfe8](../issues/assigned/pmolinfe8)
+  * [#issue 244](../issues/244) Creation of Human Stable Building (12h) [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
+  * [#issue 245](../issues/245) Animations Human Stable Building (4h) [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
   * [#issue 250](../issues/250) Creation of Elf Watchtower (7h) [@danielrivero] 
@@ -153,6 +156,3 @@
   * [#issue 219](../issues/219) Implement new confidence function of Assist Agent  (3h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 239](../issues/239) [AI] Improve controlUnits for multiple agents (6h) [@MSoler](../issues/assigned/Msoler)
   * [#issue 260](../issues/260) [AI] Implement squadAI class. (5h) [@MSoler](../issues/assigned/Msoler)
-  * [#issue 244](../issues/244) Creation of Human Stable Building (12h) [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
-  * [#issue 245](../issues/245) Animations Human Stable Building (4h) [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
-  * [#issue 286](../issues/286) Sound Effects (2h) [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
