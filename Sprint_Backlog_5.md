@@ -1,7 +1,7 @@
 #Sprint Backlog 5
 
 ### ScrumMasters
-+ Team A: TBA
++ Team A: Carlos Cortés
 + Team B: Quim Montal
 + Team C: Dani Estrella
 + Team D: Martí Soler
