@@ -59,7 +59,7 @@
  * [#issue 229] (../issues/229) Improve elf archer idle animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 228] (../issues/228) Improve elf archer attack animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
  * [#issue 227] (../issues/227) Improve elf archer walk animation  (2h) [@blascoj2](../issues/assigned/blascoj2)
-* [#issue 190] (../issues/190) Create light above heroes(2h) [@blascoj2](../issues/assigned/blascoj2)
+ * [#issue 190] (../issues/190) Create light above heroes(2h) [@blascoj2](../issues/assigned/blascoj2)
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 209] (../issues/209) [#issue 212] (../issues/212) Human Light Army Idle and Death animations (2h + 2h)[@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 203] (../issues/203) Change idle animation of Female Elf (1h) [@raulvega26](../issues/assigned/raulvega26)
