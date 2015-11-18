@@ -2,7 +2,7 @@
 
 ### ScrumMasters
 + Team A: TBA
-+ Team B: TBA
++ Team B: Quim Montal
 + Team C: TBA
 + Team D: TBA
 
@@ -16,3 +16,8 @@
 7. IA for Medium and easy game
 8. Goal Screen, ICONIC approach.
 9. New Unities and buildings: Special Unities and War Machines (Ent, Griphon, Steam Cannon War Machine, Throw Arrows War Machine
+
+### Backlog:
+* \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
+
+* \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
