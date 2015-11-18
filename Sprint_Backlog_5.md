@@ -4,7 +4,7 @@
 + Team A: TBA
 + Team B: Quim Montal
 + Team C: Dani Estrella
-+ Team D: TBA
++ Team D: Martí Soler
 
 ### Product Owner Priorities:
 1. Solve Previous BUGs.
