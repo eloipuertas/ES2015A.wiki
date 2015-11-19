@@ -43,6 +43,9 @@
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
 
+* \#43. As a designer, I want a how to guide with specific instructions to resize textures. 
+  * [#issue 300](../issues/300) Guia ràpida. Redimensió de textures. (2h) [@jackure] (../issues/assigned/jackure)
+
 * Other
   * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 132] (../issues/132) **Bug:** Delete duplicate GameInformation class (1h) [@c30zD](../issues/assigned/c30zD)
