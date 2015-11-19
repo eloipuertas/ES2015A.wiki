@@ -25,6 +25,7 @@
   * [#issue 317](../issues/317) Integration of Men for Battle Cannon(3h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 310](../issues/310) Fix size of Light above heroes (2h) [@blascoj2] (../issues/assigned/blascoj2)
+  * [#issue 318](../issues/318) Remove loop from death animations (1h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 311](../issues/311) Create armature and animations for horses and cows of buildings  (4h) [@blascoj2] (../issues/assigned/blascoj2)
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
