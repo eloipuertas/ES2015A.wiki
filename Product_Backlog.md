@@ -108,3 +108,4 @@ Product Backlog
 \#40. As a developer, I want a howto guide with specific instructions to use Github. [Low priority]
 
 \#41. As a user, I want a website with the information of the game (story/design), authors, and a playable demo. [Medium priority]
+\#43. As a designer, I want a how to guide with specific instructions to resize textures. [Medium priority]
