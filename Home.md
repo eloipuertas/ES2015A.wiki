@@ -33,6 +33,8 @@ Documentation
 
 * [Crear nous tipus d'unitats i habilitats](Crear-nous-tipus-d'unitats-i-habilitats)
 
+* [Dependències per al desenvolupament](Dependències-per-al-desenvolupament)
+
 
 Guides
 =======
