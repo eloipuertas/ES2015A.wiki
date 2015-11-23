@@ -42,6 +42,11 @@
   * [#issue 301](../issues/301) Creation of Elf Wall Gate (8h) [@danielrivero] 
 (../issues/assigned/danielrivero)
 
+* \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
+  * [#issue 335](../issues/335) **BUG**: Add stats to humans. (1h) [@rperezde11] (../issues/assigned/rperezde11)
+
+* \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
+ * [#issue 319] (../issues/319) Improve minimap feedback. (3h) [@rperezde11] (../issues/assigned/rperezde11)
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
 
