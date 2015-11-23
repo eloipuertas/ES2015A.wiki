@@ -48,6 +48,10 @@
 * \#43. As a designer, I want a how to guide with specific instructions to resize textures. 
   * [#issue 300](../issues/300) Guia ràpida. Redimensió de textures. (2h) [@jackure] (../issues/assigned/jackure)
 
+* \#27. As a player, I want to see the features of my units/buildings selecting them with clicks.
+  * [#issue 334](../issues/334)Improve appearance of the selected elements. (4h) [@hermetico] (../issues/assigned/hermetico)
+
+
 * Other
   * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 132] (../issues/132) **Bug:** Delete duplicate GameInformation class (1h) [@c30zD](../issues/assigned/c30zD)
