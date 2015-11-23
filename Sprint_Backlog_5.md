@@ -15,7 +15,7 @@
 6. Visual FX, More Visual Feedback.
 7. IA for Medium and easy game
 8. Goal Screen, ICONIC approach.
-9. New Unities and buildings: Special Unities and War Machines (Ent, Griphon, Steam Cannon War Machine, Throw Arrows War Machine
+9. New Unities and buildings: Special Unities and War Machines (Ent, Gryphon, Steam Cannon War Machine, Throw Arrows War Machine
 
 ### Backlog:
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
@@ -49,7 +49,9 @@
  * [#issue 319] (../issues/319) Improve minimap feedback. (3h) [@rperezde11] (../issues/assigned/rperezde11)
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
-
+  * [#issue 133](../issues/133) (Instantiate campaign elements) Separate the civilizations from each other (1h) [@c30zD] (../issues/assigned/c30zD)
+* \#23. As a player, I want one mission by game: which can be either destroy all the enemies (units and buildings) or capture a certain number of flags.
+  * [#issue 187](../issues/187) **BUG:** Create object to detect the end of the game. (3h) [@c30zD](../issues/assigned/c30zD)
 * \#43. As a designer, I want a how to guide with specific instructions to resize textures. 
   * [#issue 300](../issues/300) Guia ràpida. Redimensió de textures. (2h) [@jackure] (../issues/assigned/jackure)
 
