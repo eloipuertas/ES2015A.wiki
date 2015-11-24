@@ -71,5 +71,5 @@
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
   * [#issue 340](../issues/340) AI Architect Algorithm (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 326](../issues/326) AI Senses (4h) [@4nc3stral](../issues/assigned/4nc3str4l)
-  * [#issue 342](../issues/342) AI Resources Debug  (2h) [@4nc3stral]
+  * [#issue 342](../issues/342) AI Resources Debug  (2h) [@4nc3stral](../issues/assigned/4nc3str4l)
 
