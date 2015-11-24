@@ -72,6 +72,7 @@
   * [#issue 340](../issues/340) AI Architect Algorithm (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 326](../issues/326) AI Senses (4h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 342](../issues/342) AI Resources Debug  (2h) [@4nc3stral](../issues/assigned/4nc3str4l)
+  * [#issue 344](../issues/344) [AI] Give multiple targets to Attack Agent (1h) [@Msoler](../issues/assigned/Msoler)
 
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
     * [#issue 325](../issues/325) Fix shadows bug (4h) [@4nc3str4l](../issues/assigned/4nc3str4l)
