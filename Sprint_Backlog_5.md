@@ -62,8 +62,8 @@
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks.
   * [#issue 334](../issues/334)Improve appearance of the selected elements. (4h) [@hermetico] (../issues/assigned/hermetico)
 
- * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
-    * [#issue 339](../issues/334)SoundsManager: loading sound library (3h) [@hermetico] (../issues/assigned/hermetico)
+* \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
+  * [#issue 339](../issues/334)SoundsManager: loading sound library (3h) [@hermetico] (../issues/assigned/hermetico)
 * Other
   * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 132] (../issues/132) **Bug:** Delete duplicate GameInformation class (1h) [@c30zD](../issues/assigned/c30zD)
