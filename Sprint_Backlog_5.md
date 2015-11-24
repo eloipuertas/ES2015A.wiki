@@ -68,3 +68,8 @@
   * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 132] (../issues/132) **Bug:** Delete duplicate GameInformation class (1h) [@c30zD](../issues/assigned/c30zD)
 
+* \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
+  * [#issue 340](../issues/340) AI Architect Algorithm (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
+  * [#issue 326](../issues/326) AI Senses (4h) [@4nc3stral](../issues/assigned/4nc3str4l)
+  * [#issue 342](../issues/342) AI Resources Debug  (2h) [@4nc3stral]
+
