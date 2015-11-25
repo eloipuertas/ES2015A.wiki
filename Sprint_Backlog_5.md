@@ -58,6 +58,8 @@
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
  * [#issue 319] (../issues/319) Improve minimap feedback. (3h) [@rperezde11] (../issues/assigned/rperezde11)
+ * [#issue 351] (../issues/351) Fix deselect on clicking minimap. (2h) [@rperezde11] (../issues/assigned/rperezde11)
+
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
   * [#issue 133](../issues/133) (Instantiate campaign elements) Separate the civilizations from each other (1h) [@c30zD] (../issues/assigned/c30zD)
@@ -85,4 +87,3 @@
  * [#issue 345](../issues/345) [AI] Add a slider to change the AI difficulty setting in the AI debug. (1h) [@MSoler](../issues/assigned/Msoler)
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
     * [#issue 325](../issues/325) Fix shadows bug (4h) [@4nc3str4l](../issues/assigned/4nc3str4l)
-
