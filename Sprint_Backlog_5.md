@@ -26,6 +26,8 @@
   * [#issue 316](../issues/316) Design Men to go with Battle Cannon (12h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
   * [#issue 323](../issues/316)Design Human special unit (9h) [@raulvega26] (../issues/assigned/raulvega26)
   * [#issue 317](../issues/317) Integration of Men for Battle Cannon(3h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+  * [#issue 295](../issues/295) Modeling Human Siege Army Canon (8h) [@Kelzace] (../issues/assigned/Kelzace)
+  * [#issue 296](../issues/295) Texturize Human Siege Army Canon (2h) [@Kelzace] (../issues/assigned/Kelzace)
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 310](../issues/310) Fix size of Light above heroes (2h) [@blascoj2] (../issues/assigned/blascoj2)
   * [#issue 318](../issues/318) Remove loop from death animations (1h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
