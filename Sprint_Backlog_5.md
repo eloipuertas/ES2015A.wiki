@@ -32,6 +32,7 @@
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
   * [#issue 330](../issues/330) Human Siege Army Canon Attack Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 331](../issues/331) Human Siege Army Canon Movement Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
+
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 310](../issues/310) Fix size of Light above heroes (2h) [@blascoj2] (../issues/assigned/blascoj2)
   * [#issue 318](../issues/318) Remove loop from death animations (1h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
