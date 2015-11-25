@@ -20,6 +20,8 @@
 ### Backlog:
 * \#1. As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
   * [#issue 338](../issues/338) Units can vanish from scene (Hide Unit) (6h) [@sr.ferran] (../issues/assigned/srferran)
+  * [#issue 357](../issues/357) Show population information (4h) [@rperezde11] (../issues/assigned/rperezde11)
+
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 309](../issues/309) Design Elf special unit (8h) [@blascoj2] (../issues/assigned/blascoj2)
   * [#issue 312](../issues/312) Integration of new models (2h) [@blascoj2] (../issues/assigned/blascoj2)
