@@ -85,6 +85,7 @@
   * [#issue 326](../issues/326) AI Senses (4h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 342](../issues/342) AI Resources Debug  (2h) [@4nc3stral](../issues/assigned/4nc3str4l)
   * [#issue 344](../issues/344) [AI] Give multiple targets to Attack Agent (1h) [@MSoler](../issues/assigned/Msoler)
+  * [#issue 376](../issues/376) [AI] Add StrategyAgent (5h) [@MSoler](../issues/assigned/Msoler)
 
 * \#34. As a user, I want to select the degree of skill of the CPU player. [Low Priority]
  * [#issue 345](../issues/345) [AI] Add a slider to change the AI difficulty setting in the AI debug. (1h) [@MSoler](../issues/assigned/Msoler)
