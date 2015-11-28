@@ -31,14 +31,19 @@
   * [#issue 317](../issues/317) Integration of Men for Battle Cannon(3h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
   * [#issue 295](../issues/295) Modeling Human Siege Army Canon (8h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 296](../issues/296) Texturize Human Siege Army Canon (2h) [@Kelzace] (../issues/assigned/Kelzace)
-
+* [#issue 359](../issues/359) Textures to war machine and elfs  (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
+* [#issue 358](../issues/358) Modeling Elfs for war machine  (5h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
   * [#issue 330](../issues/330) Human Siege Army Canon Attack Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 331](../issues/331) Human Siege Army Canon Movement Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
+* [#issue 360](../issues/360) Animation walk war machine  (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 310](../issues/310) Fix size of Light above heroes (2h) [@blascoj2] (../issues/assigned/blascoj2)
   * [#issue 318](../issues/318) Remove loop from death animations (1h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+ * [#issue 362](../issues/362) Fix dead animation  (1h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
+* [#issue 361](../issues/361) Animation IDLE war machine   (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
+
   * [#issue 112](../issues/112)Improve Heavy Elf army, change some textures and resize his helbard (5h) [@raulvega26] (../issues/assigned/raulvega26)
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 311](../issues/311) Create armature and animations for horses and cows of buildings  (4h) [@blascoj2] (../issues/assigned/blascoj2)
