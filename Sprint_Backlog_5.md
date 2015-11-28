@@ -43,7 +43,6 @@
   * [#issue 318](../issues/318) Remove loop from death animations (1h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
   * [#issue 362](../issues/362) Fix dead animation  (1h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
   * [#issue 361](../issues/361) Animation IDLE war machine   (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
-
   * [#issue 112](../issues/112)Improve Heavy Elf army, change some textures and resize his helbard (5h) [@raulvega26] (../issues/assigned/raulvega26)
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 311](../issues/311) Create armature and animations for horses and cows of buildings  (4h) [@blascoj2] (../issues/assigned/blascoj2)
