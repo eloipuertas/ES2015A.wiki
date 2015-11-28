@@ -21,8 +21,14 @@
 * \#1. As a player, I want to create units by collected resources, so that I can grow my civilization. All units are characterized by degrees of life, attack and movement speed. [High priority]
   * [#issue 338](../issues/338) Units can vanish from scene (Hide Unit) (6h) [@srferran] (../issues/assigned/srferran)
   * [#issue 357](../issues/357) Show population information (4h) [@rperezde11] (../issues/assigned/rperezde11)
+  * [#issue 313](../issues/313) Add default messages for tooltips in JSON parser (1h) [@gpascualg] (../issues/assigned/gpascualg)
+  * [#issue 314](../issues/314) Detour pathfinding fine tuning (1h) [@gpascualg] (../issues/assigned/gpascualg)
+  * [#issue 315](../issues/315) Path validity methods for Detour (2h) [@gpascualg] (../issues/assigned/gpascualg)
+  * [#issue 341](../issues/341) Treat trees as obstacles and water as an area with high cost (1h) [@gpascualg] (../issues/assigned/gpascualg)
+
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
   * [#issue 374](../issues/374) Rigth click over building resource mades civilian units travel to it. (5 sp)[@srferran] (../issues/assigned/srferran)
+
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 309](../issues/309) Design Elf special unit (8h) [@blascoj2] (../issues/assigned/blascoj2)
   * [#issue 312](../issues/312) Integration of new models (2h) [@blascoj2] (../issues/assigned/blascoj2)
@@ -33,6 +39,8 @@
   * [#issue 296](../issues/296) Texturize Human Siege Army Canon (2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 359](../issues/359) Textures to war machine and elfs  (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
   * [#issue 358](../issues/358) Modeling Elfs for war machine  (5h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
+  * [#issue 367](../issues/367) Squad's, both AI and Player, refactoring (6h) [@gpascualg] (../issues/assigned/gpascualg)
+
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
   * [#issue 330](../issues/330) Human Siege Army Canon Attack Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 331](../issues/331) Human Siege Army Canon Movement Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
@@ -70,8 +78,11 @@
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
   * [#issue 133](../issues/133) (Instantiate campaign elements) Separate the civilizations from each other (1h) [@c30zD] (../issues/assigned/c30zD)
+
 * \#23. As a player, I want one mission by game: which can be either destroy all the enemies (units and buildings) or capture a certain number of flags.
   * [#issue 187](../issues/187) **BUG:** Create object to detect the end of the game. (3h) [@c30zD](../issues/assigned/c30zD)
+  * [#issue 375](../issues/375) **BUG:** Unity peta quan es vol jugar un altre cop. (1h) [@gpascualg](../issues/assigned/gpascualg)
+
 * \#43. As a designer, I want a how to guide with specific instructions to resize textures. 
   * [#issue 300](../issues/300) Guia ràpida. Redimensió de textures. (2h) [@jackure] (../issues/assigned/jackure)
 
