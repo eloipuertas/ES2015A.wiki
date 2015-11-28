@@ -79,6 +79,7 @@
 * Other
   * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 132] (../issues/132) **Bug:** Delete duplicate GameInformation class (1h) [@c30zD](../issues/assigned/c30zD)
+  * [#issue 377] (../issues/377) Create basic shortcuts. (5h) [@rperezde11] (../issues/assigned/rperezde11)
 
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
   * [#issue 340](../issues/340) AI Architect Algorithm (6h) [@4nc3stral](../issues/assigned/4nc3str4l)
