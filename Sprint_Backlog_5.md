@@ -70,6 +70,7 @@
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 335](../issues/335) **BUG**: Add stats to humans. (1h) [@rperezde11] (../issues/assigned/rperezde11)
+  * [#issue 336] (../issues/336) Placing trees. Part 2 (5h) [@jackure] (../issues/assigned/jackure)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
  * [#issue 319] (../issues/319) Improve minimap feedback. (3h) [@rperezde11] (../issues/assigned/rperezde11)
@@ -78,6 +79,7 @@
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
   * [#issue 133](../issues/133) (Instantiate campaign elements) Separate the civilizations from each other (1h) [@c30zD] (../issues/assigned/c30zD)
+  * [#issue 378] (../issues/378) Defining terrain of campaigns. (8h) [@jackure] (../issues/assigned/jackure)
 
 * \#23. As a player, I want one mission by game: which can be either destroy all the enemies (units and buildings) or capture a certain number of flags.
   * [#issue 187](../issues/187) **BUG:** Create object to detect the end of the game. (3h) [@c30zD](../issues/assigned/c30zD)
@@ -90,7 +92,9 @@
   * [#issue 334](../issues/334)Improve appearance of the selected elements. (4h) [@hermetico] (../issues/assigned/hermetico)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
-  * [#issue 339](../issues/334)SoundsManager: loading sound library (3h) [@hermetico] (../issues/assigned/hermetico)
+  * [#issue 339](../issues/339)SoundsManager: loading sound library (3h) [@hermetico] (../issues/assigned/hermetico)
+  * [#issue 337](../issues/337)Select ambient sounds (1h) [@jackure] (../issues/assigned/jackure)
+  
 * Other
   * [#issue 290] (../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 132] (../issues/132) **Bug:** Delete duplicate GameInformation class (1h) [@c30zD](../issues/assigned/c30zD)
