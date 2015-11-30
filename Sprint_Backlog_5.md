@@ -28,6 +28,10 @@
 
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
   * [#issue 374](../issues/374) Rigth click over building resource mades civilian units travel to it. (5 sp)[@srferran] (../issues/assigned/srferran)
+  * [#issue 387](../issues/387) New units deploy inprovement. (3 sp)[@srferran] (../issues/assigned/srferran)
+
+* \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
+  * [#issue 387](../issues/387) New units deploy inprovement. (3 sp)[@srferran] (../issues/assigned/srferran)
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 309](../issues/309) Design Elf special unit (8h) [@blascoj2] (../issues/assigned/blascoj2)
