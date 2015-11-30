@@ -111,3 +111,6 @@
  * [#issue 345](../issues/345) [AI] Add a slider to change the AI difficulty setting in the AI debug. (1h) [@MSoler](../issues/assigned/Msoler)
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
     * [#issue 325](../issues/325) Fix shadows bug (4h) [@4nc3str4l](../issues/assigned/4nc3str4l)
+
+* \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
+  * [#issue 385](../issues/325) Movement destination (3h) [@hermetico](../issues/assigned/hermetico)
