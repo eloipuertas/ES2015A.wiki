@@ -55,7 +55,7 @@
 * \#11. As a player, I want to create the main military building, where I can create military units and/or develop their abilities. [High priority]
   * [#issue 311](../issues/311) Create armature and animations for horses and cows of buildings  (4h) [@blascoj2] (../issues/assigned/blascoj2)
 * \#12. As a player, I want to create secondary military buildings, where I can specialize the production of military units. [Low priority]
-  * [#issue 302](../issues/302) Creation of Elf Special Units Building (16h) [@danielrivero] 
+  * [#issue 302](../issues/302) Creation of Elf Special Units Building (14h) [@danielrivero] 
 (../issues/assigned/danielrivero)
  * [#issue 322](../issues/322) Creation of War Machine Units Building (16h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
@@ -65,7 +65,7 @@
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
   * [#issue 299](../issues/299) Creation of Human Wall Gate (8h) [@quimmontal] 
 (../issues/assigned/quimmontal)
-  * [#issue 301](../issues/301) Creation of Elf Wall Gate (8h) [@danielrivero] 
+  * [#issue 301](../issues/301) Creation of Elf Wall Gate (6h) [@danielrivero] 
 (../issues/assigned/danielrivero)
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
