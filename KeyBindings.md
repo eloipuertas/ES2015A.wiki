@@ -2,8 +2,8 @@ Current Game key bindings (Open to discussion)
 ===============================================
 
 ### Resources abilities
-Create Civil --> C
-Sell --> S
+* Create Civil --> C
+* Sell --> S
 
 ### Stronghold abilities
 Create Farm --> F
