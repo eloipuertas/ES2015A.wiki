@@ -120,6 +120,9 @@
 
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks.
   * [#issue 334](../issues/334)Improve appearance of the selected elements. (4h) [@hermetico] (../issues/assigned/hermetico)
+  * [#issue 402](../issues/402)Implement new events. (1h) [@aviaplana] (../issues/assigned/aviaplana)
+  * [#issue 369](../issues/369)Fire "DAMAGED" events when a building is being built.. (1h) [@aviaplana] (../issues/assigned/aviaplana)
+  * [#issue 372](../issues/372)Create a method that retruns the building's creation Queue (0.5h) [@aviaplana] (../issues/assigned/aviaplana)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
   * [#issue 339](../issues/339)SoundsManager: loading sound library (3h) [@hermetico] (../issues/assigned/hermetico)
@@ -148,3 +151,6 @@
 
 * \#28. As a player, I want each of my units/buildings performs an action by two clicks: one for selecting it, one for selecting the action. [High Priority]
   * [#issue 385](../issues/325) Movement destination (3h) [@hermetico](../issues/assigned/hermetico)
+
+* \#35. As a player, I want my damaged units and buildings to auto-recover. [Low Priority]
+  * [#issue 368](../issues/368) Auto-recover damaged units and buildings (1h) [@aviaplana](../issues/assigned/aviaplana)
