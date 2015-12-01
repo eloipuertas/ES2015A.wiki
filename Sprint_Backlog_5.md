@@ -65,8 +65,19 @@
  * [#issue 322](../issues/322) Creation of War Machine Units Building (16h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
  * [#issue 297](../issues/297) Creation of War Machine Units Building (13h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
-  * [#issue 308](../issues/308) Creation of Human Special Units Building (16h) [@quimmontal] 
+ * [#issue 308](../issues/308) Creation of Human Special Units Building (16h) [@quimmontal] 
 (../issues/assigned/quimmontal)
+ * [#issue 384](../issues/384) Ghosts models for new buildings and add the corresponding worker and Scaffold (5h) [@lays1989] 
+(../issues/assigned/lays1989)
+ * [#issue 366](../issues/366) Improve animals movement animations. Improve Unwrap Human Scaffold and Create some prefabs and animations (5h) [@lays1989] 
+(../issues/assigned/lays1989)
+ * [#issue 328](../issues/328) Adjust DetourObstacle component for all buildings (1h) [@lays1989] 
+(../issues/assigned/lays1989)
+ * [#issue 321](../issues/321) Triangles reduction in building models (4h) [@lays1989] 
+(../issues/assigned/lays1989)
+ * [#issue 304](../issues/304) (Cell-Shading). Change position of directional light or add another directional light (2h) [@lays1989]
+ * [#issue 303](../issues/303) Standarize (Once and for all) textures between elfs and human buildings. (5h) [@lays1989] 
+(../issues/assigned/lays1989)
 
 * \#13. As a player, I want to create defense buildings, so that I can defend from attacks of my enemies. [Medium priority]
   * [#issue 299](../issues/299) Creation of Human Wall Gate (8h) [@quimmontal] 
