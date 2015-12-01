@@ -32,6 +32,7 @@
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 387](../issues/387) New units deploy inprovement. (3 sp)[@srferran] (../issues/assigned/srferran)
+  * [#issue 387](../issues/371) Implement projectiles. (12.5 sp)[@aviaplana] (../issues/assigned/aviaplana)
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
   * [#issue 309](../issues/309) Design Elf special unit (8h) [@blascoj2] (../issues/assigned/blascoj2)
