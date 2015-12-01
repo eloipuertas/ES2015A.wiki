@@ -28,3 +28,7 @@ Current Game key bindings (Open to discussion)
 * Create LightArmor - L
 * Create HeavyArmor - H
 * Sell - S
+
+### Watchtower abilities
+* Change Watchtower Direction -  D
+* Sell - S
