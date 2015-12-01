@@ -2,29 +2,29 @@ Current Game key bindings (Open to discussion)
 ===============================================
 
 ### Resources abilities
-* Create Civil --> C
-* Sell --> S
+* Create Civil - C
+* Sell - S
 
 ### Stronghold abilities
-Create Farm --> F
-Create Mine --> M
-Create Sawmill --> S
-Create Archery --> A
-Create Barrack --> B
-Create Stable --> C ((Cavalry) On Stronghold, so there's no dependency with create civil.)
-Create Wall --> W
-Create Watchtower --> T (Watch_T_ower)
-Create WallCorner --> Y (Because)
+* Create Farm - F
+* Create Mine - M
+* Create Sawmill - S
+* Create Archery - A
+* Create Barrack - B
+* Create Stable - C ((Cavalry) On Stronghold, so there's no dependency with create civil.)
+* Create Wall - W
+* Create Watchtower - T (Watch_T_ower)
+* Create WallCorner - Y (Because)
 
 ### Stable abilities
-Create Cavalry --> C
-Sell --> S
+* Create Cavalry - C
+* Sell - S
 
 ### Archery abilities
-Create Thrown --> T
-Sell --> S
+* Create Thrown --> T
+* Sell --> S
 
 ### Barrack abilities
-Create LightArmor --> L
-Create HeavyArmor --> H
-Sell --> S
+* Create LightArmor --> L
+* Create HeavyArmor --> H
+* Sell --> S
