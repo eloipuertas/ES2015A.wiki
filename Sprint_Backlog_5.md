@@ -49,6 +49,7 @@
   * [#issue 330](../issues/330) Human Siege Army Canon Attack Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 331](../issues/331) Human Siege Army Canon Movement Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
   * [#issue 360](../issues/360) Animation walk war machine  (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
+  * [#issue 382](../issues/382) Sound Effects for new buildings  (4h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions (wait, etc..). [Low priority]
   * [#issue 310](../issues/310) Fix size of Light above heroes (2h) [@blascoj2] (../issues/assigned/blascoj2)
@@ -63,6 +64,7 @@
 (../issues/assigned/danielrivero)
  * [#issue 322](../issues/322) Creation of War Machine Units Building (16h) [@pmolinfe8] 
 (../issues/assigned/pmolinfe8)
+ * [#issue 297](../issues/297) Creation of War Machine Units Building (13h) [@josuPastorAlmor] (../issues/assigned/josuPastorAlmor)
   * [#issue 308](../issues/308) Creation of Human Special Units Building (16h) [@quimmontal] 
 (../issues/assigned/quimmontal)
 
