@@ -21,10 +21,10 @@ Current Game key bindings (Open to discussion)
 * Sell - S
 
 ### Archery abilities
-* Create Thrown --> T
-* Sell --> S
+* Create Thrown - T
+* Sell - S
 
 ### Barrack abilities
-* Create LightArmor --> L
-* Create HeavyArmor --> H
-* Sell --> S
+* Create LightArmor - L
+* Create HeavyArmor - H
+* Sell - S
