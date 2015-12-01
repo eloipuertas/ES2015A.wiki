@@ -91,6 +91,9 @@
   * [#issue 335](../issues/335) **BUG**: Add stats to humans. (1h) [@rperezde11] (../issues/assigned/rperezde11)
   * [#issue 336] (../issues/336) Placing trees. Part 2 (5h) [@jackure] (../issues/assigned/jackure)
 
+* \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+  * [#issue 400](../issues/400) [FOW] Maintenence (1h) [@MSoler] (../issues/assigned/Msoler)
+
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
  * [#issue 319] (../issues/319) Improve minimap feedback. (3h) [@rperezde11] (../issues/assigned/rperezde11)
  * [#issue 351] (../issues/351) Fix deselect on clicking minimap. (2h) [@rperezde11] (../issues/assigned/rperezde11)
@@ -127,6 +130,7 @@
   * [#issue 344](../issues/344) [AI] Give multiple targets to Attack Agent (1h) [@MSoler](../issues/assigned/Msoler)
   * [#issue 376](../issues/376) [AI] Add StrategyAgent (5h) [@MSoler](../issues/assigned/Msoler)
   * [#issue 389](../issues/389) [AI] Use army units (4h) [@MSoler](../issues/assigned/Msoler)
+  * [#issue 403](../issues/403) [AI] Add patrols (4h) [@MSoler](../issues/assigned/Msoler)
 
 * \#34. As a user, I want to select the degree of skill of the CPU player. [Low Priority]
  * [#issue 345](../issues/345) [AI] Add a slider to change the AI difficulty setting in the AI debug. (1h) [@MSoler](../issues/assigned/Msoler)
