@@ -35,6 +35,9 @@ Documentation
 
 * [Dependències per al desenvolupament](Dependències-per-al-desenvolupament)
 
+Game Stardards
+==============
+* [KeyBindings](KeyBindings)
 
 Guides
 =======
