@@ -93,6 +93,7 @@
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening.
  * [#issue 319] (../issues/319) Improve minimap feedback. (3h) [@rperezde11] (../issues/assigned/rperezde11)
  * [#issue 351] (../issues/351) Fix deselect on clicking minimap. (2h) [@rperezde11] (../issues/assigned/rperezde11)
+ * [#issue 392] (../issues/392) Adjust the size of the minimap to the new map size. (1h) [@rperezde11] (../issues/assigned/rperezde11)
 
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns.
   * [#issue 305](../issues/305) Display details of current mission (3h) [@c30zD] (../issues/assigned/c30zD)
