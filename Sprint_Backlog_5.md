@@ -45,6 +45,11 @@
   * [#issue 359](../issues/359) Textures to war machine and elfs  (3h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
   * [#issue 358](../issues/358) Modeling Elfs for war machine  (5h) [@jdalmauc88] (../issues/assigned/jdalmauc88)
   * [#issue 367](../issues/367) Squad's, both AI and Player, refactoring (6h) [@gpascualg] (../issues/assigned/gpascualg)
+  * [#issue 350](../issues/350) Integrate Cavalry Human Army (1h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
+  * [#issue 347](../issues/347) Design Steam Machine (9h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
+  * [#issue 346](../issues/346) Integrate Steam Machine (1h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
+  * [#issue 234](../issues/234) Animate Cavalry Human Army (1h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
+  * [#issue 233](../issues/233) Design Cavalry Human Army (2h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
 
 * \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
   * [#issue 330](../issues/330) Human Siege Army Canon Attack Animation(2h) [@Kelzace] (../issues/assigned/Kelzace)
