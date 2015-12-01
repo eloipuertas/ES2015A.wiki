@@ -71,6 +71,7 @@
 (../issues/assigned/quimmontal)
   * [#issue 301](../issues/301) Creation of Elf Wall Gate (6h) [@danielrivero] 
 (../issues/assigned/danielrivero)
+  * [#issue 391](../issues/391) WatchTower (and maybe WallCorner) should attack too (2h) [@gpascualg] (../issues/assigned/gpascualg)
 
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 335](../issues/335) **BUG**: Add stats to humans. (1h) [@rperezde11] (../issues/assigned/rperezde11)
@@ -114,6 +115,8 @@
 
 * \#34. As a user, I want to select the degree of skill of the CPU player. [Low Priority]
  * [#issue 345](../issues/345) [AI] Add a slider to change the AI difficulty setting in the AI debug. (1h) [@MSoler](../issues/assigned/Msoler)
+ * [#issue 390](../issues/390) [AI] ExplorerAgent adaptative difficulty. (2h) [@gpascualg](../issues/assigned/gpascualg)
+
 * \#18. As a player, I want to position the camera wherever in the map. [High priority]
     * [#issue 325](../issues/325) Fix shadows bug (4h) [@4nc3str4l](../issues/assigned/4nc3str4l)
 
