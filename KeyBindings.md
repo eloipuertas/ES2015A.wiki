@@ -14,7 +14,7 @@ Current Game key bindings (Open to discussion)
 * Create Stable - C ((Cavalry) On Stronghold, so there's no dependency with create civil.)
 * Create Wall - W
 * Create Watchtower - T (Watch_T_ower)
-* Create WallCorner - Y (Because)
+* Create WallCorner - Q (Next to wall.)
 
 ### Stable abilities
 * Create Cavalry - C
@@ -30,5 +30,5 @@ Current Game key bindings (Open to discussion)
 * Sell - S
 
 ### Watchtower abilities
-* Change Watchtower Direction -  D
+* Change Watchtower Direction -  RightShift
 * Sell - S
