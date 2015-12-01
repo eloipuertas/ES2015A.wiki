@@ -32,3 +32,7 @@ Current Game key bindings (Open to discussion)
 ### Watchtower abilities
 * Change Watchtower Direction -  RightShift
 * Sell - S
+
+### Squad
+ * Register Squad - Ctrl + [num]
+ * Select Squad - [num]
