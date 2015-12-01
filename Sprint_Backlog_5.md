@@ -25,6 +25,8 @@
   * [#issue 314](../issues/314) Detour pathfinding fine tuning (1h) [@gpascualg] (../issues/assigned/gpascualg)
   * [#issue 315](../issues/315) Path validity methods for Detour (2h) [@gpascualg] (../issues/assigned/gpascualg)
   * [#issue 341](../issues/341) Treat trees as obstacles and water as an area with high cost (1h) [@gpascualg] (../issues/assigned/gpascualg)
+  * [#issue 349](../issues/349) Integrate Human Male Civil (1h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
+  * [#issue 348](../issues/348) Fix Human Male Civil's Animation (1h) [@fpadillasanchez] (../issues/assigned/fpadillasanchez)
 
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
   * [#issue 374](../issues/374) Rigth click over building resource mades civilian units travel to it. (5 sp)[@srferran] (../issues/assigned/srferran)
