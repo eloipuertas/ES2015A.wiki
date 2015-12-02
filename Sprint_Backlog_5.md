@@ -118,6 +118,12 @@
 * \#43. As a designer, I want a how to guide with specific instructions to resize textures. 
   * [#issue 300](../issues/300) Guia ràpida. Redimensió de textures. (2h) [@jackure] (../issues/assigned/jackure)
 
+* \#26. As a user, I want to have an intial screen to select play (or tutorial, or load game) [High Priority]
+  * [#issue 343](../issues/343) put music for Endgame (5h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 306](../issues/306) Adding the population in the HUDs bar : human and elf (1h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 298](../issues/298) Create the image for the selection buildings and the characters (3h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 259](../issues/259) Design the panel for options of the menu (2h) [@cnavas88] (../issues/assigned/cnavas88)
+
 * \#27. As a player, I want to see the features of my units/buildings selecting them with clicks.
   * [#issue 334](../issues/334)Improve appearance of the selected elements. (4h) [@hermetico] (../issues/assigned/hermetico)
   * [#issue 402](../issues/402)Implement new events. (1h) [@aviaplana] (../issues/assigned/aviaplana)
@@ -154,3 +160,10 @@
 
 * \#35. As a player, I want my damaged units and buildings to auto-recover. [Low Priority]
   * [#issue 368](../issues/368) Auto-recover damaged units and buildings (1h) [@aviaplana](../issues/assigned/aviaplana)
+
+* \#38. As a user, I want civilizations have a fantastic looking. [Medium priority]
+  * [#issue 356](../issues/356) hud improve the resolution of the human (2h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 352](../issues/352) change the background of the mini map of the human HUD (1h) [@cnavas88] (../issues/assigned/cnavas88)
+
+* \#35. As a designer, I want the story/design of the game. [High priority]
+  * [#issue 355](../issues/355) To select campaign to play (4h) [@cnavas88] (../issues/assigned/cnavas88)
