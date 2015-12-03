@@ -43,4 +43,4 @@ Current Game key bindings (Open to discussion)
 
 ### Building placement
  * Continuous construction - C
- * Rotation R
+ * Rotation - R
