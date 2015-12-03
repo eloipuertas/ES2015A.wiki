@@ -40,3 +40,7 @@ Current Game key bindings (Open to discussion)
 ### Squad
  * Register Squad - Ctrl + [num]
  * Select Squad - [num]
+
+### Building placement
+ * Continuous construction - C
+ * Rotation R
