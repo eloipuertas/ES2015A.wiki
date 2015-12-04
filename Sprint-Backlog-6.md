@@ -3,7 +3,7 @@
 ### ScrumMasters
 + Team A: -
 + Team B: -
-+ Team C: -
++ Team C: [Juan Marín](/hermetico)
 + Team D: Guillem Pascual
 
 ### Product Owner Priorities:
