@@ -12,6 +12,8 @@
 ### Backlog:
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
   * [#issue 416](../issues/416) check and fix some reported bugs about production rate. (1 sp)[@srferran] (../issues/assigned/srferran)
+  * [#issue 438](../issues/438) Make resources go up or down depending on the number of units. (4h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 407](../issues/407) Improve visibility of growth statistics. (2h) [@rperezde11](../issues/assigned/rperezde11)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions
   * [#issue 424](../issues/424) Allow hero's death animation to be played before showing the game over window (1h) [@c30zD](../issues/assigned/c30zD)
@@ -19,15 +21,14 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 434](../issues/434) Adjusting parameters in various scenes (1h) [@jackure] (../issues/assigned/jackure)
 
+* \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium Priority]
+   * [#issue 392](../issues/392) Adjust the size of the minimap to the new map size. (1h) [@rperezde11](../issues/assigned/rperezde11)
+
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns. [Medium priority]
   * [#issue 433](../issues/433) Defining terrain of campaigns (part 2) (7h) [@jackure] (../issues/assigned/jackure)
 
 * Other
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
-
-  * [#issue 438](../issues/438) Make resources go up or down depending on the number of units. (4h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
-  * [#issue 407](../issues/407) Improve visibility of growth statistics. (2h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 406](../issues/406) Deshabilitate buttons when ability is unaffordable. (6h) [@rperezde11](../issues/assigned/rperezde11)
-  * [#issue 392](../issues/392) Adjust the size of the minimap to the new map size. (1h) [@rperezde11](../issues/assigned/rperezde11)
 
