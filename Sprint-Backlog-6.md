@@ -17,7 +17,7 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 434](../issues/434) Adjusting parameters in various scenes (1h) [@jackure] (../issues/assigned/jackure)
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns. [Medium priority]
-  * [#issue 434](../issues/433) Defining terrain of campaigns (part 2) (7h) [@jackure] (../issues/assigned/jackure)
+  * [#issue 433](../issues/433) Defining terrain of campaigns (part 2) (7h) [@jackure] (../issues/assigned/jackure)
 
 * Other
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
