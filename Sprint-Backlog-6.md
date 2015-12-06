@@ -25,3 +25,9 @@
 * Other
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
 
+  * [#issue 438](../issues/438) Make resources go up or down depending on the number of units. (4h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 407](../issues/407) Improve visibility of growth statistics. (2h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 406](../issues/406) Deshabilitate buttons when ability is unaffordable. (6h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 392](../issues/392) Adjust the size of the minimap to the new map size. (1h) [@rperezde11](../issues/assigned/rperezde11)
+
