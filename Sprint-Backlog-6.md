@@ -28,6 +28,10 @@
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 434](../issues/434) Adjusting parameters in various scenes (1h) [@jackure] (../issues/assigned/jackure)
 
+* \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
+  * [#issue 417](../issues/417) Fix AI stuck. FOW hide lights (1h) [@MSoler](../issues/assigned/msoler)
+  * [#issue 447](../issues/447) [FOW] Hide trees. (5h) [@MSoler](../issues/assigned/msoler)
+
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium Priority]
    * [#issue 392](../issues/392) Adjust the size of the minimap to the new map size. (1h) [@rperezde11](../issues/assigned/rperezde11)
 
