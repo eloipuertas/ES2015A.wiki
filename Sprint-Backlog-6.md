@@ -33,6 +33,7 @@
 * \#16. As a player, I want my units and buildings have a visibility area around, in where I can see the current status of the map. [High priority]
   * [#issue 417](../issues/417) Fix AI stuck. FOW hide lights (1h) [@MSoler](../issues/assigned/msoler)
   * [#issue 447](../issues/447) [FOW] Hide trees. (5h) [@MSoler](../issues/assigned/msoler)
+  * [#issue 451](../issues/451) Close gates for enemies, open for allies [@hermetico](../issues/assigned/hermetico)
 
 * \#19. As a player, I want to have a mini-map, so that I can see the main events happening. [Medium Priority]
    * [#issue 392](../issues/392) Adjust the size of the minimap to the new map size. (1h) [@rperezde11](../issues/assigned/rperezde11)
