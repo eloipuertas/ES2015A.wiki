@@ -20,7 +20,7 @@
  * [#issue 415](../issues/415) Integration. (1h)    [@blascoj2](../issues/assigned/blascoj2)
 
  * [#issue 413](../issues/413) Testing and searching bugs (12h)    [@blascoj2](../issues/assigned/blascoj2)
-
+ * [#issue 448](../issues/448) Randomly fired null exception involving building and informationController (1 sp)[@srferran] (../issues/assigned/srferran)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions
   * [#issue 424](../issues/424) Allow hero's death animation to be played before showing the game over window (1h) [@c30zD](../issues/assigned/c30zD)
