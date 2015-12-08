@@ -14,6 +14,7 @@
   * [#issue 416](../issues/416) check and fix some reported bugs about production rate. (1 sp)[@srferran] (../issues/assigned/srferran)
   * [#issue 438](../issues/438) Make resources go up or down depending on the number of units. (4h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 407](../issues/407) Improve visibility of growth statistics. (2h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 449](../issues/449) Add sound to trap unit action. (1 sp)[@srferran] (../issues/assigned/srferran)
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 414](../issues/414) Implement toon shading to my own characters to try if it improves visualitzation. (3h)    [@blascoj2](../issues/assigned/blascoj2)
 
