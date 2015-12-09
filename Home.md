@@ -40,6 +40,7 @@ Documentation
 Game Stardards
 ==============
 * [KeyBindings](KeyBindings)
+* [Gameplay Maps](Gameplay-maps)
 
 Guides
 =======
