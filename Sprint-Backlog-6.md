@@ -24,13 +24,15 @@
 
  * [#issue 413](../issues/413) Testing and searching bugs (12h)    [@blascoj2](../issues/assigned/blascoj2)
 
- * [#issue 422](../issues/422) Integrate Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
-
  * [#issue 423](../issues/423) Testing and searching bugs (9h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
- * [#issue 421](../issues/421) Testing and searching bugs (9h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ * [#issue 422](../issues/422) Integrate Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
- * [#issue 419](../issues/491) Testing and searching bugs (9h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ * [#issue 421](../issues/421) Animation Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+
+ * [#issue 420](../issues/421) Integrate Cavalry Human (1h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+
+ * [#issue 419](../issues/491) Fix Animation Cavalry Human  (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
  * [#issue 448](../issues/448) Randomly fired null exception involving building and informationController (1 sp)[@srferran] (../issues/assigned/srferran)
 
