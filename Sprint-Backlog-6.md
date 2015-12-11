@@ -30,7 +30,7 @@
 
  * [#issue 421](../issues/421) Animation Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
- * [#issue 420](../issues/421) Integrate Cavalry Human (1h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ * [#issue 420](../issues/420) Integrate Cavalry Human (1h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
  * [#issue 419](../issues/491) Fix Animation Cavalry Human  (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
