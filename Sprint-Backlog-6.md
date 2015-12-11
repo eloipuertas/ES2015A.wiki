@@ -22,6 +22,7 @@
  * [#issue 415](../issues/415) Integration. (1h)    [@blascoj2](../issues/assigned/blascoj2)
 
  * [#issue 413](../issues/413) Testing and searching bugs (12h)    [@blascoj2](../issues/assigned/blascoj2)
+ * [#issue 423](../issues/423) Testing and searching bugs (9h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
  * [#issue 448](../issues/448) Randomly fired null exception involving building and informationController (1 sp)[@srferran] (../issues/assigned/srferran)
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
