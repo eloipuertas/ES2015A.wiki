@@ -1,7 +1,7 @@
 #Sprint Backlog 6
 
 ### ScrumMasters
-+ Team A: -
++ Team A: - [Fernando Padilla](/fpadillasanchez)
 + Team B: -
 + Team C: [Juan Marín](/hermetico)
 + Team D: Guillem Pascual
