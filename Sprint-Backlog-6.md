@@ -8,8 +8,11 @@
 
 ### Product Owner Priorities:
 1. Solve Previous BUGs.
-
+ 
 ### Backlog:
+
+* \#0. Solve BUGs.
+  * [#issue 476](../issues/476) NullReferenceException when pressing T + Creating [CTRL + num] keybings.(<1sp )[@srferran] (../issues/assigned/srferran)
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
   * [#issue 416](../issues/416) check and fix some reported bugs about production rate. (1 sp)[@srferran] (../issues/assigned/srferran)
   * [#issue 438](../issues/438) Make resources go up or down depending on the number of units. (4h) [@rperezde11](../issues/assigned/rperezde11)
