@@ -64,6 +64,9 @@
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns. [Medium priority]
   * [#issue 433](../issues/433) Defining terrain of campaigns (part 2) (7h) [@jackure] (../issues/assigned/jackure)
 
+* \#33. As a user, I want to select the degree of difficulty of the Game. [Medium Priority]
+  * [#issue 487](../issues/487) [AI] Improve and test unitVal Formula. (1h) [@MSoler] (../issues/assigned/msoler)
+
 * Other
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
