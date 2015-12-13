@@ -40,7 +40,9 @@
 
  * [#issue 419](../issues/491) Fix Animation Cavalry Human  (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
- * [#issue 323](../issues/323) Design Human special unit (10h) [@raulvega26](../issues/assigned/raulvega26)
+ * [#issue 323](../issues/323) Animation Human special unit (10h) [@raulvega26](../issues/assigned/raulvega26)
+
+ * [#issue 469](../issues/469) Integrate Human special unit (3h) [@raulvega26](../issues/assigned/raulvega26)
 
  * [#issue 448](../issues/448) Randomly fired null exception involving building and informationController (1 sp)[@srferran] (../issues/assigned/srferran)
 
