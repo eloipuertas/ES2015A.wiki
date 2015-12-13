@@ -23,6 +23,8 @@
 
   * [#issue 470](../issues/470) Civilians units not trapped by resource buildings. (1 sp)[@srferran] (../issues/assigned/srferran)
 
+  * [#issue 494](../issues/494) Player can select meetingpoint for new units. (4 sp)[@srferran] (../issues/assigned/srferran)
+
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 414](../issues/414) Implement toon shading to my own characters to try if it improves visualitzation. (3h)    [@blascoj2](../issues/assigned/blascoj2)
 
