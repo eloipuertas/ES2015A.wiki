@@ -44,6 +44,8 @@
 
  * [#issue 469](../issues/469) Integrate Human special unit (3h) [@raulvega26](../issues/assigned/raulvega26)
 
+ * [#issue 491](../issues/491) Implement toon shading to my own characters [@raulvega26](../issues/assigned/raulvega26)
+
  * [#issue 448](../issues/448) Randomly fired null exception involving building and informationController (1 sp)[@srferran] (../issues/assigned/srferran)
 
  * [#issue 475](../issues/475) New units are deployed at same point and sometimes they seem to be stuck (3 sp)[@srferran] (../issues/assigned/srferran)
