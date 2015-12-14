@@ -53,9 +53,13 @@
  
 
  * [#issue 475](../issues/475) New units are deployed at same point and sometimes they seem to be stuck (3 sp)[@srferran] (../issues/assigned/srferran)
+
  * [#issue 495](../issues/495) Testing and searching bugs (8h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+
  * [#issue 456](../issues/456) Fix and add new components Work Machine Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+
  * [#issue 479](../issues/479)Animations new components Workshop Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+
  * [#issue 489](../issues/489)New components for Elf Builldings (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
