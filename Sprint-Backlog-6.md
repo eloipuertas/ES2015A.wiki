@@ -33,6 +33,7 @@
  * [#issue 413](../issues/413) Testing and searching bugs (12h)    [@blascoj2](../issues/assigned/blascoj2)
 
  * [#issue 423](../issues/423) Testing and searching bugs (9h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
+ 
 
  * [#issue 422](../issues/422) Integrate Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
@@ -49,8 +50,13 @@
  * [#issue 491](../issues/491) Implement toon shading to my own characters [@raulvega26](../issues/assigned/raulvega26)
 
  * [#issue 448](../issues/448) Randomly fired null exception involving building and informationController (1 sp)[@srferran] (../issues/assigned/srferran)
+ 
 
  * [#issue 475](../issues/475) New units are deployed at same point and sometimes they seem to be stuck (3 sp)[@srferran] (../issues/assigned/srferran)
+ * [#issue 495](../issues/495) Testing and searching bugs (8h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+ * [#issue 456](../issues/456) Fix and add new components Work Machine Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+ * [#issue 479](../issues/479)Animations new components Workshop Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+ * [#issue 489](../issues/489)New components for Elf Builldings (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
  * [#issue 464](../issues/464) Balance Units Stats. (4h) [@msoler](../issues/assigned/msoler)
