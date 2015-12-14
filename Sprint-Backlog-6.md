@@ -65,6 +65,8 @@
 
  * [#issue 489](../issues/489)New components for Elf Builldings (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
+ * [#issue 432](../issues/432)Watchtowers improvements (4h) [@hermetico](../issues/assigned/hermetico)
+
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
  * [#issue 464](../issues/464) Balance Units Stats. (4h) [@msoler](../issues/assigned/msoler)
 
