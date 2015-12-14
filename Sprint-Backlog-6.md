@@ -25,6 +25,9 @@
 
   * [#issue 494](../issues/494) Player can select meetingpoint for new units. (4 sp)[@srferran] (../issues/assigned/srferran)
 
+  * [#issue 498](../issues/498) Banners disappear when new destination is selected. (2h )[@hermetico] (../issues/assigned/hermetico)
+
+
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
   * [#issue 414](../issues/414) Implement toon shading to my own characters to try if it improves visualitzation. (3h)    [@blascoj2](../issues/assigned/blascoj2)
 
@@ -89,4 +92,3 @@
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 406](../issues/406) Deshabilitate buttons when ability is unaffordable. (6h) [@rperezde11](../issues/assigned/rperezde11)
-
