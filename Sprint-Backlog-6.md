@@ -2,7 +2,7 @@
 
 ### ScrumMasters
 + Team A: - [Fernando Padilla](/fpadillasanchez)
-+ Team B: -
++ Team B: Josu Pastor
 + Team C: [Juan Marín](/hermetico)
 + Team D: Guillem Pascual
 
@@ -64,6 +64,12 @@
  * [#issue 479](../issues/479)Animations new components Workshop Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
  * [#issue 489](../issues/489)New components for Elf Builldings (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+
+ * [#issue 500](../issues/500) Testing and bug search (10h)    [@danielrivero](../issues/assigned/danielrivero)
+
+ * [#issue 501](../issues/501) Fix various building components bugs (4h)    [@danielrivero](../issues/assigned/danielrivero)
+
+ * [#issue 502](../issues/502) Fix various building animations bugs (4h)    [@danielrivero](../issues/assigned/danielrivero)
 
  * [#issue 432](../issues/432)Watchtowers improvements (4h) [@hermetico](../issues/assigned/hermetico)
 
