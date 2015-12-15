@@ -36,12 +36,19 @@
  * [#issue 413](../issues/413) Testing and searching bugs (12h)    [@blascoj2](../issues/assigned/blascoj2)
 
  * [#issue 423](../issues/423) Testing and searching bugs (9h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
- 
+
+ * [#issue 412](../issues/412) Testing (9h)    [@jdalmauc88](../issues/assigned/jdalmauc88)
 
  * [#issue 422](../issues/422) Integrate Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
+ * [#issue 411](../issues/411) Integration war machine and arrows (1h)    [@jdalmauc88](../issues/assigned/jdalmauc88)
+
  * [#issue 421](../issues/421) Animation Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
+
+ * [#issue 410](../issues/410) Dead animation war machine (3h)    [@jdalmauc88](../issues/assigned/jdalmauc88)
+
+ * [#issue 409](../issues/409) Fight Animation,war machine (3h)    [@jdalmauc88](../issues/assigned/jdalmauc88)
  * [#issue 420](../issues/420) Integrate Cavalry Human (1h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
  * [#issue 419](../issues/491) Fix Animation Cavalry Human  (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
