@@ -68,6 +68,7 @@
  * [#issue 475](../issues/475) New units are deployed at same point and sometimes they seem to be stuck (3 sp)[@srferran] (../issues/assigned/srferran)
 
  * [#issue 495](../issues/495) Testing and searching bugs (8h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+ * [#issue 483](../issues/483) Testing and bug search (4h)    [@quimmontal](../issues/assigned/quimmontal)
 
  * [#issue 456](../issues/456) Fix and add new components Work Machine Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
