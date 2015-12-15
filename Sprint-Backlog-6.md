@@ -77,7 +77,9 @@
 
 
  * [#issue 479](../issues/479)Animations new components Workshop Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
-
+ * [#issue 480](../issues/480)Add cannon balls to Human Artillery Building (3h)    [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
+ * [#issue 481](../issues/481)Add weapons to Human Barracks building (2h)    [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
+ * [#issue 504](../issues/504)Testing (11h)    [@josuPastorAlmor](../issues/assigned/josuPastorAlmor)
  * [#issue 489](../issues/489)New components for Elf Builldings (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
  * [#issue 500](../issues/500) Testing and bug search (10h)    [@danielrivero](../issues/assigned/danielrivero)
