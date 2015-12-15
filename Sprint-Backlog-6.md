@@ -112,6 +112,7 @@
 
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
   * [#issue 499](../issues/499) [AI] Improve assist agent. (3h) [@MSoler] (../issues/assigned/msoler)
+  * [#issue 511](../issues/511) [AI] Improve Macro. (2h) [@MSoler] (../issues/assigned/msoler)
 
 * \#33. As a user, I want to select the degree of difficulty of the Game. [Medium Priority]
   * [#issue 487](../issues/487) [AI] Improve and test unitVal Formula. (1h) [@MSoler] (../issues/assigned/msoler)
