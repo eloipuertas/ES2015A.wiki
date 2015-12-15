@@ -43,6 +43,8 @@
 
  * [#issue 411](../issues/411) Integration war machine and arrows (1h)    [@jdalmauc88](../issues/assigned/jdalmauc88)
 
+ * [#issue 474](../issues/474) Upgrade textures in unity (1h)    [@jdalmauc88](../issues/assigned/jdalmauc88)
+
  * [#issue 421](../issues/421) Animation Steam Machine (2h)    [@fpadillasanchez](../issues/assigned/fpadillasanchez)
 
 
