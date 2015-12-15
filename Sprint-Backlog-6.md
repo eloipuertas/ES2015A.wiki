@@ -14,6 +14,7 @@
 * \#0. Solve BUGs.
   * [#issue 476](../issues/476) NullReferenceException when pressing T + Creating [CTRL + num] keybings.(<1sp )[@srferran] (../issues/assigned/srferran)
   * [#issue 498](../issues/498) Banners disappear when new destination is selected. (2h )[@hermetico] (../issues/assigned/hermetico)
+ * [#issue 505](../issues/505) Keybinds not working & Ability actions not refreshed.(2 sp)[@srferran] (../issues/assigned/srferran)
 
 
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
