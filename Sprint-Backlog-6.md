@@ -70,8 +70,11 @@
 
  * [#issue 495](../issues/495) Testing and searching bugs (8h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
  * [#issue 483](../issues/483) Testing and bug search (4h)    [@quimmontal](../issues/assigned/quimmontal)
+ * [#issue 484](../issues/484) Add new components to Human Special Building (8h)    [@quimmontal](../issues/assigned/quimmontal)
+
 
  * [#issue 456](../issues/456) Fix and add new components Work Machine Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
+
 
  * [#issue 479](../issues/479)Animations new components Workshop Elf (4h)    [@pmolinfe8](../issues/assigned/pmolinfe8)
 
