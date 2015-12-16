@@ -36,10 +36,14 @@
 
 * \#3. As a player, I want to create military units, so that I can attack/defend from other players. [High priority]
 
-  *[#issue 296](../issues/296) Texturize Human Siege Army (2h) [@Kelzace] (../issues/assigned/Kelzace)
+  *[#issue 296](../issues/296) Texturize Human Siege Army (2h) [@Kelzace] (../issues/assigned/Kelzace
+
   *[#issue 425](../issues/425) Integration of the Models (3h) [@Kelzace] (../issues/assigned/Kelzace)
+
   *[#issue 427](../issues/427) Implement toon Shading (3h) [@Kelzace] (../issues/assigned/Kelzace)
+
   *[#issue 425](../issues/425) Integration of the Models (3h) [@Kelzace] (../issues/assigned/Kelzace)
+
   * [#issue 414](../issues/414) Implement toon shading to my own characters to try if it improves visualitzation. (3h)    [@blascoj2](../issues/assigned/blascoj2)
 
  * [#issue 415](../issues/415) Integration. (1h)    [@blascoj2](../issues/assigned/blascoj2)
