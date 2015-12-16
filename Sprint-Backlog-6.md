@@ -130,6 +130,12 @@
 * \#33. As a user, I want to select the degree of difficulty of the Game. [Medium Priority]
   * [#issue 487](../issues/487) [AI] Improve and test unitVal Formula. (1h) [@MSoler] (../issues/assigned/msoler)
 
+* \#35. As a designer, I want the story/design of the game. [High priority]
+  * [#issue 428](../issues/428) Design scene start to the season for the 2 races in campaign. (4h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 487](../issues/429)  Home design scene for each campaign map. (5h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 487](../issues/430) Scene design completed campaign. (3h) [@cnavas88] (../issues/assigned/cnavas88)
+  * [#issue 487](../issues/43) Design the panels of victory and lose mission of campaign. (4h) [@cnavas88] (../issues/assigned/cnavas88)
+
 * Other
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
