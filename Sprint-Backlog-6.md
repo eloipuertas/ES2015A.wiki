@@ -124,6 +124,8 @@
 
 * \#21. As a player, I want to select the map of the game among a set of predefined campaigns. [Medium priority]
   * [#issue 433](../issues/433) Defining terrain of campaigns (part 2) (7h) [@jackure] (../issues/assigned/jackure)
+  * [#issue 133](../issues/133) Instantiate campaign elements (story mode) (2h) [@c30zD] (../issues/assigned/c30zD)
+  * [#issue 435](../issues/435) Make corrections to the names of the functions used to instantiate the campaign and skirmish game (< 1h) [@c30zD] (../issues/assigned/c30zD)
 
 * \#32. As a CPU player, I want to use different strategies for winning the game. [High Priority]
   * [#issue 499](../issues/499) [AI] Improve assist agent. (3h) [@MSoler] (../issues/assigned/msoler)
