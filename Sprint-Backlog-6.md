@@ -113,6 +113,12 @@
  * [#issue 452](../issues/452) consider when a projectile collides with another object, and destroy it when the unit dies (4h) [@aviaplana](../issues/assigned/aviaplana)
  * [#issue 513](../issues/513) Bug hunting. (2h) [@aviaplana](../issues/assigned/aviaplana)
 
+* \#6. As a player, I want units have animations and sound effects for their main actions (walk and fight). [Medium priority]
+
+* [#issue 330](../issues/330) Human Siege Unit Attack Animation (2h) [@Kelzace](../issues/assigned/Kelzace)
+
+* [#issue 331](../issues/331) Human Siege Unit Movement Animation (2h) [@Kelzace](../issues/assigned/Kelzace)
+
 * \#7. As a player, I want units have animations and sound effects for their secondary actions
   * [#issue 424](../issues/424) Allow hero's death animation to be played before showing the game over window (1h) [@c30zD](../issues/assigned/c30zD)
 
