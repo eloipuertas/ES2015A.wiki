@@ -20,7 +20,7 @@
  * [#issue 436](../issues/436) Fix unit consumption related bugs (1h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 437](../issues/437) Fix auto-defend and movement while being dead (1h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 444](../issues/444) Fix sell ability (1h) [@gpascualg](../issues/assigned/gpascualg)
-
+ * [#issue 455](../issues/455) NullReference when a building is destroyed. (1h) [@aviaplana](../issues/assigned/aviaplana)
 
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
   * [#issue 416](../issues/416) check and fix some reported bugs about production rate. (1 sp)[@srferran] (../issues/assigned/srferran)
@@ -98,6 +98,11 @@
  * [#issue 464](../issues/464) Balance Units Stats. (4h) [@msoler](../issues/assigned/msoler)
  * [#issue 463](../issues/463) Balance unit attributes (4h) [@gpascualg](../issues/assigned/gpascualg)
  * [#issue 512](../issues/512) Make human glyphon ignore obstacles (and fly?) (4h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 503](../issues/503) Throw half of the projectiles. (1h) [@aviaplana](../issues/assigned/aviaplana)
+ * [#issue 454](../issues/454) More than one projectile of the same unit may exist at the same time. (3h) [@aviaplana](../issues/assigned/aviaplana)
+ * [#issue 453](../issues/453) Use the right prefab for projectiles. (5h) [@aviaplana](../issues/assigned/aviaplana)
+ * [#issue 452](../issues/452) consider when a projectile collides with another object, and destroy it when the unit dies (4h) [@aviaplana](../issues/assigned/aviaplana)
+ * [#issue 513](../issues/513) Bug hunting. (2h) [@aviaplana](../issues/assigned/aviaplana)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions
   * [#issue 424](../issues/424) Allow hero's death animation to be played before showing the game over window (1h) [@c30zD](../issues/assigned/c30zD)
