@@ -96,6 +96,10 @@
 * \#7. As a player, I want units have animations and sound effects for their secondary actions
   * [#issue 424](../issues/424) Allow hero's death animation to be played before showing the game over window (1h) [@c30zD](../issues/assigned/c30zD)
 
+* \#8. As a player, I want to create buildings by collected resources, so that I can grow my civilization. All buildings are characterized by a construction time and a degree of preservation (similar to degree of life in units). [High priority]
+  * [#issue 450](../issues/450) Delete Trees when constructing over them (1h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
+  * [#issue 431](../issues/431) Change Construction grid mechanic (4h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
+
 * \#15. As a player, I want to find (finite but enough) resources on the map, so that I can collect them. [High priority]
   * [#issue 434](../issues/434) Adjusting parameters in various scenes (1h) [@jackure] (../issues/assigned/jackure)
 
@@ -124,3 +128,4 @@
   * [#issue 290](../issues/290) Display messages on the screen when a game action is performed (3h) [@c30zD](../issues/assigned/c30zD)
   * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 406](../issues/406) Deshabilitate buttons when ability is unaffordable. (6h) [@rperezde11](../issues/assigned/rperezde11)
+  * [#issue 461](../issues/461) Adapt AI architect to all game modes & Camera (5h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
