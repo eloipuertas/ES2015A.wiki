@@ -44,6 +44,12 @@
 
   * [#issue 425](../issues/425) Integration of the Models (3h) [@Kelzace] (../issues/assigned/Kelzace)
 
+  * [#issue 440](../issues/440) Integration of the Models (3h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+
+  * [#issue 439](../issues/439) Implement toon shading (3h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+
+  * [#issue 441](../issues/441) Fix Human Siege Unit animations (10h) [@ccortessanchez] (../issues/assigned/ccortessanchez)
+
   * [#issue 414](../issues/414) Implement toon shading to my own characters to try if it improves visualitzation. (3h)    [@blascoj2](../issues/assigned/blascoj2)
 
  * [#issue 415](../issues/415) Integration. (1h)    [@blascoj2](../issues/assigned/blascoj2)
