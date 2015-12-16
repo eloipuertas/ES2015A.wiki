@@ -16,6 +16,10 @@
   * [#issue 498](../issues/498) Banners disappear when new destination is selected. (2h )[@hermetico] (../issues/assigned/hermetico)
  * [#issue 505](../issues/505) Keybinds not working & Ability actions not refreshed.(2 sp)[@srferran] (../issues/assigned/srferran)
  * [#issue 482](../issues/482) Fixing Animations Human Gate (4h)    [@quimmontal](../issues/assigned/quimmontal)
+ * [#issue 418](../issues/418) Fix selectable exception and animations (1h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 436](../issues/436) Fix unit consumption related bugs (1h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 437](../issues/437) Fix auto-defend and movement while being dead (1h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 444](../issues/444) Fix sell ability (1h) [@gpascualg](../issues/assigned/gpascualg)
 
 
 * \#2. As a player, I want to create civil units, so I they can collect the resources of the map. [High priority]
@@ -92,6 +96,8 @@
 
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
  * [#issue 464](../issues/464) Balance Units Stats. (4h) [@msoler](../issues/assigned/msoler)
+ * [#issue 463](../issues/463) Balance unit attributes (4h) [@gpascualg](../issues/assigned/gpascualg)
+ * [#issue 512](../issues/512) Make human glyphon ignore obstacles (and fly?) (4h) [@gpascualg](../issues/assigned/gpascualg)
 
 * \#7. As a player, I want units have animations and sound effects for their secondary actions
   * [#issue 424](../issues/424) Allow hero's death animation to be played before showing the game over window (1h) [@c30zD](../issues/assigned/c30zD)
@@ -129,3 +135,4 @@
   * [#issue 408](../issues/408) Change visualization and stats shown at population info panel. (2h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 406](../issues/406) Deshabilitate buttons when ability is unaffordable. (6h) [@rperezde11](../issues/assigned/rperezde11)
   * [#issue 461](../issues/461) Adapt AI architect to all game modes & Camera (5h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
+ * [#issue 466](../issues/466) Add more flags to pathfinding to allow filtering doors (4h) [@gpascualg](../issues/assigned/gpascualg)
