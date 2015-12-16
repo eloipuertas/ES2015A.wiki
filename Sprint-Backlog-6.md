@@ -115,6 +115,7 @@
   * [#issue 511](../issues/511) [AI] Improve Macro. (2h) [@MSoler] (../issues/assigned/msoler)
   * [#issue 462](../issues/462) Test AI architect when resources are more restrictive. (1h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
   * [#issue 459](../issues/459) Better AI atack to buildings (2h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
+  * [#issue 460](../issues/460) AI hero behaivour (3h) [@4nc3str4l] (../issues/assigned/4nc3str4l)
 
 * \#33. As a user, I want to select the degree of difficulty of the Game. [Medium Priority]
   * [#issue 487](../issues/487) [AI] Improve and test unitVal Formula. (1h) [@MSoler] (../issues/assigned/msoler)
