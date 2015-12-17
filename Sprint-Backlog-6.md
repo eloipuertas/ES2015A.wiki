@@ -109,6 +109,15 @@
 
  * [#issue 432](../issues/432)Watchtowers improvements (4h) [@hermetico](../issues/assigned/hermetico)
 
+*  [#issue 508](../issues/508)Test and verify that no bugs in regard to the portion of buildings and add torch at Strongholds with Fire effect particles. (4h) [@lays1989](../issues/assigned/lays1989)
+*  [#issue 486](../issues/486)Dust effect at Menu Scene (1h) [@lays1989](../issues/assigned/lays1989)
+*  [#issue 468](../issues/468)Change models of buildings in the scene menu . Remove .fbx prefabs and create new models that will go in this scene (1h) [@lays1989](../issues/assigned/lays1989)
+*  [#issue 467](../issues/467)Correct image texture floor for Watchtowers, walls, cornerWalls and DoorWalls (2h) [@lays1989](../issues/assigned/lays1989)
+*  [#issue 465](../issues/465)Adjust both Watchtowers with same Scale to allow configure correctly light by @hermetico (1h) [@lays1989](../issues/assigned/lays1989)
+*  [#issue 446](../issues/446)Construction overlap-->ResizeBuildings-->Modify vector2 of ConstructionGrid-->create sidewalks (10h) [@lays1989](../issues/assigned/lays1989)
+*  [#issue 445](../issues/445)Animations Under Attack for all buildings (4h) [@lays1989](../issues/assigned/lays1989)
+
+
 * \#4. As a player, I want specialized military units, varying their life, attack and speed degrees. [Medium priority]
  * [#issue 464](../issues/464) Balance Units Stats. (4h) [@msoler](../issues/assigned/msoler)
  * [#issue 463](../issues/463) Balance unit attributes (4h) [@gpascualg](../issues/assigned/gpascualg)
