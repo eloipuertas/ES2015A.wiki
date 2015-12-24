@@ -23,6 +23,8 @@ game.AddMission(Battle.MissionType.DESTROY, 1, EntityType.UNIT, objectiu, 0, tru
 
 A la darrera línia estem dient que volem destruir 1 unitat, de tipus `tt`, i que té prioritat 0, és una missió principal i com a informació adicional, hi ha una cadena buida. **La prioritat, tipus de missió (principal o secundària) i la informació addicional no s'han utilitzat durant el joc.** Són el resultat de discussions sobre com definir l'objectiu de la missió. La informació addicional podria ser informativa o per tenir present que s'havia de destruir l'objectiu amb un nom concret; la prioritat estableix l'ordre de les missions i la qualitat de primari o secundari la seva importància.
 
+**Les missions sempre han de definir-se abans d'executar l'escena del joc.** Quant a la resta dels paràmetres, en el cas de la modalitat _battle_ (`GameMode.SKIRMISH`), tot i que no és necessari, també es defineixen abans de l'escena del joc. No obstant això, sí **és important definir aquesta informació abans de carregar els jugadors al joc**.
+
 
 ## Definició dels recursos
 La definició dels recursos estan codificats amb un _struct_, `ResourceAmount`, que conté quatre propietats de tipus _unsigned int_ per definir la quantitat de fusta (`uint Wood`), menjar (`uint Food`), metall (`uint Metal`) i or (`uint Gold`).
