@@ -1,74 +1,16 @@
 # Definició d'una campanya
-Les campanyes (i d'altres modalitats de joc, si en fem) necessiten els següents elements:
-* Recursos inicials del jugador i la IA
-* Posició del edificis inicials
-* Posició de les unitats (civils i militars) inicials
-* Nivell d'intel·ligència de la IA
-* Condició de finalització
-* Recursos inicials del món
+La definició de la campanya es fa en dues parts: la primera consisteix a definir la missió (s'ha de fer abans de l'escena del joc) i la segona (que es fa a l'escena del joc, abans de començar) que consisteix en la definició de la resta de paràmetres del joc (els jugadors i els seus edificis i unitats inicials). De fet, res impedeix fer totes dues coses abans d'executar la primera escena de la campanya, però les campanyes que hi ha predefinides estableixen les posicions inicials dels edificis a dins de l'escena, per la qual cosa cal dividir la definició en dues parts. Ara, bé, **s'ha de definir la missió abans d'executar la primera escena de la campanya.**
 
-Les diferents modalitats de joc estan codificades a la classe `Battle` (`Assets/Scripts/Gameplay/Battle.cs`), juntament amb els elements necessaris per definir-les.
+A la classe `GameInformation` (`Assets/Scripts/Gameplay/GameInformation.cs`), a dins de la funció `setGameMode`, s'ha d'indicar quines funcions es vol executar per tal de definir tota la informació de la campanya. Concretament, la funció `SetStoryBattle()` defineix els paràmetres de la missió i la quantitat inicial de recursos.
 
-La classe Battle té les funcions següents:
-* `AddPlayerInformation(PlayerInformation player)`: Afegeix la informació (edificis, unitats i recursos) d'un jugador
-* `SetWorldResources(uint wood, uint food, uint metal)`: Afegeix la informació dels recursos del món
-* `AddMission(MissionType action, uint quantity, Storage.EntityType what, MissionDefinition.TargetType type, uint priority, bool isMain, string information)`: Afegeix la informació d'una missió.
-* `AddMission(MissionDefinition definition)`: Igual que l'anterior, però té com a argument una definició de missió
-* Els _getters_ `GetPlayerInformationList()`, `GetWorldResources()` i `GetMissions()`
+La segona part de la campanya, definir els jugadors, es fa a la classe `Main_Game` (`Assets/Scripts/Gameplay/Main_Game.cs`), a la funció `LoadCampaign()`. `Main_Game` forma part del controlador del joc (i per tant, és a totes les escenes de les campanyes). Cal indicar que la definició dels jugadors es fa mitjançant una crida a una funció del `GameInformation`.
 
-## Definició dels recursos
-La definició dels recursos estan codificats amb un _struct_, `ResourceAmount`, que conté quatre propietats de tipus _unsigned int_ per definir la quantitat de fusta (`uint Wood`), menjar (`uint Food`), metall (`uint Metal`) i or (`uint Gold`).
+# Pantalles de benvinguda
+Quan es juga, es defineixen els paràmetres del joc i apareix una pantalla de benvinguda, des d'on es pot continuar endavant amb les missions. Després, a cada missió hi ha una pantalla amb la descripció de la història i els objectius. Aquestes pantalles depenen d'un script, `MissionScreen` (`Assets/Scripts/UI/game_init/MissionScreen.cs`), del qual cal tenir present el següent:
+* Cada cop que s'inicia, l'escala de temps s'atura, mentre que torna a la normalitat quan s'executa `Close()` o  `LoadMainMenu()`
+* **Sempre que s'utilitzi aquest script**, el GameObject que conté la instanciació del prefab de la pantalla ha de tenir el seu _name_ igual que la constant `MissionScreen.SCREEN_NAME`
+* La funció `Close()` ha d'utilitzar-se només a dins de l'escena del joc
+* Per passar al següent nivell, cal utilitzar `LoadNextLevel()`, que obre el nivell que segueix a l'actual, segons està definit a l'`EditorBuildSettings` de Unity.
 
-**NOTA:** la funció `SetWorldResources(uint wood, uint food, uint metal)` estableix la quantitat d'or igual a zero.
-
-## Definició dels edificis i unitats
-Els edificis i unitats estan definits amb un struct, `PlayableEntity`, que només conté la posició i el tipus d'entitat que representa (tipus de _building_ o tipus de _unit_).
-
-* Definir la posició:
-S'utilitza el `struct EntityPosition`, que conté dues propietats de tipus `float`, per les coordenades X i Y.
-
-**QÜESTIÓ OBERTA:** L'alçada en el terreny no està codificada com a posició de la unitat/edifici perquè és una propietat del terreny (si a un punt del terreny ha d'haver-hi un edifici, només pot ser-hi a una alçada concreta). Cal prendre una decisió sobre aquest punt.
-
-* Definir el tipus d'unitat o d'edifici:
-En C\# no existeix el concepte de _union_ que hi ha a altres llenguatges de C/C++. Per tant, es fa servir un _struct_ amb atributs per simular aquest comportament:
-```
-    [StructLayout(LayoutKind.Explicit)]
-    public struct EntityTypeUnion
-    {
-        [FieldOffset(0)]
-        public Storage.BuildingTypes building;
-        [FieldOffset(0)]
-        public Storage.UnitTypes unit;
-    }
-```
-Així, totes les variables que són a dins de l'_struct_ ocupen el mateix lloc a la memòria.
-
-En línies generals, si tenim una variable `EntityTypeUnion type`, per poder definir un _stronghold_, fem:
-`type.building = Storage.BuildingTypes.STRONGHOLD;`
-i si volem que sigui una unitat, com ara un heroi, fem:
-`type.unit = Storage.UnitTypes.HERO;`
-
-**Donat que no hi ha el concepte de _union_, el programador ha de tenir cura d'utilitzar la variable correcta.** Tot i així, quan es defineix un jugador, hi ha funcions específiques per definir edificis o unitats, segons calgui.
-
-## Edificis, unitats i recursos de cada jugador
-Per definir la informació d'un jugador (sigui l'humà o la IA), existeix la classe interna `PlayerInformation`. Quan s'instancia la classe, cal passar al constructor un paràmetre per definir la raça, e.g.:
-    PlayerInformation player = new PlayerInformation(Storage.Races.ELF);
-
-Un cop instanciada, podem definir els edificis, recursos i unitats inicials amb els següents mètodes:
-* `AddBuilding(Storage.BuildingTypes type, float x, float y)` per afegir un edifici d'un tipus concret a la posició donada
-* `AddUnit(Storage.UnitTypes type, float x, float y)` per afegir una unitat d'un tipus concret a la posició donada
-* `SetInitialResources(uint wood, uint food, uint metal, uint gold)` per definir la quantitat inicial de recursos d'aquest jugador
-
-A més a més, es poden consultar els valors amb les funcions:
-* `List<PlayableEntity> GetBuildings()`
-* `List<PlayableEntity> GetUnits()`
-* `ResourceAmount GetResources()`
-* La propietat de només lectura `Race` (de tipus `Storage.Races`)
-
-## Com es defineixen les missions
-Una campanya, en teoria, pot tenir més d'una missió. En aquest moment, però, només tenim una missió. Les missions es basen en dos variables, una pels objectius (`enum MissionType`) i una altra per definir els detalls de l'objectiu (`struct MissionDefinition`)
-
-El concepte darrera de les missions és: [Destruir / Crear / Conquerir / Acumular / Conservar] X quantitat de [unitats / edificis / recursos] del tipus [civil, fusta, stronghold, etc.].
-**QÜESTIÓ OBERTA:** Els objectius s'han de debatre entre tots, particularment, la possibilitat de conquerir.
-
-Així, doncs, necessitem definir l'objectiu, el nombre d'entitats (de tipus _unsigned int_) i el tipus d'entitat. Addicionalment, hem de definir la prioritat (de tipus _unsigned int_), un booleà per indicar si és una missió principal (poden haver-hi missions principals i secundàries) i un _string_ per tenir informació addicional que serà mostrada a l'usuari (un exemple seria la descripció de la missió).
+# Paràmetres de la campanya
+Són els mateixos que en el cas d'una batalla normal: definir la missió, els recursos del món i els paràmetres dels jugadors (humà i IA). Per sber-ne més, llegeix:
