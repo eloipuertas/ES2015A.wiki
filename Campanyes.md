@@ -14,3 +14,5 @@ Quan es juga, es defineixen els paràmetres del joc i apareix una pantalla de be
 
 # Paràmetres de la campanya
 Són els mateixos que en el cas d'una batalla normal: definir la missió, els recursos del món i els paràmetres dels jugadors (humà i IA). Per sber-ne més, llegeix:
+
+Recorda, és molt important **definir la missió abans d'executar la primera escena de la campanya**.
