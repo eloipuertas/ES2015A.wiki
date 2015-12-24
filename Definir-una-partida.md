@@ -37,7 +37,7 @@ La definició dels recursos estan codificats amb un _struct_, `ResourceAmount`, 
 S'utilitza una classe interna, `PlayerInformation`, de què es parlarà més endavant, per definir els jugadors. Aquesta classe conté la funció `SetInitialResources` per definir les quantitats inicials d'or, fusta, metall i menjar. **És imprescindible definir els recursos inicials dels jugadors.**
 
 ## Definició dels edificis i unitats
-Els edificis i unitats estan definits amb un struct, `PlayableEntity`, que conté la posició i el tipus d'entitat que representa (tipus de _building_ o tipus de _unit_). S'hi va afegir la possibilitat de definir un estat inicial, útil pels edificis (veure issue #313)
+Els edificis i unitats estan definits amb un struct, `PlayableEntity`, que conté la posició i el tipus d'entitat que representa (tipus de _building_ o tipus de _unit_). S'hi va afegir la possibilitat de definir un estat inicial, útil pels edificis (veure issue [#313](../issues/313))
 
 * Definir la posició:
 S'utilitza el `struct EntityPosition`, que conté dues propietats de tipus `float`, per les coordenades X i Y.
@@ -55,7 +55,7 @@ i si volem que sigui una unitat, com ara un heroi, fem:
 
 ## Edificis, unitats i recursos de cada jugador
 Per definir la informació d'un jugador (sigui l'humà o la IA), existeix la classe interna `PlayerInformation`. Quan s'instancia la classe, cal passar al constructor un paràmetre per definir la raça, e.g.:
-    PlayerInformation player = new PlayerInformation(Storage.Races.ELF);
+`PlayerInformation player = new PlayerInformation(Storage.Races.ELF);`
 
 Un cop instanciada, podem definir els edificis, recursos i unitats inicials amb els següents mètodes:
 * `AddBuilding(Storage.BuildingTypes type, float x, float y, EntityStatus status)` per afegir un edifici d'un tipus concret a la posició donada i en l'estat inicial indicat.
