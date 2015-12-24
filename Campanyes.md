@@ -13,6 +13,6 @@ Quan es juga, es defineixen els paràmetres del joc i apareix una pantalla de be
 * Per passar al següent nivell, cal utilitzar `LoadNextLevel()`, que obre el nivell que segueix a l'actual, segons està definit a l'`EditorBuildSettings` de Unity.
 
 # Paràmetres de la campanya
-Són els mateixos que en el cas d'una batalla normal: definir la missió, els recursos del món i els paràmetres dels jugadors (humà i IA). Per sber-ne més, llegeix:
+Són els mateixos que en el cas d'una batalla normal: definir la missió, els recursos del món i els paràmetres dels jugadors (humà i IA). Per sber-ne més, llegeix: [Definir una partida] (Definir-una-partida)
 
 Recorda, és molt important **definir la missió abans d'executar la primera escena de la campanya**.
