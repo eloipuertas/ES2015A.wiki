@@ -37,6 +37,10 @@ Documentation
 
 * [Dependències per al desenvolupament](Dependències-per-al-desenvolupament)
 
+* [Definir una campanya](Campanyes) (_Story mode_)
+
+* [Definició general d'una partida](Definir-una-partida) (vàlid per al _Battle mode_ i les campanyes)
+
 Game Stardards
 ==============
 * [KeyBindings](KeyBindings)
